@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 21:36",
+ "updated": "2026-12-08 21:51",
  "coverage": [
   {
    "company": "Anthropic",
@@ -62,12 +62,14 @@
   },
   {
    "company": "Marvell",
-   "status": "FAILED",
-   "israel_jobs": 0,
-   "scanned": 0,
-   "site_reports": null,
-   "message": "FAILED - HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
-   "notes": [],
+   "status": "OK",
+   "israel_jobs": 11,
+   "scanned": 11,
+   "site_reports": 11,
+   "message": "",
+   "notes": [
+    "filter used: Country"
+   ],
    "open_total": 11
   },
   {
