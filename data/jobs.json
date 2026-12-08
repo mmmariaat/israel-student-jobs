@@ -1,40 +1,6 @@
 {
- "updated": "2026-12-08 22:59",
+ "updated": "2026-12-08 21:36",
  "coverage": [
-  {
-   "company": "Amazon",
-   "status": "OK",
-   "israel_jobs": 153,
-   "scanned": 153,
-   "site_reports": 153,
-   "message": "",
-   "notes": [],
-   "open_total": 153
-  },
-  {
-   "company": "Marvell",
-   "status": "OK",
-   "israel_jobs": 11,
-   "scanned": 11,
-   "site_reports": 11,
-   "message": "",
-   "notes": [
-    "filter used: Country"
-   ],
-   "open_total": 11
-  },
-  {
-   "company": "Intel",
-   "status": "OK",
-   "israel_jobs": 24,
-   "scanned": 24,
-   "site_reports": 24,
-   "message": "",
-   "notes": [
-    "filter used: locations"
-   ],
-   "open_total": 24
-  },
   {
    "company": "Anthropic",
    "status": "OK",
@@ -43,7 +9,7 @@
    "site_reports": null,
    "message": "",
    "notes": [
-    "675 jobs on the whole board, 0 in Israel"
+    "677 jobs on the whole board, 0 in Israel"
    ],
    "open_total": 0
   },
@@ -68,9 +34,19 @@
    "site_reports": null,
    "message": "",
    "notes": [
-    "139 jobs on the whole board, 51 in Israel"
+    "140 jobs on the whole board, 51 in Israel"
    ],
    "open_total": 51
+  },
+  {
+   "company": "Amazon",
+   "status": "OK",
+   "israel_jobs": 154,
+   "scanned": 154,
+   "site_reports": 154,
+   "message": "",
+   "notes": [],
+   "open_total": 154
   },
   {
    "company": "Mobileye",
@@ -83,6 +59,16 @@
     "158 jobs on the whole board, 135 in Israel"
    ],
    "open_total": 135
+  },
+  {
+   "company": "Marvell",
+   "status": "FAILED",
+   "israel_jobs": 0,
+   "scanned": 0,
+   "site_reports": null,
+   "message": "FAILED - HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+   "notes": [],
+   "open_total": 11
   },
   {
    "company": "Medtronic",
@@ -105,6 +91,16 @@
    "message": "BLOCKED - HTTP 403: site blocks automated access. Not bypassed; needs an official feed or a manual check.",
    "notes": [],
    "open_total": 0
+  },
+  {
+   "company": "Intel",
+   "status": "FAILED",
+   "israel_jobs": 0,
+   "scanned": 0,
+   "site_reports": null,
+   "message": "FAILED - HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+   "notes": [],
+   "open_total": 24
   },
   {
    "company": "NVIDIA",
@@ -131,7 +127,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -149,7 +145,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -167,7 +163,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -185,7 +181,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -203,7 +199,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -221,7 +217,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -239,7 +235,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -257,7 +253,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -275,7 +271,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -293,7 +289,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -311,7 +307,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -329,7 +325,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -347,7 +343,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -365,7 +361,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -383,7 +379,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -401,7 +397,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -419,7 +415,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -437,7 +433,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -455,7 +451,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -473,7 +469,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -491,7 +487,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -509,7 +505,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -527,7 +523,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -545,7 +541,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -563,7 +559,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -581,7 +577,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -599,7 +595,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -617,7 +613,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -635,7 +631,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -653,7 +649,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -671,7 +667,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -689,7 +685,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -707,7 +703,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -725,7 +721,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -743,7 +739,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -761,7 +757,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -779,7 +775,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -797,7 +793,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -815,7 +811,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -833,7 +829,7 @@
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
-   "first_seen": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
@@ -7836,6 +7832,24 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-17",
+   "last_seen": "2026-12-08",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Amazon:10618857": {
+   "company": "Amazon",
+   "source_id": "10618857",
+   "title": "System engineer - Thermal Control / Management Domain owner , Nitro Team",
+   "location": "Haifa, Haifa, ISR",
+   "url": "https://www.amazon.jobs/en/jobs/10618857/system-engineer-thermal-control-management-domain-owner-nitro-team",
+   "department": "Hardware Development",
+   "posted": "2026-12-08",
+   "requirements": "- B.Sc. in one of the following: Electrical / Mechanical or Computer Engineering, or a related field. - 7+ years of experience in designing and debugging boards / systems including Hw/FW/SW - 5+ years' experience in systems including cooling solutions (heat sinks, cold plates etc) and sensor driven control solutions - 3+ years experience driving cross team and cross disciplinary activities. - Basic skills in scripting: Python / Bash etc. | Preferred: - Mass production experience - 3+ years' experience with advanced data mining skills (large scale data analysis) - 3+ years experience with control systems design / debug, (e.g. temperature control using PID or more advanced algorithms etc) - Computer architecture knowledge (design or architecture) for x86 / ARM. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https:/",
+   "years": "7+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "status": "open",
    "closed_on": ""
