@@ -130,6 +130,17 @@ def run(only: list[str] | None = None) -> tuple[dict[str, dict], list[dict]]:
         log(f"    {name}: {len(res.jobs)} Israel jobs {('- ' + res.error) if res.error else ''} ({time.time() - t0:.0f}s)")
         results.append(res)
         time.sleep(2)
+    # Second pass: sites that throttled us (429) or failed are given another try after a pause. Blocked ones are not retried.
+    retry = [i for i, r in enumerate(results) if r.error and not r.error.startswith("BLOCKED")]
+    if retry:
+        log(f"Retrying {len(retry)} failed source(s) after a pause ...")
+        time.sleep(90)
+        for i in retry:
+            name = results[i].company
+            res = run_source(name, store)
+            log(f"    {name} (retry): {len(res.jobs)} Israel jobs {('- ' + res.error) if res.error else ''}")
+            if not res.error:
+                results[i] = res
     store, coverage = merge(store, results)
     reclassify(store)
     # keep coverage of companies not run this time (when --only is used)

@@ -28,7 +28,7 @@ def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
-def request(method: str, url: str, retries: int = 3, **kw) -> requests.Response:
+def request(method: str, url: str, retries: int = 5, **kw) -> requests.Response:
     """HTTP with polite backoff on 429/503. Raises Blocked on 401/403/bot-challenge pages."""
     kw.setdefault("timeout", 30)
     for attempt in range(retries + 1):
@@ -37,8 +37,8 @@ def request(method: str, url: str, retries: int = 3, **kw) -> requests.Response:
             try:
                 wait = int(r.headers.get("Retry-After", ""))
             except ValueError:
-                wait = 8 * (attempt + 1)
-            time.sleep(min(wait, 60))
+                wait = 15 * (attempt + 1)
+            time.sleep(min(wait, 90))
             continue
         if r.status_code in (401, 403) or "cf_chl_opt" in r.text[:20000]:
             raise Blocked(f"HTTP {r.status_code}: site blocks automated access")
