@@ -7,6 +7,7 @@ import time
 from dataclasses import asdict
 from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from .classify import classify
 from .common import Blocked, Job, SourceResult, log
@@ -29,7 +30,7 @@ def load_store() -> dict[str, dict]:
 
 def save_store(jobs: dict[str, dict], coverage: list[dict]) -> None:
     DATA.mkdir(exist_ok=True)
-    payload = {"updated": datetime.now().strftime("%Y-%m-%d %H:%M"), "coverage": coverage, "jobs": jobs}
+    payload = {"updated": datetime.now(ZoneInfo("Asia/Jerusalem")).strftime("%Y-%m-%d %H:%M"), "coverage": coverage, "jobs": jobs}
     STORE.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
@@ -87,7 +88,7 @@ def run_source(name: str, store: dict[str, dict]) -> SourceResult:
 
 
 def merge(store: dict[str, dict], results: list[SourceResult]) -> tuple[dict[str, dict], list[dict]]:
-    today = date.today().isoformat()
+    today = datetime.now(ZoneInfo("Asia/Jerusalem")).date().isoformat()
     coverage = []
     for res in results:
         prev_open = [k for k, v in store.items() if v["company"] == res.company and v["status"] == "open"]

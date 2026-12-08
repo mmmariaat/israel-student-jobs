@@ -5,6 +5,7 @@ import csv
 import json
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 CATEGORY_ORDER = {"Student / Intern": 0, "New Grad / Junior": 1, "Unclear - check": 2, "Experienced": 3}
@@ -64,7 +65,7 @@ def render(store_jobs: dict[str, dict], coverage: list[dict]) -> None:
     rows = _sorted(store_jobs)
     write_csv(rows)
     write_digest(rows)
-    write_html(rows, coverage, datetime.now().strftime("%Y-%m-%d %H:%M"))
+    write_html(rows, coverage, datetime.now(ZoneInfo("Asia/Jerusalem")).strftime("%Y-%m-%d %H:%M"))
 
 
 HTML = r"""<!doctype html>
@@ -121,7 +122,7 @@ tr.d td{background:var(--head);color:var(--mut);font-size:.86rem;padding:10px 16
  <p>Internships, student roles and entry-level positions at leading tech companies, refreshed every day.</p>
  <div class="row"><button class="btn wa" id="cpNew">💬 Copy NEW this week for WhatsApp</button>
   <button class="btn wa" id="cpList">💬 Copy current list for WhatsApp</button>
-  <a class="btn" href="jobs.csv" download>⬇ Excel / CSV</a><span class="upd">Updated <span id="upd"></span></span></div>
+  <a class="btn" href="jobs.csv" download>⬇ Excel / CSV</a><span class="upd">Updated <span id="upd"></span> (Israel time)</span></div>
 </div></div>
 <div class="wrap">
  <div class="stats" id="stats"></div>
