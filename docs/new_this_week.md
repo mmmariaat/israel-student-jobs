@@ -1,5 +1,5 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-09 · 13 roles_
+_2026-12-09 · 15 roles_
 
 *🎓 Student / Intern* (3)
 
@@ -15,7 +15,17 @@ _2026-12-09 · 13 roles_
    📍 Yokneam · 📅 2026-12-02
    🔗 https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465
 
-*❓ Check requirements* (10)
+*🌱 Entry level* (1)
+
+• *Mobileye* – Control Algorithms Engineer
+   📍 Ramat Gan, Israel · 🎓 1 yrs · 📅 2026-12-09
+   🔗 https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd
+
+*❓ Check requirements* (11)
+
+• *Mobileye* – Research Engineer, Applied AI & Multimodal Models
+   📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-09
+   🔗 https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc
 
 • *Intel* – Manufacturing Technician for Intel Kiryat Gat
    📍 Israel, Kiryat-Gat · 📅 2026-12-08
