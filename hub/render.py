@@ -146,16 +146,16 @@ $("bsum").textContent=bad.length?`⚠ ${bad.map(b=>b.company).join(", ")} could 
 D.coverage.slice().sort((a,b)=>(a.status==="OK")-(b.status==="OK")||a.company.localeCompare(b.company)).forEach(c=>{
  const st=c.status.split(" ")[0],cnt=c.site_reports!=null?`site reports ${c.site_reports}, we read ${c.scanned}`:`${c.israel_jobs} Israel jobs`;
  $("cov").insertAdjacentHTML("beforeend",`<div class="chip ${st}"><b>${esc(c.company)}</b> · ${esc(c.status)}<small>${esc(cnt)}</small>${c.message?`<small>${esc(c.message)}</small>`:""}</div>`)});
-const DEF=["student","entry","mid","check"];
+const DEF=["student","entry"];
 const S={cats:new Set(DEF),shown:80,key:"date",dir:-1};
 function load(){const p=new URLSearchParams(location.hash.slice(1));
  $("q").value=p.get("q")||"";$("company").value=p.get("co")||"";$("city").value=p.get("city")||"";
- $("onlynew").checked=p.get("new")==="1";$("closed").checked=p.get("closed")==="1";
+ $("onlynew").checked=p.get("new")!=="0";$("closed").checked=p.get("closed")==="1";
  S.cats=new Set(p.get("lv")?p.get("lv").split("|").filter(Boolean):DEF);$("exp").checked=S.cats.has("exp");
  if(p.get("sort")){S.key=p.get("sort");S.dir=p.get("dir")==="1"?1:-1}}
 function save(){const p=new URLSearchParams();
  if($("q").value)p.set("q",$("q").value);if($("company").value)p.set("co",$("company").value);if($("city").value)p.set("city",$("city").value);
- if($("onlynew").checked)p.set("new","1");if($("closed").checked)p.set("closed","1");
+ if(!$("onlynew").checked)p.set("new","0");if($("closed").checked)p.set("closed","1");
  if([...S.cats].sort().join()!==[...DEF].sort().join())p.set("lv",[...S.cats].join("|"));
  if(S.key!=="date"||S.dir!==-1){p.set("sort",S.key);if(S.dir===1)p.set("dir","1")}
  history.replaceState(null,"",p.toString()?"#"+p:location.pathname+location.search)}

@@ -5,7 +5,7 @@ import json
 import re
 import time
 from dataclasses import asdict
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -16,6 +16,7 @@ from .companies import COMPANIES
 DATA = Path(__file__).resolve().parent.parent / "data"
 STORE = DATA / "jobs.json"
 MAX_DETAILS_PER_COMPANY = 150   # job pages read per company per run; the rest are read on the next run
+MAX_AGE_DAYS = 90               # only keep jobs posted within the last ~3 months (jobs with no known date are kept)
 DROP_GUARD = 0.5                # if a company suddenly loses more than half its jobs, don't close them
 
 STORED_FIELDS = ["company", "source_id", "title", "location", "url", "department", "posted", "requirements", "years",
@@ -44,6 +45,14 @@ def reclassify(store: dict[str, dict]) -> None:
             rec["years"] = j.years
 
 
+def too_old(posted: str, today: date | None = None) -> bool:
+    """True when `posted` is a real ISO date older than MAX_AGE_DAYS ('30+ days ago' / blank = unknown = keep)."""
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", posted or ""):
+        return False
+    today = today or datetime.now(ZoneInfo("Asia/Jerusalem")).date()
+    return date.fromisoformat(posted) < today - timedelta(days=MAX_AGE_DAYS)
+
+
 def coverage_entry(res: SourceResult, open_count: int) -> dict:
     scanned = res.scanned if res.scanned is not None else len(res.jobs)
     if res.error:
@@ -64,6 +73,12 @@ def run_source(name: str, store: dict[str, dict]) -> SourceResult:
         return SourceResult(name, error=f"BLOCKED - {e}. Not bypassed; needs an official feed or a manual check.")
     except Exception as e:  # noqa: BLE001 - one company failing must not stop the others
         return SourceResult(name, error=f"FAILED - {type(e).__name__}: {e}")
+
+    # Ignore jobs posted more than ~3 months ago: never open their pages, never store them
+    old_n = len(res.jobs)
+    res.jobs = [j for j in res.jobs if not too_old(j.posted)]
+    if old_n != len(res.jobs):
+        res.notes.append(f"{old_n - len(res.jobs)} jobs skipped: posted more than {MAX_AGE_DAYS} days ago")
 
     # Reuse what we already read for known jobs; only open pages of NEW jobs
     todo: list[Job] = []
@@ -93,6 +108,10 @@ def merge(store: dict[str, dict], results: list[SourceResult]) -> tuple[dict[str
     today = datetime.now(ZoneInfo("Asia/Jerusalem")).date().isoformat()
     coverage = []
     for res in results:
+        if not res.error:   # drop stored jobs that aged out of the window (not "closed" - just forgotten)
+            for k in [k for k, v in store.items() if v["company"] == res.company and
+                      (too_old(v.get("posted", "")) or (v["status"] == "closed" and too_old(v.get("closed_on", ""))))]:
+                del store[k]
         prev_open = [k for k, v in store.items() if v["company"] == res.company and v["status"] == "open"]
         if res.error:
             coverage.append(coverage_entry(res, len(prev_open)))
