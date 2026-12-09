@@ -28,18 +28,46 @@ def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
-def request(method: str, url: str, retries: int = 5, **kw) -> requests.Response:
-    """HTTP with polite backoff on 429/503. Raises Blocked on 401/403/bot-challenge pages."""
+class RateLimited(SourceError):
+    """429/503 kept coming even after waiting. Temporary: the site asked us to slow down, it did not refuse us."""
+
+
+MIN_GAP = 0.5            # seconds between two requests to the same host
+MAX_GAP = 15.0
+MAX_WAIT = 300           # never sleep longer than this for one Retry-After
+_gap: dict[str, float] = {}
+_last: dict[str, float] = {}
+
+
+def _throttle(host: str) -> None:
+    wait = _last.get(host, 0) + _gap.get(host, MIN_GAP) - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _last[host] = time.time()
+
+
+def request(method: str, url: str, retries: int = 3, **kw) -> requests.Response:
+    """HTTP that adapts to the site.
+    403/401 or a bot-challenge page = refused -> Blocked immediately, never retried.
+    429/503 = 'slow down' -> wait (the site's Retry-After, else 30s/60s/120s), try again, and from then on send
+    requests to that host more slowly. Still limited after `retries` waits -> RateLimited (retried on a later pass/run)."""
     kw.setdefault("timeout", 30)
+    host = url.split("/")[2] if "//" in url else url
     for attempt in range(retries + 1):
+        _throttle(host)
         r = SESSION.request(method, url, **kw)
-        if r.status_code in (429, 503) and attempt < retries:
-            try:
-                wait = int(r.headers.get("Retry-After", ""))
-            except ValueError:
-                wait = 15 * (attempt + 1)
-            time.sleep(min(wait, 90))
-            continue
+        if r.status_code in (429, 503):
+            _gap[host] = min(max(_gap.get(host, MIN_GAP) * 2, 2.0), MAX_GAP)   # slow down for the rest of the run
+            if attempt < retries:
+                try:
+                    wait = int(r.headers.get("Retry-After", ""))
+                except ValueError:
+                    wait = 30 * 2 ** attempt
+                wait = min(wait, MAX_WAIT)
+                log(f"    {host}: HTTP {r.status_code}, waiting {wait}s then retrying ({attempt + 1}/{retries})")
+                time.sleep(wait)
+                continue
+            raise RateLimited(f"HTTP {r.status_code}: still rate-limited after {retries} waits")
         if r.status_code in (401, 403) or "cf_chl_opt" in r.text[:20000]:
             raise Blocked(f"HTTP {r.status_code}: site blocks automated access")
         r.raise_for_status()
