@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main    # latest main when the job starts (a queued run must not use the commit from when it was triggered)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -50,4 +52,5 @@ jobs:
           git config user.email "jobs-bot@users.noreply.github.com"
           git add data docs
           git diff --cached --quiet || git commit -m "Update jobs $(date -u +%F)"
+          git pull --rebase -X theirs origin main   # main may have moved during the run; our fresh data/docs win
           git push
