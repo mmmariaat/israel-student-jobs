@@ -2,7 +2,12 @@ name: Update jobs
 on:
   schedule:
     - cron: "0 5 * * *"      # every day 05:00 UTC (07:00/08:00 Israel time)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      render_only:
+        description: "Only rebuild the page from the saved data (no scraping)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,9 +25,18 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: playwright install --with-deps chromium
+      - name: Install browser
+        if: ${{ !inputs.render_only }}
+        run: playwright install --with-deps chromium
       - name: Collect jobs
-        run: python run.py | tee run.log
+        env:
+          RENDER_ONLY: ${{ inputs.render_only }}
+        run: |
+          if [ "$RENDER_ONLY" = "true" ]; then
+            python run.py --render-only | tee run.log
+          else
+            python run.py | tee run.log
+          fi
       - name: Coverage summary
         if: always()
         run: |
