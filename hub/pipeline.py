@@ -10,12 +10,12 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .classify import classify
-from .common import Blocked, Job, SourceResult, log
+from .common import Blocked, Job, RateLimited, SourceResult, log
 from .companies import COMPANIES
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 STORE = DATA / "jobs.json"
-MAX_DETAILS_PER_COMPANY = 150   # job pages read per company per run; the rest are read on the next run
+MAX_DETAILS_PER_COMPANY = 60    # job pages read per company per run; the rest are read on the next run
 MAX_AGE_DAYS = 90               # only keep jobs posted within the last ~3 months (jobs with no known date are kept)
 DROP_GUARD = 0.5                # if a company suddenly loses more than half its jobs, don't close them
 
@@ -56,7 +56,8 @@ def too_old(posted: str, today: date | None = None) -> bool:
 def coverage_entry(res: SourceResult, open_count: int) -> dict:
     scanned = res.scanned if res.scanned is not None else len(res.jobs)
     if res.error:
-        status = "BLOCKED" if res.error.startswith("BLOCKED") else "FAILED"
+        status = ("BLOCKED" if res.error.startswith("BLOCKED") else
+                  "RATE LIMITED" if res.error.startswith("RATE LIMITED") else "FAILED")
     elif res.expected is not None and scanned < res.expected:
         status = "INCOMPLETE"
     else:
@@ -71,6 +72,8 @@ def run_source(name: str, store: dict[str, dict]) -> SourceResult:
         res = fetch(name, cfg)
     except Blocked as e:
         return SourceResult(name, error=f"BLOCKED - {e}. Not bypassed; needs an official feed or a manual check.")
+    except RateLimited as e:
+        return SourceResult(name, error=f"RATE LIMITED - {e}. Temporary; will be tried again.")
     except Exception as e:  # noqa: BLE001 - one company failing must not stop the others
         return SourceResult(name, error=f"FAILED - {type(e).__name__}: {e}")
 
@@ -95,6 +98,8 @@ def run_source(name: str, store: dict[str, dict]) -> SourceResult:
         log(f"    reading {len(batch)} new job pages ({len(todo) - len(batch)} left for next run) ...")
         try:
             enrich(cfg, batch)
+        except (Blocked, RateLimited) as e:
+            res.notes.append(f"stopped reading job pages - {e}. The rest will be read on a later run.")
         except Exception as e:  # noqa: BLE001
             res.notes.append(f"could not read some job pages: {e}")
         if len(todo) > len(batch):
@@ -152,11 +157,11 @@ def run(only: list[str] | None = None) -> tuple[dict[str, dict], list[dict]]:
         log(f"    {name}: {len(res.jobs)} Israel jobs {('- ' + res.error) if res.error else ''} ({time.time() - t0:.0f}s)")
         results.append(res)
         time.sleep(2)
-    # Second pass: sites that throttled us (429) or failed are given another try after a pause. Blocked ones are not retried.
+    # Second pass: sites that rate-limited us (429) or failed get one more try after a longer pause. Blocked ones are not retried.
     retry = [i for i, r in enumerate(results) if r.error and not r.error.startswith("BLOCKED")]
     if retry:
-        log(f"Retrying {len(retry)} failed source(s) after a pause ...")
-        time.sleep(90)
+        log(f"Retrying {len(retry)} source(s) after a pause ...")
+        time.sleep(180)
         for i in retry:
             name = results[i].company
             res = run_source(name, store)

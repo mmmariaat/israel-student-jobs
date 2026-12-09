@@ -10,7 +10,7 @@ import re
 import time
 
 from ..classify import process_description
-from ..common import (Job, SourceResult, SourceError, date_from_epoch, date_from_posted_text, get_json, log)
+from ..common import (Blocked, Job, RateLimited, SourceResult, SourceError, date_from_epoch, date_from_posted_text, get_json, log)
 
 PAGE = 20
 MAX_PAGES = 100  # safety cap (2000 jobs)
@@ -82,11 +82,13 @@ def workday(company: str, cfg: dict) -> SourceResult:
     return res
 
 
-def workday_enrich(cfg: dict, jobs: list[Job], delay: float = 0.7) -> None:
+def workday_enrich(cfg: dict, jobs: list[Job], delay: float = 1.5) -> None:
     _, api = _wd_base(cfg)
     for j in jobs:
         try:
             info = get_json("GET", f"{api}{j.description}").get("jobPostingInfo", {})
+        except (Blocked, RateLimited):
+            raise                      # refused / rate-limited: stop reading pages for this company
         except Exception as e:  # noqa: BLE001 - one bad page must not lose the job
             log(f"    detail failed for {j.title[:50]}: {e}")
             continue
@@ -127,10 +129,12 @@ def eightfold(company: str, cfg: dict) -> SourceResult:
     return res
 
 
-def eightfold_enrich(cfg: dict, jobs: list[Job], delay: float = 0.7) -> None:
+def eightfold_enrich(cfg: dict, jobs: list[Job], delay: float = 1.5) -> None:
     for j in jobs:
         try:
             data = get_json("GET", f"{cfg['base']}/api/apply/v2/jobs/{j.source_id}", params={"domain": cfg["domain"]})
+        except (Blocked, RateLimited):
+            raise                      # refused / rate-limited: stop reading pages for this company
         except Exception as e:  # noqa: BLE001
             log(f"    detail failed for {j.title[:50]}: {e}")
             continue
