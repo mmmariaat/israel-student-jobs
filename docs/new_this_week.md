@@ -1,5 +1,5 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-09 · 15 roles_
+_2026-12-09 · 16 roles_
 
 *🎓 Student / Intern* (3)
 
@@ -8,7 +8,7 @@ _2026-12-09 · 15 roles_
    🔗 https://www.amazon.jobs/en/jobs/10622283/software-engineer-student-virtual-platforms-annapurna-labs
 
 • *Amazon* – Data Engineer Intern
-   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-03
+   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 1 yrs · 📅 2026-12-03
    🔗 https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern
 
 • *Marvell* – Signal Integrity Intern
@@ -21,7 +21,11 @@ _2026-12-09 · 15 roles_
    📍 Ramat Gan, Israel · 🎓 1 yrs · 📅 2026-12-09
    🔗 https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd
 
-*❓ Check requirements* (11)
+*❓ Check requirements* (12)
+
+• *Amazon* – Data Center Technician
+   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-09
+   🔗 https://www.amazon.jobs/en/jobs/10624572/data-center-technician
 
 • *Mobileye* – Research Engineer, Applied AI & Multimodal Models
    📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-09
