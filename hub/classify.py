@@ -39,14 +39,58 @@ GRAD_TITLE = re.compile(r"\b(new[- ]?grad|graduate|early career|entry[- ]level|u
 JUNIOR_TITLE = re.compile(r"\b(junior|jr\.?)(?=\W|$)|\bentry\b(?! (clerk|specialist))|ג'ונייר", re.I)
 
 YEARS_RE = re.compile(r"\b(\d{1,2})\s*(\+)?(?:\s*(?:-|–|to)\s*(\d{1,2}))?\s*(\+)?\s*(?:years?|yrs?)\b", re.I)
+WORD_NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "ten": 10}
+WORD_YEARS_RE = re.compile(r"\b(one|two|three|four|five|six|seven|eight|ten)\s*(\+)?\s*(?:years?|yrs?)\b", re.I)
+# "3+ Proven experience as ..." (the word "years" was dropped by the poster)
+BARE_YEARS_RE = re.compile(r"(?:^|[\s(])(\d{1,2})\s*\+\s*(?:proven|relevant|professional|hands-on|solid|strong)?\s*experience\b", re.I)
 
 
 def find_years(text: str) -> str:
-    m = YEARS_RE.search(text or "")
-    if not m:
-        return ""
-    out = m.group(1) + (f"-{m.group(3)}" if m.group(3) else "")
-    return out + ("+" if (m.group(2) or m.group(4)) else "")
+    text = text or ""
+    m = YEARS_RE.search(text)
+    if m:
+        out = m.group(1) + (f"-{m.group(3)}" if m.group(3) else "")
+        return out + ("+" if (m.group(2) or m.group(4)) else "")
+    m = WORD_YEARS_RE.search(text)
+    if m:
+        return str(WORD_NUM[m.group(1).lower()]) + ("+" if m.group(2) else "")
+    m = BARE_YEARS_RE.search(text)
+    return f"{m.group(1)}+" if m else ""
+
+
+# ---- Layer 2: read the requirements text when title + years do not settle it ----
+OPTIONAL_SPLIT = re.compile(r"\b(preferred|nice to have|bonus|an advantage|advantage)\b", re.I)
+REQ_STUDENT = re.compile(
+    r"(currently\s+(a\s+|an\s+)?(enrolled|studying)|(b\.?sc|m\.?sc|bachelor'?s?|master'?s?|degree)\s+student|"
+    r"\bstudent\s+(in|of|at)\b|final[- ]year|last year of (your|the) (degree|studies)|undergraduate student|סטודנט)", re.I)
+REQ_ENTRY = re.compile(
+    r"(no\s+(prior\s+|previous\s+|relevant\s+)?(work\s+|professional\s+)?experience\s+(is\s+)?(required|needed|necessary)|"
+    r"experience\s+is\s+not\s+(required|necessary)|\b0\s*[-–]\s*[12]\s*years|up to (1|one|2|two) years?|"
+    r"(fresh|recent)\s+(graduates?|grads?)|new\s+grads?|about to graduate|"
+    r"\bgraduate\b(?!\s+(degree|studies|school|program))|grade\s*sheet|academic transcript|entry[- ]level)", re.I)
+REQ_DEGREE = re.compile(r"\b(b\.?sc|bachelor'?s?|b\.?a\.?|b\.?eng|degree|engineering student)\b", re.I)
+REQ_ANY_EXP = re.compile(r"\b(experience|experienced|years?|proven|track record|expertise|expert|background in)\b", re.I)
+REQ_SENIOR = re.compile(
+    r"\b(extensive|substantial|significant|proven track record|track record|deep expertise|strong background|seasoned|"
+    r"experienced\s+\w+(\s+\w+)?\s+(engineer|developer|designer|manager)|mentor(ing)?|lead(ing)?\s+(a\s+|the\s+)?(team|projects?|initiatives?))\b",
+    re.I)
+
+
+def infer_from_requirements(job: Job) -> str | None:
+    """Best guess from the requirements text alone. None = nothing obvious (stays 'Check requirements')."""
+    req = OPTIONAL_SPLIT.split(job.requirements or "", maxsplit=1)[0]
+    req = req.replace("(no requirements heading)", "").strip()
+    if len(req) < 25:
+        return None
+    if REQ_STUDENT.search(req):
+        return "Student / Intern"
+    if REQ_SENIOR.search(req):
+        return "Experienced"
+    if REQ_ENTRY.search(req):
+        return "New Grad / Junior"
+    if REQ_DEGREE.search(req) and not REQ_ANY_EXP.search(req):
+        return "New Grad / Junior"      # only asks for a degree + skills, no experience at all
+    return None
 
 
 def extract_requirements(lines: list[str], max_chars: int = 1800) -> str:
@@ -89,6 +133,8 @@ def classify(job: Job) -> str:
         return "New Grad / Junior"
     if SENIOR_TITLE.search(title):
         return "Experienced"
+    if not job.years:
+        job.years = find_years(OPTIONAL_SPLIT.split(job.requirements or "", maxsplit=1)[0])
     first = job.years.split("-")[0].rstrip("+") if job.years else ""
     if job.student_hint:
         return "Student / Intern" if "student" in (job.requirements + title).lower() else "New Grad / Junior"
@@ -98,5 +144,5 @@ def classify(job: Job) -> str:
             return "New Grad / Junior"      # 0-1 years
         if n >= 3:
             return "Experienced"
-        # exactly 2 years: borderline, stays visible as "Unclear - check"
-    return "Unclear - check"
+        return "Unclear - check"        # exactly 2 years: borderline, shown in the 2-3 years level
+    return infer_from_requirements(job) or "Unclear - check"

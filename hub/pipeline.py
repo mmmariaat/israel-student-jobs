@@ -40,6 +40,8 @@ def reclassify(store: dict[str, dict]) -> None:
         j = Job(rec["company"], rec["source_id"], rec["title"], rec["location"], rec["url"], years=rec["years"],
                 requirements=rec["requirements"], student_hint=rec["student_hint"])
         rec["category"] = classify(j)
+        if not rec["years"] and j.years:      # years found by reading the requirements text
+            rec["years"] = j.years
 
 
 def coverage_entry(res: SourceResult, open_count: int) -> dict:

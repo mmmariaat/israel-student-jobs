@@ -1,5 +1,5 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-09 · 18 roles_
+_2026-12-09 · 15 roles_
 
 *🎓 Student / Intern* (3)
 
@@ -21,7 +21,7 @@ _2026-12-09 · 18 roles_
    📍 Ramat Gan, Israel · 🎓 1 yrs · 📅 2026-12-09
    🔗 https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd
 
-*❓ Check requirements* (14)
+*❓ Check requirements* (11)
 
 • *Mobileye* – Research Engineer, Applied AI & Multimodal Models
    📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-09
@@ -47,14 +47,6 @@ _2026-12-09 · 18 roles_
    📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-08
    🔗 https://careers.wix.com/position/oracle-93eee5ac-c063-552b-9517-1eb363c39af7-T1791474744-744000158476089
 
-• *Wix* – Motion Designer - Base44
-   📍 Tel Aviv · 📅 2026-12-08
-   🔗 https://careers.wix.com/position/oracle-8c781ee6-bfd6-5973-a339-ad327f4d2a74-T1789488963-744000151316848
-
-• *Wix* – Full Stack Engineer - Wix Code
-   📍 Tel Aviv · 📅 2026-12-08
-   🔗 https://careers.wix.com/position/REF3097W-744000156782609
-
 • *Medtronic* – Electrical Engineer.
    📍 Caesarea, Haifa, Israel · 🎓 2+ yrs · 📅 2026-12-07
    🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Electrical-Engineer_R80129-1
@@ -66,10 +58,6 @@ _2026-12-09 · 18 roles_
 • *Intel* – Module Engineering Technician for Intel Kiryat Gat
    📍 Israel, Kiryat-Gat · 📅 2026-12-06
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Module-Engineering-Technician-for-Intel-Kiryat-Gat_JR0287165
-
-• *Amazon* – AWS Technical Instructor, Training and Certification
-   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-02
-   🔗 https://www.amazon.jobs/en/jobs/10619003/aws-technical-instructor-training-and-certification
 
 • *Mobileye* – Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)
    📍 Jerusalem, Israel · 📅 2026-12-02
