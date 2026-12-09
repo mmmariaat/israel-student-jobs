@@ -1,7 +1,7 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-08 · 19 roles_
+_2026-12-09 · 18 roles_
 
-*🎓 Student / Intern* (4)
+*🎓 Student / Intern* (3)
 
 • *Amazon* – Software Engineer Student, Virtual Platforms, Annapurna Labs
    📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 2 yrs · 📅 2026-12-07
@@ -15,11 +15,17 @@ _2026-12-08 · 19 roles_
    📍 Yokneam · 📅 2026-12-02
    🔗 https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465
 
-• *Amazon* – SoC Power Analysis Student, Graviton Server
-   📍 Haifa, Haifa, ISR · 📅 2026-12-01
-   🔗 https://www.amazon.jobs/en/jobs/10616374/soc-power-analysis-student-graviton-server
+*🌱 Entry level* (1)
 
-*❓ Check requirements* (15)
+• *Mobileye* – Control Algorithms Engineer
+   📍 Ramat Gan, Israel · 🎓 1 yrs · 📅 2026-12-09
+   🔗 https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd
+
+*❓ Check requirements* (14)
+
+• *Mobileye* – Research Engineer, Applied AI & Multimodal Models
+   📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-09
+   🔗 https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc
 
 • *Intel* – Manufacturing Technician for Intel Kiryat Gat
    📍 Israel, Kiryat-Gat · 📅 2026-12-08
@@ -72,11 +78,3 @@ _2026-12-08 · 19 roles_
 • *Mobileye* – Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)
    📍 Ramat Gan, Israel · 📅 2026-12-02
    🔗 https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974
-
-• *Medtronic* – Assembler
-   📍 Yoqneam Illit, North, Israel · 📅 2026-12-01
-   🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Yoqneam-Illit-North-Israel/Assembler_R83021-2
-
-• *Medtronic* – Assembler
-   📍 Yoqneam Illit, North, Israel · 📅 2026-12-01
-   🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Yoqneam-Illit-North-Israel/Assembler_R83035-1
