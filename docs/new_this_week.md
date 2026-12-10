@@ -1,7 +1,7 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-09 · 16 roles_
+_2026-12-10 · 14 roles_
 
-*🎓 Student / Intern* (3)
+*🎓 Student / Intern* (2)
 
 • *Amazon* – Software Engineer Student, Virtual Platforms, Annapurna Labs
    📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 2 yrs · 📅 2026-12-07
@@ -11,23 +11,31 @@ _2026-12-09 · 16 roles_
    📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 1 yrs · 📅 2026-12-03
    🔗 https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern
 
-• *Marvell* – Signal Integrity Intern
-   📍 Yokneam · 📅 2026-12-02
-   🔗 https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465
-
 *🌱 Entry level* (1)
 
 • *Mobileye* – Control Algorithms Engineer
    📍 Ramat Gan, Israel · 🎓 1 yrs · 📅 2026-12-09
    🔗 https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd
 
-*❓ Check requirements* (12)
+*❓ Check requirements* (11)
+
+• *Amazon* – ASIC Engineer, feature development
+   📍 Haifa, Haifa, ISR · 📅 2026-12-10
+   🔗 https://www.amazon.jobs/en/jobs/10625339/asic-engineer-feature-development
+
+• *Mobileye* – Talent Sourcer
+   📍 Haifa, Israel · 🎓 2 yrs · 📅 2026-12-10
+   🔗 https://jobs.eu.lever.co/mobileye/41982764-a50f-4bf3-8edf-b4c97b989f42
+
+• *Wix* – B2B Performance Marketer - Base44
+   📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-10
+   🔗 https://careers.wix.com/position/oracle-376c470e-478f-5a26-bf9f-0e03811780f3-T1796806213-744000166240199
 
 • *Amazon* – Data Center Technician
    📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-09
    🔗 https://www.amazon.jobs/en/jobs/10624572/data-center-technician
 
-• *Mobileye* – Research Engineer, Applied AI & Multimodal Models
+• *Mobileye* – Research Engineer, Model Interpretability & Multimodal AI
    📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-09
    🔗 https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc
 
@@ -47,26 +55,10 @@ _2026-12-09 · 16 roles_
    📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-08
    🔗 https://careers.wix.com/position/oracle-15a3e81f-47e3-5b76-9d2b-097a0646aeca-T1796110270-744000164750068
 
-• *Wix* – Business Analyst - Wix Marketing
-   📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-08
-   🔗 https://careers.wix.com/position/oracle-93eee5ac-c063-552b-9517-1eb363c39af7-T1791474744-744000158476089
-
 • *Medtronic* – Electrical Engineer.
    📍 Caesarea, Haifa, Israel · 🎓 2+ yrs · 📅 2026-12-07
    🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Electrical-Engineer_R80129-1
 
-• *Mobileye* – Talent Acquisition Partner - Temporary (1 year)
-   📍 Haifa, Israel · 📅 2026-12-07
-   🔗 https://jobs.eu.lever.co/mobileye/cf01096c-6ec5-4cb0-8692-f2a1efa65ac3
-
 • *Intel* – Module Engineering Technician for Intel Kiryat Gat
    📍 Israel, Kiryat-Gat · 📅 2026-12-06
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Module-Engineering-Technician-for-Intel-Kiryat-Gat_JR0287165
-
-• *Mobileye* – Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)
-   📍 Jerusalem, Israel · 📅 2026-12-02
-   🔗 https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521
-
-• *Mobileye* – Deep Learning Algorithm Engineer – Sensing Group (Temporary Position)
-   📍 Ramat Gan, Israel · 📅 2026-12-02
-   🔗 https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974
