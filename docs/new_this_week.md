@@ -1,15 +1,19 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-10 · 14 roles_
+_2026-12-11 · 16 roles_
 
-*🎓 Student / Intern* (2)
+*🎓 Student / Intern* (3)
+
+• *Intel* – FAB 28 Capital Strategic Planning data analyst - Msc Student position
+   📍 Israel, Kiryat-Gat · 📅 2026-12-11
+   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/FAB-28-Capital-Strategic-Planning-data-analyst---Msc-Student-position_JR0289839
+
+• *Intel* – Layout Student
+   📍 Israel, Haifa · 🎓 5 yrs · 📅 2026-12-11
+   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Layout-Student_JR0289701
 
 • *Amazon* – Software Engineer Student, Virtual Platforms, Annapurna Labs
    📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 2 yrs · 📅 2026-12-07
    🔗 https://www.amazon.jobs/en/jobs/10622283/software-engineer-student-virtual-platforms-annapurna-labs
-
-• *Amazon* – Data Engineer Intern
-   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 1 yrs · 📅 2026-12-03
-   🔗 https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern
 
 *🌱 Entry level* (1)
 
@@ -17,7 +21,11 @@ _2026-12-10 · 14 roles_
    📍 Ramat Gan, Israel · 🎓 1 yrs · 📅 2026-12-09
    🔗 https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd
 
-*❓ Check requirements* (11)
+*❓ Check requirements* (12)
+
+• *Amazon* – Electrical/Mechanical Engineering Technician - Data Center, TLV DCEO
+   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 2+ yrs · 📅 2026-12-11
+   🔗 https://www.amazon.jobs/en/jobs/10624315/electrical-mechanical-engineering-technician-data-center-tlv-dceo
 
 • *Amazon* – ASIC Engineer, feature development
    📍 Haifa, Haifa, ISR · 📅 2026-12-10
