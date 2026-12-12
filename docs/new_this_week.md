@@ -1,7 +1,7 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-11 · 16 roles_
+_2026-12-12 · 15 roles_
 
-*🎓 Student / Intern* (3)
+*🎓 Student / Intern* (2)
 
 • *Intel* – FAB 28 Capital Strategic Planning data analyst - Msc Student position
    📍 Israel, Kiryat-Gat · 📅 2026-12-11
@@ -10,10 +10,6 @@ _2026-12-11 · 16 roles_
 • *Intel* – Layout Student
    📍 Israel, Haifa · 🎓 5 yrs · 📅 2026-12-11
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Layout-Student_JR0289701
-
-• *Amazon* – Software Engineer Student, Virtual Platforms, Annapurna Labs
-   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 2 yrs · 📅 2026-12-07
-   🔗 https://www.amazon.jobs/en/jobs/10622283/software-engineer-student-virtual-platforms-annapurna-labs
 
 *🌱 Entry level* (1)
 
