@@ -27,6 +27,7 @@ open docs/index.html
 |---|---|---|
 | Amazon, Marvell, Intel, Medtronic | official job APIs, filtered by the site's own Israel location filter | site's total == jobs read |
 | Mobileye (Lever), Monday.com (Ashby), Anthropic (Greenhouse) | public board feeds, full list | whole board read, Israel filtered by location text |
+| Stratasys, Novocure, ICL | SAP SuccessFactors career site, searched with its Israel location filter | site's "Results 1 to N of N" == jobs read |
 | Wix | public page rendered in a browser | Tel Aviv page's own count == cards rendered |
 | NVIDIA, Applied Materials | Eightfold API | **BLOCKED (HTTP 403)** - see below |
 
@@ -36,6 +37,10 @@ shown in red on the page and in the Actions summary. Jobs are never silently dro
 ## Known gaps
 - **NVIDIA and Applied Materials** refuse automated access (403). This tool does not bypass bot protection. Options:
   ask the companies for a feed / RSS, use their official email job alerts, or add the open positions by hand.
+- **Tower Semiconductor, SolarEdge and Nova** career sites sit behind a Cloudflare challenge ("Just a moment..."), and we
+  found no public job feed for them. Not bypassed; needs an official feed or manual entries.
+- **KLA and Broadcom** (Workday) were added but could not be tested from the dev network (HTTP 429); check their
+  coverage row after the first Actions run.
 - **Wix** renders fewer positions than its own header claims (94 vs 79). Tel Aviv is verified separately; other
   Israeli Wix cities, if any, cannot be verified.
 - **Medtronic** sits behind Cloudflare and may block some runs (e.g. from cloud IPs) - it then shows as BLOCKED.
