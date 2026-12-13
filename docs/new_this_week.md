@@ -1,5 +1,5 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-12 · 15 roles_
+_2026-12-13 · 15 roles_
 
 *🎓 Student / Intern* (2)
 
