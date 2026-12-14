@@ -1,7 +1,11 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-13 · 19 roles_
+_2026-12-14 · 19 roles_
 
-*🎓 Student / Intern* (1)
+*🎓 Student / Intern* (2)
+
+• *Stratasys* – R&D Student
+   📍 Rehovot, IL · 🎓 5 yrs · 📅 2026-12-15
+   🔗 https://careers.stratasys.com/job/Rehovot-R&D-Student/1458253600/
 
 • *Intel* – Layout Student
    📍 Israel, Haifa · 🎓 5 yrs · 📅 2026-12-11
@@ -21,7 +25,11 @@ _2026-12-13 · 19 roles_
    📍 Haifa, IL · 📅 2026-12-08
    🔗 https://careers.icl-group.com/job/Haifa-%D7%A2%D7%95%D7%91%D7%93_%D7%AA-%D7%99%D7%A6%D7%95%D7%A8-%D7%9C%D7%90%D7%AA%D7%A8-%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1379508357/
 
-*❓ Check requirements* (15)
+*❓ Check requirements* (14)
+
+• *Amazon* – Applied Scientist, Personalization, Personalization Strategic Initiatives Science
+   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-15
+   🔗 https://www.amazon.jobs/en/jobs/10628124/applied-scientist-personalization-personalization-strategic-initiatives-science
 
 • *Wix* – Collector - Base44
    📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-13
@@ -74,11 +82,3 @@ _2026-12-13 · 19 roles_
 • *Medtronic* – Electrical Engineer.
    📍 Caesarea, Haifa, Israel · 🎓 2+ yrs · 📅 2026-12-07
    🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Electrical-Engineer_R80129-1
-
-• *ICL* – מתאם.ת שירות לקוחות ולוגיסטיקה לאתר דשנים
-   📍 Haifa, IL · 📅 2026-12-06
-   🔗 https://careers.icl-group.com/job/Haifa-%D7%9E%D7%AA%D7%90%D7%9D_%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%9C%D7%90%D7%AA%D7%A8-%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1369260857/
-
-• *Intel* – Module Engineering Technician for Intel Kiryat Gat
-   📍 Israel, Kiryat-Gat · 📅 2026-12-06
-   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Module-Engineering-Technician-for-Intel-Kiryat-Gat_JR0287165
