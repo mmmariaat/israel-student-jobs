@@ -1,5 +1,5 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-16 · 16 roles_
+_2026-12-17 · 18 roles_
 
 *🎓 Student / Intern* (3)
 
@@ -15,21 +15,33 @@ _2026-12-16 · 16 roles_
    📍 Israel, Haifa · 🎓 5 yrs · 📅 2026-12-11
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Layout-Student_JR0289701
 
-*🌱 Entry level* (3)
+*🌱 Entry level* (2)
+
+• *Amazon* – Cloud Software Engineer, Annapurna Labs
+   📍 Haifa, Haifa, ISR · 🎓 1+ yrs · 📅 2026-12-17
+   🔗 https://www.amazon.jobs/en/jobs/10614027/cloud-software-engineer-annapurna-labs
 
 • *Amazon* – Product Engineer
    📍 Haifa, Haifa, ISR · 📅 2026-12-16
    🔗 https://www.amazon.jobs/en/jobs/10625338/product-engineer
 
-• *KLA* – Talent Acquisition Coordinator
-   📍 Yavne, Israel · 🎓 1-3 yrs · 📅 2026-12-09
-   🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Talent-Acquisition-Coordinator_2642114-1
+*❓ Check requirements* (13)
 
-• *Stratasys* – Floor controller planner (TAPI)
-   📍 (On-Site) Kiryat Gat, IL, IL · 🎓 1 yrs · 📅 2026-12-09
-   🔗 https://careers.stratasys.com/job/%28On-Site%29-Kiryat-Gat-Floor-controller-planner-%28TAPI%29-IL/1449277600/
+• *ICL* – מהנדס/ת תהליך מתחיל/ה לאתרי החברה
+   📍 IL · 📅 2026-12-17
+   🔗 https://careers.icl-group.com/job/%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%AA%D7%94%D7%9C%D7%99%D7%9A-%D7%9E%D7%AA%D7%97%D7%99%D7%9C%D7%94-%D7%9C%D7%90%D7%AA%D7%A8%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/1380345157/
 
-*❓ Check requirements* (10)
+• *Mobileye* – Data & ML Engineer
+   📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-17
+   🔗 https://jobs.eu.lever.co/mobileye/1e12a744-eebb-45a4-b4e0-22555c82e0c2
+
+• *Mobileye* – Software Developer (Development Infrastructure) - Temporary Position
+   📍 Jerusalem, Israel · 🎓 2+ yrs · 📅 2026-12-17
+   🔗 https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7
+
+• *Mobileye* – Software Engineer - AI & Algorithm Validation
+   📍 Jerusalem, Israel · 🎓 2 yrs · 📅 2026-12-17
+   🔗 https://jobs.eu.lever.co/mobileye/020c7ce6-e22e-4999-ad1d-5c4816334ddd
 
 • *Amazon* – Data Scientist, Prime Video Sports
    📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-16
@@ -66,7 +78,3 @@ _2026-12-16 · 16 roles_
 • *Wix* – B2B Performance Marketer - Base44
    📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-10
    🔗 https://careers.wix.com/position/oracle-376c470e-478f-5a26-bf9f-0e03811780f3-T1796806213-744000166240199
-
-• *Amazon* – Data Center Technician
-   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-09
-   🔗 https://www.amazon.jobs/en/jobs/10624572/data-center-technician
