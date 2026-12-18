@@ -1,5 +1,5 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-17 · 18 roles_
+_2026-12-18 · 14 roles_
 
 *🎓 Student / Intern* (3)
 
@@ -25,7 +25,7 @@ _2026-12-17 · 18 roles_
    📍 Haifa, Haifa, ISR · 📅 2026-12-16
    🔗 https://www.amazon.jobs/en/jobs/10625338/product-engineer
 
-*❓ Check requirements* (13)
+*❓ Check requirements* (9)
 
 • *ICL* – מהנדס/ת תהליך מתחיל/ה לאתרי החברה
    📍 IL · 📅 2026-12-17
@@ -34,10 +34,6 @@ _2026-12-17 · 18 roles_
 • *Mobileye* – Data & ML Engineer
    📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-17
    🔗 https://jobs.eu.lever.co/mobileye/1e12a744-eebb-45a4-b4e0-22555c82e0c2
-
-• *Mobileye* – Software Developer (Development Infrastructure) - Temporary Position
-   📍 Jerusalem, Israel · 🎓 2+ yrs · 📅 2026-12-17
-   🔗 https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7
 
 • *Mobileye* – Software Engineer - AI & Algorithm Validation
    📍 Jerusalem, Israel · 🎓 2 yrs · 📅 2026-12-17
@@ -66,15 +62,3 @@ _2026-12-17 · 18 roles_
 • *ICL* – מהנדס/ת אחזקה למפעל הדשנים באתר רותם
    📍 Dimona, IL · 📅 2026-12-11
    🔗 https://careers.icl-group.com/job/Dimona-%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C-%D7%94%D7%93%D7%A9%D7%A0%D7%99%D7%9D-%D7%91%D7%90%D7%AA%D7%A8-%D7%A8%D7%95%D7%AA%D7%9D/1377381957/
-
-• *Amazon* – ASIC Engineer, feature development
-   📍 Haifa, Haifa, ISR · 📅 2026-12-10
-   🔗 https://www.amazon.jobs/en/jobs/10625339/asic-engineer-feature-development
-
-• *ICL* – עובד/ת אחזקה צנרת לאלקטרוליזה
-   📍 Sdom, IL · 📅 2026-12-10
-   🔗 https://careers.icl-group.com/job/Sdom-%D7%A2%D7%95%D7%91%D7%93%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%A6%D7%A0%D7%A8%D7%AA-%D7%9C%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%9C%D7%99%D7%96%D7%94/1377246857/
-
-• *Wix* – B2B Performance Marketer - Base44
-   📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-10
-   🔗 https://careers.wix.com/position/oracle-376c470e-478f-5a26-bf9f-0e03811780f3-T1796806213-744000166240199
