@@ -1,86 +1,93 @@
 {
- "updated": "2026-12-19 13:06",
+ "updated": "2026-12-21 14:56",
  "coverage": [
   {
    "company": "Wix",
    "status": "OK",
-   "israel_jobs": 39,
-   "scanned": 39,
-   "site_reports": 39,
+   "israel_jobs": 38,
+   "scanned": 38,
+   "site_reports": 38,
    "message": "",
    "notes": [
-    "34 outside Israel skipped: Cedar Rapids, Dnipro, Dublin, Krakow, Kyiv, London, Lviv, Miami, New York, Tokyo, US, Vilnius",
+    "35 outside Israel skipped: Cedar Rapids, Dnipro, Dublin, Krakow, Kyiv, London, Lviv, Miami, New York, Tokyo, US, Vilnius",
     "Wix's own list says 88 positions but only renders 73 of them (site quirk). Tel Aviv is verified on its own page; other Israeli cities, if any, cannot be - check manually"
    ],
-   "open_total": 39
+   "open_total": 38
   },
   {
    "company": "Monday.com",
    "status": "OK",
-   "israel_jobs": 46,
-   "scanned": 46,
+   "israel_jobs": 45,
+   "scanned": 45,
    "site_reports": null,
    "message": "",
    "notes": [
-    "161 jobs on the whole board, 50 in Israel",
+    "162 jobs on the whole board, 49 in Israel",
     "4 jobs skipped: posted more than 90 days ago"
    ],
-   "open_total": 46
+   "open_total": 45
   },
   {
    "company": "Amazon",
    "status": "INCOMPLETE",
-   "israel_jobs": 83,
-   "scanned": 83,
-   "site_reports": 142,
+   "israel_jobs": 84,
+   "scanned": 84,
+   "site_reports": 143,
    "message": "",
    "notes": [
     "59 jobs skipped: posted more than 90 days ago"
    ],
-   "open_total": 83
+   "open_total": 84
   },
   {
    "company": "Mobileye",
    "status": "OK",
-   "israel_jobs": 74,
-   "scanned": 74,
+   "israel_jobs": 65,
+   "scanned": 65,
    "site_reports": null,
    "message": "",
    "notes": [
-    "155 jobs on the whole board, 139 in Israel",
-    "65 jobs skipped: posted more than 90 days ago"
+    "137 jobs on the whole board, 120 in Israel",
+    "55 jobs skipped: posted more than 90 days ago"
    ],
-   "open_total": 74
+   "open_total": 65
   },
   {
    "company": "Marvell",
-   "status": "RATE LIMITED",
-   "israel_jobs": 0,
-   "scanned": 0,
-   "site_reports": null,
-   "message": "RATE LIMITED - HTTP 429: still rate-limited after 3 waits. Temporary; will be tried again.",
-   "notes": [],
+   "status": "OK",
+   "israel_jobs": 10,
+   "scanned": 10,
+   "site_reports": 10,
+   "message": "",
+   "notes": [
+    "filter used: Country"
+   ],
    "open_total": 10
   },
   {
    "company": "Medtronic",
-   "status": "RATE LIMITED",
-   "israel_jobs": 0,
-   "scanned": 0,
-   "site_reports": null,
-   "message": "RATE LIMITED - HTTP 429: still rate-limited after 3 waits. Temporary; will be tried again.",
-   "notes": [],
-   "open_total": 13
+   "status": "OK",
+   "israel_jobs": 12,
+   "scanned": 12,
+   "site_reports": 12,
+   "message": "",
+   "notes": [
+    "filter used: locationCountry"
+   ],
+   "open_total": 12
   },
   {
    "company": "Intel",
-   "status": "RATE LIMITED",
-   "israel_jobs": 0,
-   "scanned": 0,
-   "site_reports": null,
-   "message": "RATE LIMITED - HTTP 429: still rate-limited after 3 waits. Temporary; will be tried again.",
-   "notes": [],
-   "open_total": 21
+   "status": "OK",
+   "israel_jobs": 22,
+   "scanned": 22,
+   "site_reports": 22,
+   "message": "",
+   "notes": [
+    "filter used: locations",
+    "stopped reading job pages - HTTP 429: still rate-limited after 3 waits. The rest will be read on a later run."
+   ],
+   "open_total": 22
   },
   {
    "company": "KLA",
@@ -105,12 +112,12 @@
   {
    "company": "Stratasys",
    "status": "OK",
-   "israel_jobs": 18,
-   "scanned": 18,
-   "site_reports": 18,
+   "israel_jobs": 16,
+   "scanned": 16,
+   "site_reports": 16,
    "message": "",
    "notes": [],
-   "open_total": 18
+   "open_total": 16
   },
   {
    "company": "Novocure",
@@ -125,12 +132,12 @@
   {
    "company": "ICL",
    "status": "OK",
-   "israel_jobs": 25,
-   "scanned": 25,
-   "site_reports": 25,
+   "israel_jobs": 24,
+   "scanned": 24,
+   "site_reports": 24,
    "message": "",
    "notes": [],
-   "open_total": 25
+   "open_total": 24
   }
  ],
  "jobs": {
@@ -148,7 +155,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -166,7 +173,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -184,7 +191,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -220,7 +227,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -238,7 +245,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -256,7 +263,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -274,7 +281,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -292,7 +299,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -311,8 +318,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Wix:744000163823249": {
    "company": "Wix",
@@ -329,8 +336,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Wix:744000163704673": {
    "company": "Wix",
@@ -346,7 +353,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -364,7 +371,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -382,7 +389,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -400,7 +407,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -418,7 +425,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -454,7 +461,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -472,7 +479,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -490,7 +497,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -508,7 +515,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -544,7 +551,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -562,7 +569,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -616,7 +623,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -634,7 +641,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -652,7 +659,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -670,7 +677,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -688,7 +695,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -706,7 +713,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -742,7 +749,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -760,7 +767,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -778,7 +785,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -814,7 +821,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -832,7 +839,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -850,7 +857,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -868,7 +875,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -904,7 +911,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -923,8 +930,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-22",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Monday.com:8b40e96c-9bd8-469d-b862-a9489e69c148": {
    "company": "Monday.com",
@@ -940,7 +947,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -958,7 +965,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -976,7 +983,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -994,14 +1001,14 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
   "Monday.com:d8e1cd08-bd82-4045-a8c0-a64a30f771e2": {
    "company": "Monday.com",
    "source_id": "d8e1cd08-bd82-4045-a8c0-a64a30f771e2",
-   "title": "MM Account Executive - Israel Market",
+   "title": "Account Executive - Israel Market",
    "location": "Tel Aviv",
    "url": "https://jobs.ashbyhq.com/monday.com/d8e1cd08-bd82-4045-a8c0-a64a30f771e2",
    "department": "Consulting",
@@ -1012,7 +1019,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1048,7 +1055,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1066,7 +1073,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1084,7 +1091,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1102,7 +1109,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1120,7 +1127,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1138,7 +1145,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1174,7 +1181,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1204,13 +1211,13 @@
    "url": "https://jobs.ashbyhq.com/monday.com/5ecc498e-a92f-46fe-ab8c-5669c64f5ff2",
    "department": "R&D",
    "posted": "2026-10-22",
-   "requirements": "5+ years of software engineering experience, with a track record of shipping production features at scale Proficiency in server-side and client-side development - TypeScript, Node.js, React, or similar technologies Experience building and operating distributed, event-driven systems and background workers at scale Strong observability mindset - you can trace a latency or reliability issue end-to-end using logs, metrics, and traces Drive engineering excellence, reliability, and performance across fast-moving codebases Strong communication skills, team mindset, and empathy Hands-on experience integrating LLMs or AI/ML models into production software (prompt engineering, streaming APIs, cost/latency tradeoffs) Experience building notification systems, or third-party platform integrations at scale Familiarity with GraphQL APIs, ideally in a federated architecture Comfortable working across both backend systems and product-facing features If this sounds like your kind of challenge, we’re looking for a Senior Software Engineer to join us and help shape how millions of people communicate and collaborate at work.",
+   "requirements": "5+ years of software engineering experience, with a track record of shipping production features at scale Proficiency in server-side and client-side development - TypeScript, Node.js, React, or similar technologies Experience building and operating distributed, event-driven systems and background workers at scale Strong observability mindset - you can trace a latency or reliability issue end-to-end using logs, metrics, and traces Drive engineering excellence, reliability, and performance across fast-moving codebases Strong communication skills, team mindset, and empathy Hands-on experience integrating LLMs or AI/ML models into production software (prompt engineering, streaming APIs, cost/latency tradeoffs) Experience building notification systems, or third-party platform integrations at scale Familiarity with GraphQL APIs, ideally in a federated architecture Comfortable working across both backend systems and product-facing features If this sounds like your kind of challenge, we’re looking for a Senior Software Engineer to join us and help shape how millions of people communicate and collaborate at work. #LI-DNI",
    "years": "5+",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1228,7 +1235,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1246,7 +1253,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1264,7 +1271,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1283,8 +1290,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Monday.com:92872fcc-c237-4488-92dc-a2cdd5d33dff": {
    "company": "Monday.com",
@@ -1300,7 +1307,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1336,7 +1343,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1354,7 +1361,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1390,7 +1397,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1426,7 +1433,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1462,7 +1469,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1481,8 +1488,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-12",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Monday.com:6f3c83a1-31c2-4ad8-938a-64b7ebfbd92f": {
    "company": "Monday.com",
@@ -1498,7 +1505,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1516,7 +1523,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1534,7 +1541,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1552,7 +1559,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1570,7 +1577,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1588,7 +1595,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1600,13 +1607,13 @@
    "url": "https://jobs.ashbyhq.com/monday.com/d1dda5b9-f544-41de-928d-96735f8b28bb",
    "department": "Big Brain",
    "posted": "2026-12-02",
-   "requirements": "6+ years of backend or full-stack engineering, owning cloud-native production systems at scale (AWS, Kubernetes, Docker, CI/CD). Hands-on with LLMs and agents: agent frameworks (LangChain/LangGraph or similar), tool calling, prompt and context engineering, evals, and LLM observability. Strong system design: APIs, SDKs, and platforms that many teams consume, evolved without breaking anyone. Solid auth knowledge (OAuth2/OIDC, JWT, service-to-service, least privilege) and a security-first mindset with sensitive data and credentials. Strong ownership: you take ambiguous problems from idea to production and keep them healthy. Strong communicator and collaborator, with experience leading technical initiatives or mentoring. Heavy daily user of AI coding tools (Claude Code, Cursor, or similar). Advantages MCP: building servers or gateways, OAuth for MCP, and tool governance. Policy and entitlements: OPA/Rego, SCIM, RBAC/ABAC, or identity governance platforms. Agent security: sandboxed code execution, agent identity and delegation, human-in-the-loop approvals, and audit trails. Data platforms: Snowflake, data-access governance (Satori or similar), and Kafka/CDC. Internal platforms and SDKs: owning release and versioning across many consumers.",
+   "requirements": "6+ years of backend or full-stack engineering, owning cloud-native production systems at scale (AWS, Kubernetes, Docker, CI/CD). Hands-on with LLMs and agents: agent frameworks (LangChain/LangGraph or similar), tool calling, prompt and context engineering, evals, and LLM observability. Strong system design: APIs, SDKs, and platforms that many teams consume, evolved without breaking anyone. Solid auth knowledge (OAuth2/OIDC, JWT, service-to-service, least privilege) and a security-first mindset with sensitive data and credentials. Strong ownership: you take ambiguous problems from idea to production and keep them healthy. Strong communicator and collaborator, with experience leading technical initiatives or mentoring. Heavy daily user of AI coding tools (Claude Code, Cursor, or similar). Advantages: MCP: building servers or gateways, OAuth for MCP, and tool governance. Policy and entitlements: OPA/Rego, SCIM, RBAC/ABAC, or identity governance platforms. Agent security: sandboxed code execution, agent identity and delegation, human-in-the-loop approvals, and audit trails. Data platforms: Snowflake, data-access governance (Satori or similar), and Kafka/CDC. Internal platforms and SDKs: owning release and versioning across many consumers. #LI-DNI",
    "years": "6+",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1624,7 +1631,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1642,7 +1649,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1660,7 +1667,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1678,7 +1685,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1696,7 +1703,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1714,7 +1721,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1732,7 +1739,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1768,7 +1775,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1804,7 +1811,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1822,7 +1829,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1840,7 +1847,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1858,7 +1865,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1876,7 +1883,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1894,7 +1901,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1930,7 +1937,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -1966,7 +1973,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2020,7 +2027,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2056,7 +2063,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2074,7 +2081,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2092,7 +2099,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2110,7 +2117,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2128,7 +2135,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2146,7 +2153,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2164,7 +2171,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2182,7 +2189,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2200,7 +2207,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2218,7 +2225,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2236,7 +2243,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2254,7 +2261,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2272,7 +2279,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2290,7 +2297,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2308,7 +2315,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2326,7 +2333,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2344,7 +2351,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2362,7 +2369,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2380,7 +2387,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2398,7 +2405,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2416,7 +2423,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2434,7 +2441,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2452,7 +2459,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2470,7 +2477,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2488,7 +2495,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2506,7 +2513,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2524,7 +2531,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2542,7 +2549,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2578,7 +2585,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2596,7 +2603,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2614,7 +2621,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2650,7 +2657,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2668,7 +2675,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2722,7 +2729,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2740,7 +2747,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2758,7 +2765,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2776,7 +2783,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2812,7 +2819,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2830,7 +2837,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2866,7 +2873,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2884,7 +2891,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2902,7 +2909,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2920,7 +2927,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2938,7 +2945,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2956,7 +2963,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -2992,7 +2999,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3010,7 +3017,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3028,7 +3035,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3046,7 +3053,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3064,7 +3071,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3082,7 +3089,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3100,7 +3107,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3118,7 +3125,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3136,7 +3143,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-09-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3154,7 +3161,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3172,7 +3179,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3190,7 +3197,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3209,8 +3216,8 @@
    "category": "New Grad / Junior",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:0786ba33-80e3-4c34-a25f-44b4c5d49723": {
    "company": "Mobileye",
@@ -3226,7 +3233,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3244,7 +3251,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3280,7 +3287,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3298,7 +3305,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3316,7 +3323,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3334,7 +3341,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3370,7 +3377,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3388,7 +3395,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3406,7 +3413,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3424,7 +3431,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3442,7 +3449,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3460,7 +3467,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3478,7 +3485,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3496,7 +3503,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3515,8 +3522,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-22",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:abe9ac0a-0991-47fb-a7c4-633ce93b1e55": {
    "company": "Mobileye",
@@ -3532,7 +3539,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3551,8 +3558,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:ebef8b2d-9655-4fa8-a4b2-618291b9281e": {
    "company": "Mobileye",
@@ -3568,7 +3575,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3586,7 +3593,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3605,8 +3612,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:a7d5dc9d-6f9f-4572-8932-71f57cc6c7db": {
    "company": "Mobileye",
@@ -3640,7 +3647,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3658,7 +3665,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3784,7 +3791,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3802,7 +3809,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3820,7 +3827,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3874,7 +3881,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3892,7 +3899,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3910,7 +3917,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3928,7 +3935,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -3982,7 +3989,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4000,7 +4007,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4018,7 +4025,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4036,7 +4043,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4054,7 +4061,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4073,8 +4080,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:3f07f195-1b22-4c03-85fb-129a488d4b8a": {
    "company": "Mobileye",
@@ -4091,8 +4098,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:46bc20f4-a59e-41a5-996a-a56761167d8e": {
    "company": "Mobileye",
@@ -4109,8 +4116,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:d623a866-9435-4b6d-aab8-17b835a64509": {
    "company": "Mobileye",
@@ -4144,7 +4151,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4162,7 +4169,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4180,7 +4187,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4198,7 +4205,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4216,7 +4223,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4234,7 +4241,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4270,7 +4277,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4288,7 +4295,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4342,7 +4349,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4360,7 +4367,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4378,7 +4385,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4396,7 +4403,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4414,7 +4421,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4450,7 +4457,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4468,7 +4475,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4486,7 +4493,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4504,7 +4511,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4522,7 +4529,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4540,7 +4547,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4558,9 +4565,9 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-11",
-   "status": "closed",
-   "closed_on": "2026-12-13"
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
   },
   "Marvell:2604486": {
    "company": "Marvell",
@@ -4576,7 +4583,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4594,7 +4601,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4613,8 +4620,8 @@
    "category": "Experienced",
    "first_seen": "2026-10-18",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Marvell:2604479": {
    "company": "Marvell",
@@ -4630,7 +4637,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4648,7 +4655,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4666,7 +4673,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4720,7 +4727,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4738,7 +4745,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4756,7 +4763,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4775,8 +4782,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-09",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Medtronic:R80007-1": {
    "company": "Medtronic",
@@ -4792,7 +4799,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4810,7 +4817,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4828,7 +4835,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4846,7 +4853,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4864,43 +4871,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Medtronic:R78085": {
-   "company": "Medtronic",
-   "source_id": "R78085",
-   "title": "Senior AFFERA™ Therapy Account Consultant Cardiac Ablation Solutions",
-   "location": "Herzliya, Tel Aviv, Israel",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-AFFERA--Therapy-Account-Consultant-Cardiac-Ablation-Solutions_R78085",
-   "department": "",
-   "posted": "2026-09-21",
-   "requirements": "• International Board of Heart Rhythm Examiners (IBHRE) certification or equivalent credential. • Experience within the medical device, pharmaceutical, biotechnology, or life sciences industry. • Experience supporting mapping and ablation technologies in a customer-facing clinical environment. • Fluency in English; additional European languages are beneficial. • Proficiency with Customer Relationship Management (CRM) systems and standard business software applications. Physical Job Requirements The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position. ‌ Recruitment Fraud Alert We are aware of phishing scams targeting job seekers. Please keep the following in mind: Apply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses. Medtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitimate. If you receive a suspicious message claiming to be from Medtronic, do not respond, click links, or open attachments. If you have any questions, concerns regarding the authenticity of a communication alleged to have been made by or on behalf of Medtronic, please contact us immediately at AskHR@medtronic.com. ‌",
-   "years": "3+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-21",
-   "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Medtronic:R76497-1": {
-   "company": "Medtronic",
-   "source_id": "R76497-1",
-   "title": "Senior Mechanical Design Engineer",
-   "location": "Caesarea, Haifa, Israel",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Mechanical-Design-Engineer_R76497-1",
-   "department": "",
-   "posted": "2026-09-14",
-   "requirements": "(no requirements heading) Required Knowledge and Experience: • Bachelor’s degree in Mechanical Engineering or a related engineering discipline with a minimum of 4 years of relevant experience; or a Master’s degree with a minimum of 2 years of relevant experience; or a PhD with 0 years of relevant experience • Strong experience in mechanical product design and development, including precision-machined parts, sheet metal components, plastics, mechanisms, and mechanical assemblies • Strong knowledge and practical application of engineering drawings, GD&T, tolerance stack-up analysis, design for manufacturability, and design verification methods • Strong knowledge of common metal and plastic manufacturing processes and experience working with suppliers and manufacturing teams during development, product introduction, and released product support",
-   "years": "4",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-14",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4918,7 +4889,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -4937,8 +4908,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Intel:JR0289415": {
    "company": "Intel",
@@ -4955,8 +4926,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Intel:JR0289412": {
    "company": "Intel",
@@ -4973,8 +4944,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Intel:JR0287282": {
    "company": "Intel",
@@ -4990,7 +4961,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5027,8 +4998,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Intel:JR0289554": {
    "company": "Intel",
@@ -5044,7 +5015,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5080,7 +5051,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5117,8 +5088,8 @@
    "category": "Student / Intern",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Intel:JR0289426": {
    "company": "Intel",
@@ -5134,7 +5105,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5170,7 +5141,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5188,7 +5159,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5207,8 +5178,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-11-09",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Intel:JR0281401": {
    "company": "Intel",
@@ -5224,7 +5195,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5242,7 +5213,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5260,7 +5231,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5278,7 +5249,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5296,7 +5267,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5315,26 +5286,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-29",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Intel:JR0287310": {
-   "company": "Intel",
-   "source_id": "JR0287310",
-   "title": "Senior CPU Logic Design Engineer",
-   "location": "Israel, Haifa",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Haifa/Senior-CPU-Logic-Design-Engineer_JR0287310",
-   "department": "",
-   "posted": "2026-09-17",
-   "requirements": "• B.Sc. or M.Sc. in Electrical Engineering, Computer Engineering, or a related field. • At least 5 years of experience in RTL logic design and development using SystemVerilog. • Strong understanding of computer architecture, micro-architecture, and digital design principles. • Experience defining and implementing complex micro-architectural features. • Strong debugging and problem-solving skills. • Ability to independently drive features from definition through implementation and validation. • Excellent communication and teamwork skills. • Experience collaborating with architecture, validation, design, and post-silicon teams. • Experience with design partitioning and micro-architectural tradeoff analysis. • Experience developing functional validation and coverage plans together with verification teams. • Experience working on high-performance CPU or cache/memory subsystem designs. • Experience with timing closure, power optimization, and performance analysis. • Knowledge of power-aware RTL coding methodologies and power debugging techniques. • Familiarity with advanced design methodologies, scripting, and automation. • Experience working with geographically distributed and cross-functional engineering teams Job Type: Experienced Hire Shift: Shift 1 (Israel) Primary Location: Israel, Haifa Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust ",
-   "years": "5",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-17",
-   "last_seen": "2026-12-08",
    "status": "closed",
-   "closed_on": "2026-12-09"
+   "closed_on": "2026-12-21"
   },
   "Amazon:10618857": {
    "company": "Amazon",
@@ -5350,7 +5303,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5368,7 +5321,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5386,7 +5339,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5434,13 +5387,13 @@
    "url": "https://jobs.eu.lever.co/mobileye/d32309a5-c166-4289-ba2b-1a23c07f1b9c",
    "department": "IT & Information Security IT",
    "posted": "2026-11-19",
-   "requirements": "(no requirements heading) At least 3 years of proven experience as an IT Support Specialist, IT Technician, or in a similar IT support role Experience working in a global high-tech environment Strong knowledge of computer systems, Windows, macOS, hardware, mobile devices, and technical products and services Hands-on experience with Microsoft 365, Active Directory, networking, and Network Access Control (NAC) At least one year of experience supporting Linux environments Experience supporting conference-room and collaboration technologies, including Microsoft Teams, Zoom, and Webex",
+   "requirements": "(no requirements heading) At least 3 years of proven experience as an IT Support Specialist, IT Technician, or in a similar IT support role. Experience working in a global high-tech environment. Strong knowledge of computer systems, Windows, macOS, hardware, mobile devices, and technical products and services. Hands-on experience with Microsoft 365, Active Directory, networking, and Network Access Control (NAC). At least one year of experience supporting Linux environments. Experience supporting conference-room and collaboration technologies, including Microsoft Teams, Zoom, and Webex.",
    "years": "3",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5458,7 +5411,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5494,7 +5447,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5512,7 +5465,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5530,7 +5483,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5548,7 +5501,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5566,7 +5519,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5602,7 +5555,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5614,13 +5567,13 @@
    "url": "https://jobs.ashbyhq.com/monday.com/f584b569-eb43-43ac-9e0e-bde34f423174",
    "department": "R&D",
    "posted": "2026-12-10",
-   "requirements": "6+ years of backend software engineering, building and running production systems at scale. Strong hands-on experience with Node.js / TypeScript or another modern backend language. Solid understanding of distributed systems: consistency, idempotency, retries, asynchronous messaging and failure handling. Experience working and establishing SDLC flows using AI agents. Proven independence: you take an ambiguous problem, drive it all the way to production, and own the outcome. A product mindset: you care about the business result, not only the code. Clear communication, including with non-engineering stakeholders. Experience in payments, billing or fintech. Experience building admin-facing B2B SaaS products, including frontend work (React). Experience with event-driven architectures (e.g. Kafka) and observability tooling. Experience with relational databases and data modeling. Experience with workflow orchestration engines such as Temporal.",
+   "requirements": "6+ years of backend software engineering, building and running production systems at scale. Strong hands-on experience with Node.js / TypeScript or another modern backend language. Solid understanding of distributed systems: consistency, idempotency, retries, asynchronous messaging and failure handling. Experience working and establishing SDLC flows using AI agents. Proven independence: you take an ambiguous problem, drive it all the way to production, and own the outcome. A product mindset: you care about the business result, not only the code. Clear communication, including with non-engineering stakeholders. Experience in payments, billing or fintech. Experience building admin-facing B2B SaaS products, including frontend work (React). Experience with event-driven architectures (e.g. Kafka) and observability tooling. Experience with relational databases and data modeling. Experience with workflow orchestration engines such as Temporal. #LI-DNI",
    "years": "6+",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5638,7 +5591,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5656,7 +5609,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5692,7 +5645,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5710,7 +5663,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5764,7 +5717,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5801,8 +5754,8 @@
    "category": "Student / Intern",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Wix:744000166828348": {
    "company": "Wix",
@@ -5818,7 +5771,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -5836,25 +5789,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Medtronic:R66249-1": {
-   "company": "Medtronic",
-   "source_id": "R66249-1",
-   "title": "Israel Country Director EA & IHS Leader",
-   "location": "Herzliya, Tel Aviv, Israel",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Director-Enterprise-Accounts---Integrated-Health-Solutions--Israel_R66249-1",
-   "department": "",
-   "posted": "2026-06-08",
-   "requirements": "(no requirements heading) • Serve as executive sponsor for senior customer relationships, including C-suite stakeholders, focused on transformation, value creation, and multi-year collaboration rather than transactional engagement • Own forecasting, pipeline management, and multi-year growth plans with disciplined execution aligned with country, regional, and enterprise priorities • Senior commercial, strategy, or business leadership experience in healthcare, medtech, or related industries • Experience leading in a matrixed, cross-functional environment • Experience with integrated solutions, system-level selling, or value-based healthcare models • Experience working with large healthcare systems or integrated delivery networks Required Knowledge and Experience: • Requires advanced sales, business development, and leadership knowledge to lead cross-department initiatives in a complex healthcare environment",
-   "years": "8-12",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7276,16 +7211,16 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
   "Stratasys:1450794000": {
    "company": "Stratasys",
    "source_id": "1450794000",
-   "title": "Testing Engineer",
+   "title": "Testing Engineer-temp",
    "location": "Rehovot, IL, IL",
-   "url": "https://careers.stratasys.com/job/Rehovot-Testing-Engineer-IL/1450794000/",
+   "url": "https://careers.stratasys.com/job/Rehovot-Testing-Engineer-temp-IL/1450794000/",
    "department": "",
    "posted": "2026-11-15",
    "requirements": "(no requirements heading) • Engineering or Practical Engineering degree in a relevant field – required. • Experience with Excel – required. • Experience in hardware, system testing, and/or reliability testing. • 3+ years of experience in a similar role – an advantage.",
@@ -7294,7 +7229,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7312,7 +7247,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7330,7 +7265,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7348,7 +7283,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7366,7 +7301,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7384,7 +7319,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7402,7 +7337,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7420,7 +7355,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7438,7 +7373,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7456,7 +7391,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7474,7 +7409,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7510,7 +7445,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7529,8 +7464,8 @@
    "category": "New Grad / Junior",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Novocure:1453997100": {
    "company": "Novocure",
@@ -7546,7 +7481,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7564,7 +7499,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7582,7 +7517,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7600,7 +7535,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7618,7 +7553,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7636,7 +7571,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7672,7 +7607,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7690,7 +7625,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7708,7 +7643,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7726,7 +7661,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7744,7 +7679,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7762,7 +7697,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7780,7 +7715,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7798,7 +7733,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7816,7 +7751,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7834,7 +7769,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7852,7 +7787,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7870,7 +7805,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7888,7 +7823,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7906,7 +7841,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7925,8 +7860,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "ICL:1377852557": {
    "company": "ICL",
@@ -7942,7 +7877,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7960,7 +7895,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7978,7 +7913,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -7996,7 +7931,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8014,7 +7949,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8033,8 +7968,8 @@
    "category": "New Grad / Junior",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "ICL:1359347357": {
    "company": "ICL",
@@ -8050,7 +7985,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8068,7 +8003,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8086,7 +8021,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8104,7 +8039,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8122,7 +8057,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8140,7 +8075,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8158,7 +8093,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8176,7 +8111,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8194,7 +8129,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8212,7 +8147,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8230,7 +8165,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8249,8 +8184,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:d05cdebd-2ff7-4029-8e61-616de8135b91": {
    "company": "Mobileye",
@@ -8267,8 +8202,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:3e606a90-02b2-4449-959d-e9a12ce7cd53": {
    "company": "Mobileye",
@@ -8284,7 +8219,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8302,7 +8237,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8320,7 +8255,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8338,7 +8273,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8374,7 +8309,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8392,7 +8327,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8410,7 +8345,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8428,7 +8363,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8446,7 +8381,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8464,7 +8399,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8482,7 +8417,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8500,7 +8435,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8518,7 +8453,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8536,7 +8471,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8554,7 +8489,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8573,8 +8508,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Mobileye:4fc5e86f-bbb1-49f3-8e80-26701a41f106": {
    "company": "Mobileye",
@@ -8590,7 +8525,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8602,13 +8537,13 @@
    "url": "https://jobs.eu.lever.co/mobileye/65414a97-b739-474c-bbea-8785f6534f2a",
    "department": "R&D Hardware",
    "posted": "2026-12-16",
-   "requirements": "• Experience with highly accelerated life testing (HALT) and highly accelerated stress screening (HASS). • Experience with failure modes and effects analysis (FMEA), physics-of\u0002failure methods, or reliability growth programs. • Experience automating test execution, data acquisition, or analysis using Python, LabVIEW, or MATLAB. • Experience testing automotive or similar products",
+   "requirements": "• Experience with highly accelerated life testing (HALT) and highly accelerated stress screening (HASS). • Experience with failure modes and effects analysis (FMEA), physics-of-failure methods, or reliability growth programs. • Experience automating test execution, data acquisition, or analysis using Python, LabVIEW, or MATLAB. • Experience testing automotive or similar products",
    "years": "5-10",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8626,7 +8561,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8644,7 +8579,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8662,7 +8597,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8692,13 +8627,13 @@
    "url": "https://jobs.eu.lever.co/mobileye/020c7ce6-e22e-4999-ad1d-5c4816334ddd",
    "department": "R&D Algorithms",
    "posted": "2026-12-09",
-   "requirements": "• Experience developing testing frameworks, validation tools, or data pipelines • Background in algorithm validation, image processing, or machine learning • A builder’s mindset: proactive, fast learner, independent, and excited by solving open-ended technological problems • High attention to detail combined with a broad system-level vision Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!",
+   "requirements": "• Experience developing testing frameworks, validation tools, or data pipelines. • Background in algorithm validation, image processing, or machine learning. • A builder’s mindset: proactive, fast learner, independent, and excited by solving open-ended technological problems. • High attention to detail combined with a broad system-level vision. Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!",
    "years": "2",
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8717,8 +8652,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-19",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-21"
   },
   "Stratasys:1459083300": {
    "company": "Stratasys",
@@ -8734,7 +8669,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8752,7 +8687,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   },
@@ -8770,7 +8705,331 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Wix:744000168042329": {
+   "company": "Wix",
+   "source_id": "744000168042329",
+   "title": "Product Manager - WOW",
+   "location": "Tel Aviv",
+   "url": "https://careers.wix.com/position/oracle-1cde0a80-e2b2-587b-95d6-dd600388f932-T1788788675-744000168042329",
+   "department": "Product",
+   "posted": "",
+   "requirements": "3+ years of experience building consumer-facing visual and design products Passion for visuals, with a love for outstanding design products Strong attention to detail, both in terms of user experience and technical nuances Analytical mindset with experience in market research and competitive analysis Excellent design instincts and an empathetic approach to customer development Technical skills to build scalable infrastructures and platforms (advantageous) Independent and self-driven, while also comfortable brainstorming and collaborating with colleagues Strong teamwork and communication skills, capable of solving complex challenges in collaboration with diverse teams Agile mindset with a love for solving problems and adapting to constant changes",
+   "years": "3+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Monday.com:eb69464c-c8da-4a01-a775-56426cbfed94": {
+   "company": "Monday.com",
+   "source_id": "eb69464c-c8da-4a01-a775-56426cbfed94",
+   "title": "Senior Product Analyst ",
+   "location": "Tel Aviv",
+   "url": "https://jobs.ashbyhq.com/monday.com/eb69464c-c8da-4a01-a775-56426cbfed94",
+   "department": "Product",
+   "posted": "2026-12-20",
+   "requirements": "5+ years as a product or business analyst, data scientist or similar, in a product company. Experience in a fast-growing company, or one that evolved its strategy along the way, is a plus. Business and product thinking: you can define success metrics, size an opportunity and link qualitative and quantitative evidence. A track record of analysis that changed a product decision. You can show the shaped decision, not only the finding. Experience with an AI product, or a product with AI components, and a working understanding of how users adopt it. Fluent work with LLMs and agentic tools. You can write the prompts, skills and checks that make an agent's answer reliable, and you can tell when it is wrong. Rigor and judgment. You state what the data does not say, and you can tell whether a signal is real, an artifact or bias. Clear communication. You turn conclusions into business impact and bring them to product leadership. Independence and maturity. You take an open business problem, break it down, drive it to a result, and stay steady through shifts in focus. Experience with platform products, or products at large scale. Experience building or maintaining analytics skills, semantic layers or evaluation setups for AI agents. Direct customer research experience: interviews, JTBD or segmentation work.",
+   "years": "5+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Monday.com:a5c19ab6-01da-4b19-a7fd-2bc7650f6d7a": {
+   "company": "Monday.com",
+   "source_id": "a5c19ab6-01da-4b19-a7fd-2bc7650f6d7a",
+   "title": "Software Engineering Team Lead- AI Engineering ",
+   "location": "Tel Aviv",
+   "url": "https://jobs.ashbyhq.com/monday.com/a5c19ab6-01da-4b19-a7fd-2bc7650f6d7a",
+   "department": "R&D",
+   "posted": "2026-12-20",
+   "requirements": "5+ years of software engineering experience and a strong track record of shipping production systems. Proven experience leading engineering teams, developing talent, and creating an environment where engineers thrive. Strong hands-on engineering skills, architectural judgment, and experience designing scalable cloud-based systems. Practical experience building with AI agents, or AI workflows beyond basic prompting. The ability to navigate ambiguity, set direction, and lead a team in a rapidly evolving technical landscape. Clear communication, low ego, and a strong sense of ownership beyond your immediate team. Advantages: Experience with distributed systems, agent orchestration, evaluation frameworks, production AI infrastructure, or building new products and teams from the ground up. Lead the people and build the technology that will define what autonomous AI agents can achieve.",
+   "years": "5+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Amazon:10633977": {
+   "company": "Amazon",
+   "source_id": "10633977",
+   "title": "Embedded Software Engineer, SRD Annapurna Labs",
+   "location": "Haifa, Haifa, ISR",
+   "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs",
+   "department": "Software Development",
+   "posted": "2026-12-20",
+   "requirements": "- 1+ years of non-internship professional software development experience - Experience programming with at least one software programming language | Preferred: - Bachelor's degree in computer science or equivalent Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+   "years": "1+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "New Grad / Junior",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Mobileye:5340f213-feba-4edf-ae92-46d53b86867e": {
+   "company": "Mobileye",
+   "source_id": "5340f213-feba-4edf-ae92-46d53b86867e",
+   "title": "Signal Integrity Engineer",
+   "location": "Haifa, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
+   "department": "R&D Hardware",
+   "posted": "2026-12-21",
+   "requirements": "(no requirements heading) • BSc or MSc in Electrical engineering or Physics. • At least 2 years of proven experience in SI/PI and/or RF simulations. • Knowledge in SI/PI/RF simulation tools, including 2.5D/3D extraction. • Knowledge in SI/PI theory, electro - magnetics. • Experience in custom digital/analog circuit design and transistor level simulations - advantage. • Experience in Electrical Validation - advantage • Experience in High-Speed PCB design - advantage. • Experience with AI integration into SIPI simulation flow - advantage.",
+   "years": "2",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Medtronic:R78085": {
+   "company": "Medtronic",
+   "source_id": "R78085",
+   "title": "Senior AFFERA™ Therapy Account Consultant Cardiac Ablation Solutions",
+   "location": "Herzliya, Tel Aviv, Israel",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-AFFERA--Therapy-Account-Consultant-Cardiac-Ablation-Solutions_R78085",
+   "department": "",
+   "posted": "2026-09-21",
+   "requirements": "• International Board of Heart Rhythm Examiners (IBHRE) certification or equivalent credential. • Experience within the medical device, pharmaceutical, biotechnology, or life sciences industry. • Experience supporting mapping and ablation technologies in a customer-facing clinical environment. • Fluency in English; additional European languages are beneficial. • Proficiency with Customer Relationship Management (CRM) systems and standard business software applications. Physical Job Requirements The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position. ‌ Recruitment Fraud Alert We are aware of phishing scams targeting job seekers. Please keep the following in mind: Apply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses. Medtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitimate. If you receive a suspicious message claiming to be from Medtronic, do not respond, click links, or open attachments. If you have any questions, concerns regarding the authenticity of a communication alleged to have been made by or on behalf of Medtronic, please contact us immediately at AskHR@medtronic.com. ‌",
+   "years": "3+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Medtronic:R76497-1": {
+   "company": "Medtronic",
+   "source_id": "R76497-1",
+   "title": "Senior Mechanical Design Engineer",
+   "location": "Caesarea, Haifa, Israel",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Mechanical-Design-Engineer_R76497-1",
+   "department": "",
+   "posted": "2026-09-14",
+   "requirements": "(no requirements heading) Required Knowledge and Experience: • Bachelor’s degree in Mechanical Engineering or a related engineering discipline with a minimum of 4 years of relevant experience; or a Master’s degree with a minimum of 2 years of relevant experience; or a PhD with 0 years of relevant experience • Strong experience in mechanical product design and development, including precision-machined parts, sheet metal components, plastics, mechanisms, and mechanical assemblies • Strong knowledge and practical application of engineering drawings, GD&T, tolerance stack-up analysis, design for manufacturability, and design verification methods • Strong knowledge of common metal and plastic manufacturing processes and experience working with suppliers and manufacturing teams during development, product introduction, and released product support",
+   "years": "4",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Medtronic:R66249-1": {
+   "company": "Medtronic",
+   "source_id": "R66249-1",
+   "title": "Israel Country Director EA & IHS Leader",
+   "location": "Herzliya, Tel Aviv, Israel",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Director-Enterprise-Accounts---Integrated-Health-Solutions--Israel_R66249-1",
+   "department": "",
+   "posted": "2026-06-08",
+   "requirements": "(no requirements heading) • Serve as executive sponsor for senior customer relationships, including C-suite stakeholders, focused on transformation, value creation, and multi-year collaboration rather than transactional engagement • Own forecasting, pipeline management, and multi-year growth plans with disciplined execution aligned with country, regional, and enterprise priorities • Senior commercial, strategy, or business leadership experience in healthcare, medtech, or related industries • Experience leading in a matrixed, cross-functional environment • Experience with integrated solutions, system-level selling, or value-based healthcare models • Experience working with large healthcare systems or integrated delivery networks Required Knowledge and Experience: • Requires advanced sales, business development, and leadership knowledge to lead cross-department initiatives in a complex healthcare environment",
+   "years": "8-12",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290244": {
+   "company": "Intel",
+   "source_id": "JR0290244",
+   "title": "Gas Engineer - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Gas-Engineer---Kiryat-Gat_JR0290244",
+   "department": "",
+   "posted": "2026-12-21",
+   "requirements": "You should possess a Bachelor degree or higher in Chemical / Mechanical Engineering or equivalent. Additional qualifications include: Good written and verbal communication skills in English and Hebrew Good interpersonal skills Strong team player Good presentation skills High ability with problem solving. Ability to work on diverse tasks under pressure Customer orientation. High motivation Engineering experience as process engineer, mechanical/chemical engineer in semiconductors industry is an advantage Experience with High purity gas systems - an advantage Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290238": {
+   "company": "Intel",
+   "source_id": "JR0290238",
+   "title": "Facilities Chemical/Mechanical Engineer - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Facilities-Chemical-Mechanical-Engineer---Kiryat-Gat_JR0290238",
+   "department": "",
+   "posted": "2026-12-21",
+   "requirements": "You should possess a Bachelor degree in Chemical / Mechanical Engineering or equivalent. Additional qualifications include: Relevant experience of more than 5 years Good written and verbal communication skills in English and Hebrew Good interpersonal skills Strong team player Good presentation skills High ability with problem solving. Ability to work on diverse tasks under pressure Customer orientation. High motivation Experience with High purity chemical or gas systems - an advantage Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "5",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290156": {
+   "company": "Intel",
+   "source_id": "JR0290156",
+   "title": "Ultra Pure Water Engineer - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Ultra-Pure-Water-Engineer---Kiryat-Gat_JR0290156",
+   "department": "",
+   "posted": "2026-12-21",
+   "requirements": "You should possess a Bachelor degree in water engineering, Chemistry Engineering or Mechanical Engineering or equivalent. Additional qualifications include: Experience in similar job for more than 3 years Proved experience with High purity systems and water treatment systems of more than 3 years Good written and verbal communication skills in English and Hebrew Good interpersonal skills Strong team player Good presentation skills Ability to solve relatively complicated problems. Ability to work on diverse tasks under a lot of pressure Customer orientation Business Group Overview As the world's largest manufacturer, semiconductor Experience with waste treatment / process systems - is an advantage Experience in pumps, mechanical systems and pipes - is an advantage Process knowledge - is an advantage Experience in running pilots - is an advantage Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "3",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290256": {
+   "company": "Intel",
+   "source_id": "JR0290256",
+   "title": "Practical Engineering Student for Mechanical Team – Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Mechanical-Team---Kiryat-Gat_JR0290256",
+   "department": "",
+   "posted": "2026-12-20",
+   "requirements": "You should be studying for a Practical Engineer degree in Mechanical or Mechatronics with at least 2 years till graduation and with ability to work 3 shifts a week (1 shift must be morning shift (8:00-17:00), others can Be during the night/weekend). Additional qualifications include: High level and experience with EXCEL, ACCESS and Microsoft Office Multitasking and ability to work in parallel on many tasks Ability to work in team with good team relations Ability to work with priorities High Technical skills and ability Ability to work independently High customer orientation Good communication skills High ability to express verbally and in written in English Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will require an on-site presence. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "2",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Student / Intern",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290157": {
+   "company": "Intel",
+   "source_id": "JR0290157",
+   "title": "Experienced Electrical Engineer",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Experienced-Electrical-Engineer_JR0290157",
+   "department": "",
+   "posted": "2026-12-20",
+   "requirements": "* B.Sc. in Electrical Engineering. * 5+ years of experience as an Electrical Engineer in an industrial environment. * Israeli Electrical Engineer License (Hashmalai Mehandes). * Strong knowledge of HV/MV electrical distribution systems, substations, switchgear, transformers, and associated protection and control systems. * Good understanding of electrical control philosophy, interlocks, permissives, trip logic, control circuits, and sequence-of-operation principles. * Knowledge of industrial communication protocols commonly used in electrical systems, such as IEC 61850 and Modbus TCP/RTU, and familiarity with Ethernet/IP-based industrial communication networks. * Knowledge of SCADA and Power Management Systems (PMS), including monitoring, alarms, measurements, control signals, and communication interfaces. * Knowledge of industrial electrical system design principles, short-circuit analysis, protection coordination, selectivity, and protection relay principles. * Experience with protection relays, including relay configuration, settings, testing, troubleshooting, and event analysis. * Ability to read and analyze single-line diagrams, control schematics, protection diagrams, logic diagrams, and communication/network architecture drawings. * Excellent verbal and written communication skills in both Hebrew and English * M.Sc. in Electrical Engineering. * Experience working in industrial plants or manufacturing facilities. * Israeli Electrical Inspector License (Bodek level 3). Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medica",
+   "years": "5+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290069": {
+   "company": "Intel",
+   "source_id": "JR0290069",
+   "title": "Liquid Industrial Waste Systems Technician - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Liquid-Industrial-Waste-Systems-Technician---Kiryat-Gat_JR0290069",
+   "department": "",
+   "posted": "2026-12-16",
+   "requirements": "You should possess a practical Eng degree in Waste, Water, Chemistry, Mechanical or equivalent. Additional qualifications include: * Demonstrated ability to perform effectively under high-pressure conditions, maintaining quality and safety standards while delivering results within tight timelines and challenging operational environments. * Experienced in leading small, focused teams through complex and technically demanding tasks, ensuring clear direction, coordinated execution, and successful outcomes * Customer orientation Business Group Overview As the world's largest manufacturer, semiconductor * Relevant experienced of more than 3 years in similar job * Technical knowledge and skills * Ability to solve relatively complicated technical problems. * Familiar with analytical instrumentation. * Background in practical engineering, chemistry, liquid delivery systems - pipes, pumps and system elements. * Written and verbal communication skills in English and Hebrew * Team player * High motivation Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will require an on-site presence. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "3",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290071": {
+   "company": "Intel",
+   "source_id": "JR0290071",
+   "title": "People and Training Programs Support Student - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
+   "department": "",
+   "posted": "2026-12-16",
+   "requirements": "You should be a student for M.B.A. or a MA degree in Organizational Consulting Studies or equivalent with the ability to work 3-4 working days a week and 1.5 years left till graduation Additional qualifications include: * Work experience in hiring / HR field/ training is required, with Excellent attention to details, process management and analytical skills. * You should be a great team player, innovative and creative, comfortable working in a fast-paced, ambiguous, and changing environment while showing your abilities to manage excellent relationships with business partners. * You must have great communication skills both in Hebrew and in English * Experience with working with Canva/creating movies - an advantage * Experience with training development - an advantage Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "5",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Student / Intern",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290070": {
+   "company": "Intel",
+   "source_id": "JR0290070",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0290070",
+   "department": "",
+   "posted": "2026-12-16",
+   "requirements": "- Relevant Experience in operating and troubleshooting manufacturing equipment. - Strong understanding of standard operating procedures and good manufacturing practices. - Ability to perform quality control evaluations and interpret operating data for adjustments. - Proven ability to work collaboratively in a team-oriented environment. - Strong problem-solving skills with the ability to troubleshoot technical issues effectively. - Commitment to continuous learning and adaptability in a fast-paced production setting. We invite you to bring your passion for manufacturing and your drive for excellence to Intel Foundry, where you'll have the opportunity to grow and contribute to industry-leading innovations. Shift: Shift 9 C (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will require an on-site presence. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0289159": {
+   "company": "Intel",
+   "source_id": "JR0289159",
+   "title": "Mechanical\\Materials\\Chemical Engineering Student for Intel Kiryat Gat",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Mechanical-Materials-Chemical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289159",
+   "department": "",
+   "posted": "2026-12-16",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Student / Intern",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "status": "open",
+   "closed_on": ""
+  },
+  "ICL:1380659957": {
+   "company": "ICL",
+   "source_id": "1380659957",
+   "title": "בקר.ית לוגיסטיקה ומלאי למתקן יצור בדשנים",
+   "location": "Haifa, IL",
+   "url": "https://careers.icl-group.com/job/Haifa-%D7%91%D7%A7%D7%A8_%D7%99%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%9E%D7%9C%D7%90%D7%99-%D7%9C%D7%9E%D7%AA%D7%A7%D7%9F-%D7%99%D7%A6%D7%95%D7%A8-%D7%91%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1380659957/",
+   "department": "",
+   "posted": "2026-12-20",
+   "requirements": "",
+   "years": "",
+   "student_hint": true,
+   "detail_done": true,
+   "category": "New Grad / Junior",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "status": "open",
    "closed_on": ""
   }
