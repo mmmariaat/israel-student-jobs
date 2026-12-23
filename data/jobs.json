@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 14:56",
+ "updated": "2026-12-23 14:21",
  "coverage": [
   {
    "company": "Wix",
@@ -9,59 +9,57 @@
    "site_reports": 38,
    "message": "",
    "notes": [
-    "35 outside Israel skipped: Cedar Rapids, Dnipro, Dublin, Krakow, Kyiv, London, Lviv, Miami, New York, Tokyo, US, Vilnius",
-    "Wix's own list says 88 positions but only renders 73 of them (site quirk). Tel Aviv is verified on its own page; other Israeli cities, if any, cannot be - check manually"
+    "34 outside Israel skipped: Cedar Rapids, Dnipro, Dublin, Krakow, Kyiv, London, Lviv, Miami, New York, Tokyo, US, Vilnius",
+    "Wix's own list says 87 positions but only renders 72 of them (site quirk). Tel Aviv is verified on its own page; other Israeli cities, if any, cannot be - check manually"
    ],
    "open_total": 38
   },
   {
    "company": "Monday.com",
    "status": "OK",
-   "israel_jobs": 45,
-   "scanned": 45,
+   "israel_jobs": 48,
+   "scanned": 48,
    "site_reports": null,
    "message": "",
    "notes": [
-    "162 jobs on the whole board, 49 in Israel",
+    "158 jobs on the whole board, 52 in Israel",
     "4 jobs skipped: posted more than 90 days ago"
    ],
-   "open_total": 45
+   "open_total": 48
   },
   {
    "company": "Amazon",
    "status": "INCOMPLETE",
-   "israel_jobs": 84,
-   "scanned": 84,
-   "site_reports": 143,
+   "israel_jobs": 82,
+   "scanned": 82,
+   "site_reports": 142,
    "message": "",
    "notes": [
-    "59 jobs skipped: posted more than 90 days ago"
+    "60 jobs skipped: posted more than 90 days ago"
    ],
-   "open_total": 84
+   "open_total": 82
   },
   {
    "company": "Mobileye",
    "status": "OK",
-   "israel_jobs": 65,
-   "scanned": 65,
+   "israel_jobs": 43,
+   "scanned": 43,
    "site_reports": null,
    "message": "",
    "notes": [
-    "137 jobs on the whole board, 120 in Israel",
-    "55 jobs skipped: posted more than 90 days ago"
+    "91 jobs on the whole board, 84 in Israel",
+    "41 jobs skipped: posted more than 90 days ago"
    ],
-   "open_total": 65
+   "open_total": 43
   },
   {
    "company": "Marvell",
-   "status": "OK",
-   "israel_jobs": 10,
-   "scanned": 10,
-   "site_reports": 10,
-   "message": "",
-   "notes": [
-    "filter used: Country"
-   ],
+   "status": "RATE LIMITED",
+   "israel_jobs": 0,
+   "scanned": 0,
+   "site_reports": null,
+   "message": "RATE LIMITED - HTTP 429: still rate-limited after 3 waits. Temporary; will be tried again.",
+   "notes": [],
    "open_total": 10
   },
   {
@@ -84,28 +82,31 @@
    "site_reports": 22,
    "message": "",
    "notes": [
-    "filter used: locations",
-    "stopped reading job pages - HTTP 429: still rate-limited after 3 waits. The rest will be read on a later run."
+    "filter used: locations"
    ],
    "open_total": 22
   },
   {
    "company": "KLA",
-   "status": "RATE LIMITED",
-   "israel_jobs": 0,
-   "scanned": 0,
-   "site_reports": null,
-   "message": "RATE LIMITED - HTTP 429: still rate-limited after 3 waits. Temporary; will be tried again.",
-   "notes": [],
-   "open_total": 78
+   "status": "OK",
+   "israel_jobs": 77,
+   "scanned": 77,
+   "site_reports": 77,
+   "message": "",
+   "notes": [
+    "filter used: Country",
+    "stopped reading job pages - HTTP 429: still rate-limited after 3 waits. The rest will be read on a later run.",
+    "8 job pages not read yet (will be read next run)"
+   ],
+   "open_total": 77
   },
   {
    "company": "Broadcom",
-   "status": "RATE LIMITED",
+   "status": "FAILED",
    "israel_jobs": 0,
    "scanned": 0,
    "site_reports": null,
-   "message": "RATE LIMITED - HTTP 429: still rate-limited after 3 waits. Temporary; will be tried again.",
+   "message": "FAILED - SourceError: could not find an Israel location filter on this Workday site",
    "notes": [],
    "open_total": 0
   },
@@ -122,22 +123,22 @@
   {
    "company": "Novocure",
    "status": "OK",
-   "israel_jobs": 6,
-   "scanned": 6,
-   "site_reports": 6,
+   "israel_jobs": 5,
+   "scanned": 5,
+   "site_reports": 5,
    "message": "",
    "notes": [],
-   "open_total": 6
+   "open_total": 5
   },
   {
    "company": "ICL",
    "status": "OK",
-   "israel_jobs": 24,
-   "scanned": 24,
-   "site_reports": 24,
+   "israel_jobs": 22,
+   "scanned": 22,
+   "site_reports": 22,
    "message": "",
    "notes": [],
-   "open_total": 24
+   "open_total": 22
   }
  ],
  "jobs": {
@@ -155,7 +156,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -173,7 +174,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -191,7 +192,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -227,7 +228,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -245,7 +246,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -263,7 +264,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -281,7 +282,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -299,7 +300,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -353,7 +354,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -371,7 +372,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -389,7 +390,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -408,8 +409,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Wix:744000163100839": {
    "company": "Wix",
@@ -425,7 +426,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -461,7 +462,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -479,7 +480,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -497,7 +498,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -515,7 +516,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -551,7 +552,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -569,7 +570,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -623,7 +624,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -641,7 +642,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -660,8 +661,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Wix:744000156182419": {
    "company": "Wix",
@@ -678,8 +679,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Wix:744000155273100": {
    "company": "Wix",
@@ -695,7 +696,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -713,7 +714,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -749,7 +750,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -767,7 +768,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -785,7 +786,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -821,7 +822,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -839,7 +840,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -857,7 +858,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -875,7 +876,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -911,27 +912,9 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
-  },
-  "Monday.com:26d533de-1cd7-403d-a1ec-7424252b025f": {
-   "company": "Monday.com",
-   "source_id": "26d533de-1cd7-403d-a1ec-7424252b025f",
-   "title": "Senior Marketing Analytics",
-   "location": "Tel Aviv",
-   "url": "https://jobs.ashbyhq.com/monday.com/26d533de-1cd7-403d-a1ec-7424252b025f",
-   "department": "Marketing Ops & Analytics",
-   "posted": "2026-09-22",
-   "requirements": "Marketing Platform Expertise: Deep hands-on experience working directly with data from major UA platforms (Google Ads, Meta Ads Manager, SDKs, MMPs like AppsFlyer/Adjust). Strong Technical Toolkit: Advanced proficiency in SQL for data extraction/transformation, experience with data warehouses (BigQuery, Snowflake), and visualization tools (Tableau, Looker, PowerBI). Python or R is a strong plus. Data Architecture Ownership: Demonstrated capability to model, structure, and clean multi-source marketing data for accurate reporting. Strategic Business Partnership: Proven track record of presenting insights to cross-functional stakeholders, influencing budget decisions, and thinking commercially—not just technically. Experience: 4+ years of experience in marketing analytics, performance media analytics, or product analytics focused on user acquisition.",
-   "years": "4+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-19",
-   "status": "closed",
-   "closed_on": "2026-12-21"
   },
   "Monday.com:8b40e96c-9bd8-469d-b862-a9489e69c148": {
    "company": "Monday.com",
@@ -947,25 +930,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Monday.com:526bbd9d-2c2a-454a-821c-9fe1c7826f45": {
-   "company": "Monday.com",
-   "source_id": "526bbd9d-2c2a-454a-821c-9fe1c7826f45",
-   "title": "Director of Global IT ",
-   "location": "Tel Aviv",
-   "url": "https://jobs.ashbyhq.com/monday.com/526bbd9d-2c2a-454a-821c-9fe1c7826f45",
-   "department": "IT & Workforce Tech",
-   "posted": "2026-09-23",
-   "requirements": "Proven experience in IT, including 4+ years leading global IT teams and managing managers. Experience in a fast-growing cloud or SaaS company. You do well in a high-volume, fast-changing environment and stay close to the ground. Strong technical foundation across endpoints, networking, cloud infrastructure, identity and access, and SaaS management, with an automation-first instinct. Experience managing distributed teams across time zones and sites. Advantage: compliance and audit work (SOX, SOC 2, ISO), business continuity, vendor and budget management. Background in cyber defense and securing IT systems and infrastructure. Degree in computer science, information systems, cyber or a related technical field, or equivalent professional background. Why this role? You're getting a team that already runs a global 24/7 operation efficiently and has built real automation into it, and the room to take it further: deeper AI-driven support, bigger infrastructure projects, and a group of talented people who are ready to grow and move forward. For a leader who measures success by the people they build, this is the job.",
-   "years": "4+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -983,7 +948,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1001,7 +966,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1019,7 +984,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1055,7 +1020,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1073,7 +1038,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1091,7 +1056,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1109,7 +1074,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1127,7 +1092,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1145,7 +1110,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1163,9 +1128,9 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
-   "status": "closed",
-   "closed_on": "2026-12-09"
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
   },
   "Monday.com:558c0289-be2f-4bd5-b6d5-71f09bc7c394": {
    "company": "Monday.com",
@@ -1181,7 +1146,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1192,16 +1157,16 @@
    "location": "Tel Aviv",
    "url": "https://jobs.ashbyhq.com/monday.com/c001d437-7f8e-4c97-a64a-016d639084b7",
    "department": "Render",
-   "posted": "2026-10-22",
+   "posted": "2026-12-21",
    "requirements": "8+ years of product design experience shipping high-quality products Track record of driving design direction, ideally on 0-to-1 products Exceptional visual and interaction design, with a strong portfolio Strong product sense and strategic thinking High AI fluency Experience building and scaling design systems Systems thinking and the ability to influence through collaboration with engineering Builder mentality, comfort with ambiguity, balance of speed and quality Excellent communication, low ego, team-first High proficiency in Figma and prototyping High-level English Nice to have: Experience with AI-native or creative tools, B2B SaaS, startups or autonomous teams, and shipping with coding agents.",
    "years": "8+",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-13",
-   "status": "closed",
-   "closed_on": "2026-12-15"
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
   },
   "Monday.com:5ecc498e-a92f-46fe-ab8c-5669c64f5ff2": {
    "company": "Monday.com",
@@ -1217,7 +1182,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1235,7 +1200,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1253,7 +1218,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1271,7 +1236,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1307,7 +1272,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1343,7 +1308,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1361,7 +1326,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1397,7 +1362,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1433,7 +1398,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1458,7 +1423,7 @@
   "Monday.com:539d48bf-1a78-4585-bc58-e55e11375f42": {
    "company": "Monday.com",
    "source_id": "539d48bf-1a78-4585-bc58-e55e11375f42",
-   "title": "Communications Manager, Social (Maternity leave cover)",
+   "title": "Communications Manager - Social ",
    "location": "Tel Aviv",
    "url": "https://jobs.ashbyhq.com/monday.com/539d48bf-1a78-4585-bc58-e55e11375f42",
    "department": "Communications & PR",
@@ -1469,7 +1434,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1505,7 +1470,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1523,7 +1488,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1541,7 +1506,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1559,7 +1524,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1577,7 +1542,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1595,7 +1560,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1614,8 +1579,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Monday.com:d6e04c63-8846-48ca-b931-b8641b2d7533": {
    "company": "Monday.com",
@@ -1624,14 +1589,14 @@
    "location": "Tel Aviv",
    "url": "https://jobs.ashbyhq.com/monday.com/d6e04c63-8846-48ca-b931-b8641b2d7533",
    "department": "Consulting",
-   "posted": "2026-12-02",
+   "posted": "2026-12-22",
    "requirements": "(no requirements heading) Your Experience & Skills: At least 8 years of B2B SaaS sales experience, including 5+ years selling through or alongside partners (resellers, agencies, systems integrators or consultancies). Experience working with the Middle Eastern market is an advantage. Experience and strength in public speaking (advantage).",
    "years": "8",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1649,7 +1614,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1667,7 +1632,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1685,7 +1650,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1703,7 +1668,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1721,7 +1686,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1739,7 +1704,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1775,7 +1740,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1811,7 +1776,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1829,7 +1794,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1848,8 +1813,8 @@
    "category": "Student / Intern",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Amazon:10611262": {
    "company": "Amazon",
@@ -1865,7 +1830,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1883,7 +1848,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1901,7 +1866,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1937,7 +1902,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -1973,7 +1938,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2027,7 +1992,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2063,7 +2028,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2081,7 +2046,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2099,7 +2064,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2117,7 +2082,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2135,7 +2100,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2153,7 +2118,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2171,7 +2136,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2189,7 +2154,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2207,7 +2172,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2225,7 +2190,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2243,7 +2208,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2261,7 +2226,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2279,7 +2244,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2298,8 +2263,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Amazon:10595979": {
    "company": "Amazon",
@@ -2315,7 +2280,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2333,7 +2298,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2351,7 +2316,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2369,7 +2334,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2387,7 +2352,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2405,7 +2370,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2423,7 +2388,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2441,7 +2406,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2459,7 +2424,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2477,7 +2442,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2495,7 +2460,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2513,7 +2478,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2531,7 +2496,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2549,7 +2514,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2585,7 +2550,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2603,7 +2568,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2621,7 +2586,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2657,7 +2622,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2675,7 +2640,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2729,7 +2694,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2747,7 +2712,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2765,7 +2730,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2783,7 +2748,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2819,7 +2784,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2837,7 +2802,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2873,7 +2838,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2891,7 +2856,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2909,7 +2874,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2927,7 +2892,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2945,7 +2910,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2963,7 +2928,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -2999,7 +2964,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3017,7 +2982,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3035,43 +3000,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-28",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Amazon:10556324": {
-   "company": "Amazon",
-   "source_id": "10556324",
-   "title": "Sr. Technical Account Manager (Israel), EMEA Startups",
-   "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
-   "url": "https://www.amazon.jobs/en/jobs/10556324/sr-technical-account-manager-israel-emea-startups",
-   "department": "Sales, Advertising, & Account Management",
-   "posted": "2026-09-22",
-   "requirements": "- 10+ years of experience in technical roles involving distributed systems, cloud architecture, software development, infrastructure/platform engineering, Data & Analytics, or AI / ML. - Experience in a customer-facing technical role such as technical account manager, solutions architect, consultant, or support engineer - Experience with operational parameters and troubleshooting for a combination of the following: compute, storage, networking, databases, AI/ML, containers, DevOps, big data and analytics, security - Demonstrated ability to drive technical discussions and communicate effectively with both engineering teams and executive stakeholders - Experience working in fast-paced environments where priorities shift and ambiguity is the norm - Fluent in English and Hebrew | Preferred: - Knowledge of distributed systems design and implementation or equivalent - Knowledge of large scale automation and workflow management or equivalent - Professional experience with AWS services or equivalent cloud platforms (Azure, GCP) - Experience with AI/ML workloads including foundation models, inference infrastructure, agentic systems, accelerated compute (GPU, custom silicon), or MLOps - Background working with startups or high-growth technology companies where you've seen systems scale from early product through to production maturity - Experience with container orchestration (EKS, ECS",
-   "years": "10+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Amazon:10555899": {
-   "company": "Amazon",
-   "source_id": "10555899",
-   "title": "Design Verification Lead, Nitro Team ",
-   "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
-   "url": "https://www.amazon.jobs/en/jobs/10555899/design-verification-lead-nitro-team",
-   "department": "Hardware Development",
-   "posted": "2026-09-22",
-   "requirements": "- 8+ years of experience in design verification of complex SoC or ASIC projects - Strong communication skills with the ability to collaborate across design, software, and physical design teams - Proven track record leading verification of IO sub-systems, interconnect fabrics, or system-level integration blocks - Deep expertise in UVM/SystemVerilog-based verification environments - Experience driving verification from product definition through post-tapeout silicon validation - Experience with performance verification methodologies alongside functional correctness | Preferred: - Strong knowledge of ARM interconnect protocols (AMBA CHI/ACE/AXI) and coherency verification - Experience with IO virtualization verification (SMMU, TLB, page table walks, memory attributes) - C/C++ embedded software programming and firmware-level debug skills - Experience with hardware-software co-verification - Familiarity with networking data paths and offload architectures - Understanding of physical design aspects and their impact on functional verification (e.g., clock domain crossings, power-aware verification) Our inclusive culture empowers Amazonians to deliver the best results for",
-   "years": "8+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3089,25 +3018,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-28",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Amazon:10556386": {
-   "company": "Amazon",
-   "source_id": "10556386",
-   "title": "System Manufacturing Integration Lead Engineer, Nitro Team, Annapurna Labs",
-   "location": "Haifa, Haifa, ISR",
-   "url": "https://www.amazon.jobs/en/jobs/10556386/system-manufacturing-integration-lead-engineer-nitro-team-annapurna-labs",
-   "department": "Hardware Development",
-   "posted": "2026-09-22",
-   "requirements": "- B.Sc. in Electrical Engineering / SW Science / Compute engineering or in related field. - 7+ years in system integration (HW/SW/SoC’s) and manufacturing for Compute/Embedded systems (ARM, x86, AMD). - 3+ years working directly with design and manufacturing partners, including on-site presence at partner facilities. - Experience leading a product through the full manufacturing lifecycle from initial flow definition through process stabilization and volume production. - Experience with operating systems, boot loaders, networking, and remote debugging. | Preferred: - SW development experience including data analysis and database querying. - Developing AI automation tools for testing, debugging, analysis, and code generation. - Familiarity with statistical process and process capability assessment (Cp/Cpk). - Knowledge of high-speed interfaces (DDR, PCIe, Ethernet) and protocols. - Familiarity with server architecture, design, and integration in leading industrial companies. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the applicati",
-   "years": "7+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3125,7 +3036,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3143,7 +3054,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-09-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3161,7 +3072,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3179,7 +3090,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3197,7 +3108,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3233,7 +3144,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3252,8 +3163,8 @@
    "category": "Experienced",
    "first_seen": "2026-10-06",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:4445a729-d5ec-4ae4-b1f6-5bea979b4dce": {
    "company": "Mobileye",
@@ -3287,7 +3198,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3306,8 +3217,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-11-02",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:b2d82205-1d0a-4fbd-be32-1e77efa22c76": {
    "company": "Mobileye",
@@ -3324,8 +3235,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-10-06",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:fb6ae5c4-6bcc-46a9-8107-ac537b8a546e": {
    "company": "Mobileye",
@@ -3341,7 +3252,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3378,8 +3289,8 @@
    "category": "Experienced",
    "first_seen": "2026-10-22",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:e0c886ae-e178-4c78-b59c-4a20a70a1048": {
    "company": "Mobileye",
@@ -3396,8 +3307,8 @@
    "category": "Experienced",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:a5f9e2a7-0642-4bfd-8d00-25730788a521": {
    "company": "Mobileye",
@@ -3413,7 +3324,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3431,7 +3342,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3449,7 +3360,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3467,7 +3378,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3486,8 +3397,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:7e5223a3-ffe2-4d05-8ae7-07b26e48c049": {
    "company": "Mobileye",
@@ -3503,27 +3414,9 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
-  },
-  "Mobileye:04c8ffeb-012c-4461-88a1-58acc073958b": {
-   "company": "Mobileye",
-   "source_id": "04c8ffeb-012c-4461-88a1-58acc073958b",
-   "title": "EHS specialist - Safety Officer",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/04c8ffeb-012c-4461-88a1-58acc073958b",
-   "department": "Operations, Logistics & Administration Operations",
-   "posted": "2026-09-22",
-   "requirements": "(no requirements heading) 5+ years of experience as a Safety Officer in a large-scale organization or complex operational environment. Bachelor's degree in Engineering or a related technical field – advantage. Strong knowledge of occupational health and safety regulations, risk management methodologies, and compliance frameworks. Experience leading ISO 45001 audits and maintaining safety management systems.",
-   "years": "5+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-19",
-   "status": "closed",
-   "closed_on": "2026-12-21"
   },
   "Mobileye:abe9ac0a-0991-47fb-a7c4-633ce93b1e55": {
    "company": "Mobileye",
@@ -3539,7 +3432,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3575,7 +3468,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3593,7 +3486,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3647,7 +3540,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3666,8 +3559,8 @@
    "category": "Experienced",
    "first_seen": "2026-10-01",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:913ec43a-f4de-4470-ac27-907240164fea": {
    "company": "Mobileye",
@@ -3792,8 +3685,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:fffb9601-ec01-4f84-b021-905146110b25": {
    "company": "Mobileye",
@@ -3809,7 +3702,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3827,7 +3720,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3882,26 +3775,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Mobileye:f4c63464-9fcc-40ed-b9fd-a21d815cfdd9": {
-   "company": "Mobileye",
-   "source_id": "f4c63464-9fcc-40ed-b9fd-a21d815cfdd9",
-   "title": "R&D Lifecycle & Process Management",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/f4c63464-9fcc-40ed-b9fd-a21d815cfdd9",
-   "department": "Product & Project Management Project / Program Management",
-   "posted": "2026-09-23",
-   "requirements": "(no requirements heading) • Work directly with Product Managers, Development Managers, Program Managers, and engineering teams from a position of experience and credibility. • 7+ years in Program Management, Product Operations, Engineering Operations, or similar. • Must have prior hands-on experience in either Product Management or Software Development. • Proven experience defining and deploying company-wide processes and operating models. • Experience implementing workflow, planning, tracking, ALM, or reporting systems. • Experience working within or alongside ASPICE, ISO 15288, ISO 26262, or comparable development frameworks, with the ability to translate framework requirements into practical and scalable ways of working. • Experience building KPI frameworks, dashboards, monitoring systems, and data-driven improvement programs.",
-   "years": "7+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:c980d794-a1c8-41c3-ae2c-730e1260831e": {
    "company": "Mobileye",
@@ -3917,7 +3792,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3935,7 +3810,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -3989,7 +3864,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4007,7 +3882,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-09-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4025,7 +3900,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4043,7 +3918,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4062,62 +3937,8 @@
    "category": "Experienced",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Mobileye:2465ade2-5473-448c-a9ee-0b09e8ec9e58": {
-   "company": "Mobileye",
-   "source_id": "2465ade2-5473-448c-a9ee-0b09e8ec9e58",
-   "title": "Senior Embedded System Architect",
-   "location": "Petah Tikva, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/2465ade2-5473-448c-a9ee-0b09e8ec9e58",
-   "department": "R&D Architects",
-   "posted": "2026-09-23",
-   "requirements": "• Experience with automotive, safety-critical, or high-performance embedded systems. • Experience with ASPICE, ISO 26262, Polarion, DOORS, or similar development and requirements frameworks. • Experience working with customers, semiconductor vendors or technology partners. Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!",
-   "years": "10+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
    "status": "closed",
-   "closed_on": "2026-12-21"
-  },
-  "Mobileye:3f07f195-1b22-4c03-85fb-129a488d4b8a": {
-   "company": "Mobileye",
-   "source_id": "3f07f195-1b22-4c03-85fb-129a488d4b8a",
-   "title": "Senior Embedded System Architect",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/3f07f195-1b22-4c03-85fb-129a488d4b8a",
-   "department": "R&D Architects",
-   "posted": "2026-09-23",
-   "requirements": "• Experience with automotive, safety-critical, or high-performance embedded systems. • Experience with ASPICE, ISO 26262, Polarion, DOORS, or similar development and requirements frameworks. • Experience working with customers, semiconductor vendors or technology partners. Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!",
-   "years": "10+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
-   "status": "closed",
-   "closed_on": "2026-12-21"
-  },
-  "Mobileye:46bc20f4-a59e-41a5-996a-a56761167d8e": {
-   "company": "Mobileye",
-   "source_id": "46bc20f4-a59e-41a5-996a-a56761167d8e",
-   "title": "Senior Embedded System Architect",
-   "location": "Haifa, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/46bc20f4-a59e-41a5-996a-a56761167d8e",
-   "department": "R&D Architects",
-   "posted": "2026-09-23",
-   "requirements": "• Experience with automotive, safety-critical, or high-performance embedded systems. • Experience with ASPICE, ISO 26262, Polarion, DOORS, or similar development and requirements frameworks. • Experience working with customers, semiconductor vendors or technology partners. Mobileye changes the way we drive, from preventing accidents to semi and fully autonomous vehicles. If you are an excellent, bright, hands-on person with a passion to make a difference come to lead the revolution!",
-   "years": "10+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
-   "status": "closed",
-   "closed_on": "2026-12-21"
+   "closed_on": "2026-12-23"
   },
   "Mobileye:d623a866-9435-4b6d-aab8-17b835a64509": {
    "company": "Mobileye",
@@ -4151,7 +3972,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4170,8 +3991,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-29",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:76620f20-417e-4849-9d6f-51a7876695e3": {
    "company": "Mobileye",
@@ -4187,7 +4008,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4205,7 +4026,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4223,7 +4044,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4242,8 +4063,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:fa8e04f5-58b3-49be-87a3-5dcc561fd48c": {
    "company": "Mobileye",
@@ -4278,8 +4099,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-12",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:a1fbc8e5-2ec7-4a30-b699-dc940e22e259": {
    "company": "Mobileye",
@@ -4296,8 +4117,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:11c86fe6-fadd-4511-a7bd-3d71c5ef317a": {
    "company": "Mobileye",
@@ -4350,8 +4171,8 @@
    "category": "Experienced",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:a0f7bc46-fd68-481a-a646-46c2a943e031": {
    "company": "Mobileye",
@@ -4367,7 +4188,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4385,7 +4206,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4403,7 +4224,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4421,7 +4242,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4457,7 +4278,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4673,7 +4494,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4727,7 +4548,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4745,7 +4566,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4763,7 +4584,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4799,7 +4620,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4817,7 +4638,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4835,7 +4656,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4853,7 +4674,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4872,8 +4693,8 @@
    "category": "Experienced",
    "first_seen": "2026-09-30",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Intel:JR0288605": {
    "company": "Intel",
@@ -4889,7 +4710,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -4961,7 +4782,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5015,7 +4836,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5040,9 +4861,9 @@
   "Intel:JR0288787": {
    "company": "Intel",
    "source_id": "JR0288787",
-   "title": "Supply Chain Analyst",
-   "location": "2 Locations",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Supply-Chain-Analyst_JR0288787",
+   "title": "",
+   "location": "",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Supply-Chain-Analyst_JR0288787",
    "department": "",
    "posted": "2026-11-26",
    "requirements": "• Bachelor's degree in a relevant field such as Business, Finance, Engineering, or Data Analytics. • 5+ years of hands-on experience in supply chain operations, planning, logistics, business analytics, financial planning, or operational business partnering. • Excellent written and spoken English. • Strong analytical skills, with experience turning imperfect or fragmented business data into reconciled, decision-ready insights. • Proficiency in advanced Excel and data analysis/reporting tools, with experience using tools such as Power Query, Power BI/Tableau, SAP, or equivalent platforms. • Experience using automation, AI, or advanced analytics to simplify business processes and improve decision-making. • Knowledge of supply chain metrics, forecasting methods, capacity planning, and inventory management. • Strong business and financial acumen, including forecasting, actuals, variance analysis, cost drivers, and financial controls. • Demonstrated ability to design and improve business processes and identify automation opportunities. • Master's degree in a related field with 3+ years of relevant professional experience. • Experience in semiconductor supply chains or high-tech manufacturing. • Experience partnering across Operations, Finance, supply chain, and analytics organizations. • Experience using automation, AI, or advanced analytics to simplify business processes and improve decision-making. • Demonstrated leadership of cross-functional improvement projects. • Strong executive communication, business partnering, problem-solving, and decision-making skills. • Quick learner and ability to self direct work EU Pay Transparency We offer a total compensation package that ranks among the best in the industry. This job is open for hiring in more then one country. Further bel",
@@ -5051,7 +4872,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5105,7 +4926,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5141,7 +4962,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5159,7 +4980,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5195,7 +5016,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5213,7 +5034,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5231,7 +5052,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5249,7 +5070,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5267,7 +5088,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5303,7 +5124,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5321,7 +5142,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5339,7 +5160,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5394,8 +5215,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:603cb801-760e-4155-be2c-f7f8951d75dc": {
    "company": "Mobileye",
@@ -5411,7 +5232,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5447,7 +5268,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5466,8 +5287,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Intel:JR0289545": {
    "company": "Intel",
@@ -5483,7 +5304,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5501,7 +5322,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5519,7 +5340,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5555,7 +5376,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5573,7 +5394,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5591,7 +5412,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5610,8 +5431,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:2be0574b-0014-42fb-9402-83fc79c9dfd8": {
    "company": "Mobileye",
@@ -5646,8 +5467,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:df0e4aa1-62ca-4774-b443-cc806a8d28ab": {
    "company": "Mobileye",
@@ -5663,7 +5484,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5717,7 +5538,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5771,7 +5592,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5783,13 +5604,13 @@
    "url": "https://jobs.ashbyhq.com/monday.com/124de3f6-da44-43de-9772-7354e09aa6bd",
    "department": "R&D",
    "posted": "2026-12-13",
-   "requirements": "3+ years managing engineering teams, and 6+ years building production-grade web applications. A builder at heart: curious about data, product, and UX, and comfortable owning decisions beyond engineering A record of shipping user-facing products end to end at scale, with strong technical depth in performance-sensitive, data-heavy products Impact-driven: you measure what matters, and you change course when the numbers say so Experience shipping GenAI features to production and owning their quality (evals, context engineering, monitoring)- big advantage Experience building products from scratch in a startup, or scaling a SaaS product through hypergrowth- advantage",
+   "requirements": "3+ years managing engineering teams, and 6+ years building production-grade web applications. A builder at heart: curious about data, product, and UX, and comfortable owning decisions beyond engineering A record of shipping user-facing products end to end at scale, with strong technical depth in performance-sensitive, data-heavy products Impact-driven: you measure what matters, and you change course when the numbers say so Experience shipping GenAI features to production and owning their quality (evals, context engineering, monitoring)- big advantage Experience building products from scratch in a startup, or scaling a SaaS product through hypergrowth- advantage #LI-DNI",
    "years": "3+",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5807,7 +5628,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5825,7 +5646,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5843,7 +5664,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5861,7 +5682,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5879,7 +5700,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5897,7 +5718,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5915,7 +5736,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5933,7 +5754,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5951,7 +5772,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5969,7 +5790,7 @@
    "detail_done": false,
    "category": "Experienced",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -5987,7 +5808,7 @@
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6005,7 +5826,7 @@
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6023,7 +5844,7 @@
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6041,25 +5862,25 @@
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
   "KLA:2643894": {
    "company": "KLA",
    "source_id": "2643894",
-   "title": "Electrical, Electronics & Control Systems Practical Engineer",
+   "title": "Servo & Motion Control Technician",
    "location": "Yavne, Israel",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Electrical--Electronics---Control-Systems-Practical-Engineer_2643894",
    "department": "",
-   "posted": "2026-11-26",
-   "requirements": "",
-   "years": "",
+   "posted": "2026-12-21",
+   "requirements": "• Practical Engineer in Electronics / Computer / Electrical Engineering or equivalent field • At least 5 years of proven experience working with complex multidisciplinary systems, preferably with experience in servo software and communication protocols • Experience working in a cleanroom environment • Ability to work in a dynamic, fast-paced environment while collaborating closely with Engineering, R&D, and cross-functional teams • Strong communication and interpersonal skills, with the ability to interface effectively with Engineering and Development organizations • Availability to work overtime and willingness to occasionally work on Fridays or second shifts, as needed • Licensed Electrician (electrician certification/license) – strong advantage About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through ",
+   "years": "5",
    "student_hint": false,
-   "detail_done": false,
-   "category": "Unclear - check",
+   "detail_done": true,
+   "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6078,8 +5899,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2643856-1": {
    "company": "KLA",
@@ -6095,7 +5916,7 @@
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6113,7 +5934,7 @@
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6124,14 +5945,14 @@
    "location": "Yavne, Israel",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Experienced-Supply-Chain-planner_2643765",
    "department": "",
-   "posted": "2026-11-22",
+   "posted": "30+ days ago",
    "requirements": "",
    "years": "",
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6142,14 +5963,14 @@
    "location": "Yavne, Israel",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Global-operations-Planner_2643769-1",
    "department": "",
-   "posted": "2026-11-22",
+   "posted": "30+ days ago",
    "requirements": "",
    "years": "",
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6160,14 +5981,14 @@
    "location": "Yavne, Israel",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Operations-Data-Analyst_2643685-1",
    "department": "",
-   "posted": "2026-11-22",
+   "posted": "30+ days ago",
    "requirements": "",
    "years": "",
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6178,14 +5999,14 @@
    "location": "Migdal Ha'emek, Israel",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Configuration-Analyst_2643325-1",
    "department": "",
-   "posted": "2026-11-15",
+   "posted": "30+ days ago",
    "requirements": "",
    "years": "",
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6196,14 +6017,14 @@
    "location": "Kiryat Gat, Israel",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Kiryat-Gat-Israel/Customer-Support-Engineer_2640182-1",
    "department": "",
-   "posted": "2026-11-15",
+   "posted": "30+ days ago",
    "requirements": "",
    "years": "",
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6220,8 +6041,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6238,8 +6059,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6256,8 +6077,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6274,8 +6095,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6292,8 +6113,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6310,8 +6131,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6328,8 +6149,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6346,8 +6167,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6364,8 +6185,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "New Grad / Junior",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6382,8 +6203,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6400,8 +6221,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6418,8 +6239,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6436,8 +6257,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6456,8 +6277,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2642878-1": {
    "company": "KLA",
@@ -6472,8 +6293,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6490,8 +6311,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6508,8 +6329,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6528,8 +6349,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2639132-1": {
    "company": "KLA",
@@ -6544,8 +6365,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6562,8 +6383,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6580,8 +6401,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6598,8 +6419,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6616,8 +6437,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6636,8 +6457,8 @@
    "category": "Experienced",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2640817-1": {
    "company": "KLA",
@@ -6652,8 +6473,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6672,8 +6493,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2641808-1": {
    "company": "KLA",
@@ -6690,8 +6511,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2641790-2": {
    "company": "KLA",
@@ -6706,8 +6527,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6724,8 +6545,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6742,8 +6563,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6762,8 +6583,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2641782-1": {
    "company": "KLA",
@@ -6780,8 +6601,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2640569-1": {
    "company": "KLA",
@@ -6790,14 +6611,14 @@
    "location": "Migdal Ha'emek, Israel",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Systems-Integration-Engineer_2640569-1",
    "department": "",
-   "posted": "30+ days ago",
+   "posted": "2026-12-21",
    "requirements": "",
    "years": "",
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6814,8 +6635,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6832,8 +6653,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6850,8 +6671,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6868,8 +6689,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6886,8 +6707,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6904,8 +6725,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6924,8 +6745,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2640646-1": {
    "company": "KLA",
@@ -6940,8 +6761,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6958,8 +6779,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -6978,8 +6799,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2639504-2": {
    "company": "KLA",
@@ -6994,8 +6815,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7012,8 +6833,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7032,8 +6853,8 @@
    "category": "Unclear - check",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2639518-1": {
    "company": "KLA",
@@ -7048,8 +6869,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7066,8 +6887,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7084,8 +6905,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7102,8 +6923,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Experienced",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7120,8 +6941,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7138,8 +6959,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Student / Intern",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7158,8 +6979,8 @@
    "category": "Experienced",
    "first_seen": "",
    "last_seen": "2026-12-13",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "KLA:2635212-1": {
    "company": "KLA",
@@ -7174,8 +6995,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7192,8 +7013,8 @@
    "student_hint": false,
    "detail_done": false,
    "category": "Unclear - check",
-   "first_seen": "",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7211,7 +7032,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7229,7 +7050,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7247,7 +7068,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7265,7 +7086,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7283,7 +7104,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7301,7 +7122,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7319,7 +7140,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7337,7 +7158,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7355,7 +7176,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7373,16 +7194,16 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
   "Stratasys:1392084800": {
    "company": "Stratasys",
    "source_id": "1392084800",
-   "title": "Assistant Controller",
+   "title": "Controller",
    "location": "Rehovot (Hybrid), IL, IL",
-   "url": "https://careers.stratasys.com/job/Rehovot-%28Hybrid%29-Assistant-Controller-IL/1392084800/",
+   "url": "https://careers.stratasys.com/job/Rehovot-%28Hybrid%29-Controller-IL/1392084800/",
    "department": "",
    "posted": "2026-12-08",
    "requirements": "• CPA from a Big 4 accounting firm – at least 3 years of experience in audit • Knowledge of US GAAP • At least 2 years of experience in similar position in a public company or a • subsidiary of public company • Ability to analyze financial data and prepare financial reports and statements • Fluent English • Multi-task ability – can handle several issues simultaneously • Outstanding interpersonal skills What​ ​you​ ​will​ ​be​ ​part​ ​of: • Company Overview - https://www.stratasys.com/en/about-us/history/ • Our Culture and Values - https://www.stratasys.com/en/about-us/culture/ • Our Sustainability “3D Printing a Better Tomorrow” - https://www.stratasys.com/en/about-us/sustainability/ • Our Locations - https://www.stratasys.com/en/contact-us/office-locations/ • Check out our Video - https://www.youtube.com/watch?v=6wmDfmt2bNI",
@@ -7391,7 +7212,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7409,7 +7230,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7445,7 +7266,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7481,7 +7302,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7499,7 +7320,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7517,7 +7338,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7536,8 +7357,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Novocure:1449292600": {
    "company": "Novocure",
@@ -7553,7 +7374,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7571,7 +7392,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7607,7 +7428,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7625,7 +7446,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7643,7 +7464,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7661,7 +7482,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7679,7 +7500,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7697,7 +7518,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7715,7 +7536,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7733,7 +7554,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7752,8 +7573,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "ICL:1376655057": {
    "company": "ICL",
@@ -7769,7 +7590,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7787,7 +7608,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7805,7 +7626,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7824,8 +7645,8 @@
    "category": "New Grad / Junior",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "ICL:1377246857": {
    "company": "ICL",
@@ -7841,7 +7662,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7877,7 +7698,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7896,8 +7717,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "ICL:1369260857": {
    "company": "ICL",
@@ -7913,7 +7734,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7931,7 +7752,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7949,7 +7770,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -7985,7 +7806,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8003,7 +7824,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8021,7 +7842,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8040,8 +7861,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Monday.com:a16f46fb-a42f-4b67-9761-9f5979f446a1": {
    "company": "Monday.com",
@@ -8057,7 +7878,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8075,7 +7896,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8093,7 +7914,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8111,7 +7932,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8129,7 +7950,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8147,7 +7968,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8166,8 +7987,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:a26d63ee-55ae-4e81-b7c7-a600e723e8d2": {
    "company": "Mobileye",
@@ -8220,8 +8041,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Stratasys:1458253600": {
    "company": "Stratasys",
@@ -8237,7 +8058,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8255,7 +8076,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8273,7 +8094,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8309,7 +8130,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8327,7 +8148,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8345,7 +8166,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8363,7 +8184,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8381,7 +8202,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8399,7 +8220,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8417,7 +8238,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8435,7 +8256,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8453,7 +8274,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8471,7 +8292,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8489,7 +8310,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8525,7 +8346,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8543,7 +8364,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8562,8 +8383,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:8bb5bf21-568d-4398-b4e6-3393fac9c34b": {
    "company": "Mobileye",
@@ -8579,7 +8400,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8598,8 +8419,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Mobileye:759d73fc-b558-427e-821a-6858137efee7": {
    "company": "Mobileye",
@@ -8633,7 +8454,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8669,7 +8490,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8687,7 +8508,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8705,7 +8526,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8723,7 +8544,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8741,7 +8562,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8753,13 +8574,13 @@
    "url": "https://jobs.ashbyhq.com/monday.com/a5c19ab6-01da-4b19-a7fd-2bc7650f6d7a",
    "department": "R&D",
    "posted": "2026-12-20",
-   "requirements": "5+ years of software engineering experience and a strong track record of shipping production systems. Proven experience leading engineering teams, developing talent, and creating an environment where engineers thrive. Strong hands-on engineering skills, architectural judgment, and experience designing scalable cloud-based systems. Practical experience building with AI agents, or AI workflows beyond basic prompting. The ability to navigate ambiguity, set direction, and lead a team in a rapidly evolving technical landscape. Clear communication, low ego, and a strong sense of ownership beyond your immediate team. Advantages: Experience with distributed systems, agent orchestration, evaluation frameworks, production AI infrastructure, or building new products and teams from the ground up. Lead the people and build the technology that will define what autonomous AI agents can achieve.",
+   "requirements": "5+ years of software engineering experience and a strong track record of shipping production systems. Proven experience leading engineering teams, developing talent, and creating an environment where engineers thrive. Strong hands-on engineering skills, architectural judgment, and experience designing scalable cloud-based systems. Practical experience building with AI agents, or AI workflows beyond basic prompting. The ability to navigate ambiguity, set direction, and lead a team in a rapidly evolving technical landscape. Clear communication, low ego, and a strong sense of ownership beyond your immediate team. Advantages: Experience with distributed systems, agent orchestration, evaluation frameworks, production AI infrastructure, or building new products and teams from the ground up. Lead the people and build the technology that will define what autonomous AI agents can achieve. #LI-DNI",
    "years": "5+",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8777,7 +8598,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8789,67 +8610,13 @@
    "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
    "department": "R&D Hardware",
    "posted": "2026-12-21",
-   "requirements": "(no requirements heading) • BSc or MSc in Electrical engineering or Physics. • At least 2 years of proven experience in SI/PI and/or RF simulations. • Knowledge in SI/PI/RF simulation tools, including 2.5D/3D extraction. • Knowledge in SI/PI theory, electro - magnetics. • Experience in custom digital/analog circuit design and transistor level simulations - advantage. • Experience in Electrical Validation - advantage • Experience in High-Speed PCB design - advantage. • Experience with AI integration into SIPI simulation flow - advantage.",
+   "requirements": "(no requirements heading) • BSc or MSc in Electrical engineering or Physics. • At least 2 years of proven experience in SI/PI and/or RF simulations. • Knowledge in SI/PI/RF simulation tools, including 2.5D/3D extraction. • Knowledge in SI/PI theory, electro - magnetics. • Experience with AI integration into SIPI simulation flow (or similar) • Experience in custom digital/analog circuit design and transistor level simulations - advantage. • Experience in Electrical Validation - advantage • Experience in High-Speed PCB design - advantage.",
    "years": "2",
    "student_hint": false,
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Medtronic:R78085": {
-   "company": "Medtronic",
-   "source_id": "R78085",
-   "title": "Senior AFFERA™ Therapy Account Consultant Cardiac Ablation Solutions",
-   "location": "Herzliya, Tel Aviv, Israel",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-AFFERA--Therapy-Account-Consultant-Cardiac-Ablation-Solutions_R78085",
-   "department": "",
-   "posted": "2026-09-21",
-   "requirements": "• International Board of Heart Rhythm Examiners (IBHRE) certification or equivalent credential. • Experience within the medical device, pharmaceutical, biotechnology, or life sciences industry. • Experience supporting mapping and ablation technologies in a customer-facing clinical environment. • Fluency in English; additional European languages are beneficial. • Proficiency with Customer Relationship Management (CRM) systems and standard business software applications. Physical Job Requirements The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position. ‌ Recruitment Fraud Alert We are aware of phishing scams targeting job seekers. Please keep the following in mind: Apply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses. Medtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitimate. If you receive a suspicious message claiming to be from Medtronic, do not respond, click links, or open attachments. If you have any questions, concerns regarding the authenticity of a communication alleged to have been made by or on behalf of Medtronic, please contact us immediately at AskHR@medtronic.com. ‌",
-   "years": "3+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Medtronic:R76497-1": {
-   "company": "Medtronic",
-   "source_id": "R76497-1",
-   "title": "Senior Mechanical Design Engineer",
-   "location": "Caesarea, Haifa, Israel",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Mechanical-Design-Engineer_R76497-1",
-   "department": "",
-   "posted": "2026-09-14",
-   "requirements": "(no requirements heading) Required Knowledge and Experience: • Bachelor’s degree in Mechanical Engineering or a related engineering discipline with a minimum of 4 years of relevant experience; or a Master’s degree with a minimum of 2 years of relevant experience; or a PhD with 0 years of relevant experience • Strong experience in mechanical product design and development, including precision-machined parts, sheet metal components, plastics, mechanisms, and mechanical assemblies • Strong knowledge and practical application of engineering drawings, GD&T, tolerance stack-up analysis, design for manufacturability, and design verification methods • Strong knowledge of common metal and plastic manufacturing processes and experience working with suppliers and manufacturing teams during development, product introduction, and released product support",
-   "years": "4",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
-  },
-  "Medtronic:R66249-1": {
-   "company": "Medtronic",
-   "source_id": "R66249-1",
-   "title": "Israel Country Director EA & IHS Leader",
-   "location": "Herzliya, Tel Aviv, Israel",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Director-Enterprise-Accounts---Integrated-Health-Solutions--Israel_R66249-1",
-   "department": "",
-   "posted": "2026-06-08",
-   "requirements": "(no requirements heading) • Serve as executive sponsor for senior customer relationships, including C-suite stakeholders, focused on transformation, value creation, and multi-year collaboration rather than transactional engagement • Own forecasting, pipeline management, and multi-year growth plans with disciplined execution aligned with country, regional, and enterprise priorities • Senior commercial, strategy, or business leadership experience in healthcare, medtech, or related industries • Experience leading in a matrixed, cross-functional environment • Experience with integrated solutions, system-level selling, or value-based healthcare models • Experience working with large healthcare systems or integrated delivery networks Required Knowledge and Experience: • Requires advanced sales, business development, and leadership knowledge to lead cross-department initiatives in a complex healthcare environment",
-   "years": "8-12",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8867,7 +8634,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8885,7 +8652,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8904,8 +8671,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "Intel:JR0290256": {
    "company": "Intel",
@@ -8921,7 +8688,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8939,7 +8706,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8957,7 +8724,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8975,7 +8742,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -8993,7 +8760,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   },
@@ -9012,8 +8779,8 @@
    "category": "Student / Intern",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-23"
   },
   "ICL:1380659957": {
    "company": "ICL",
@@ -9029,7 +8796,547 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Wix:744000168727589": {
+   "company": "Wix",
+   "source_id": "744000168727589",
+   "title": "xEngineer (Backend-oriented) for Enterprise",
+   "location": "Tel Aviv",
+   "url": "https://careers.wix.com/position/REF3097W-744000168727589",
+   "department": "Infrastructure",
+   "posted": "",
+   "requirements": "3+ years of experience in backend development A strong foundation in data structures, algorithms, and software design principles genuine passion for continuous learning and skill development, with a strong drive to explore emerging technologies and advance expertise in the rapidly evolving world of AI Collaborative team player with strong communication and problem-solving abilities; fluent in both Hebrew and English. Demonstrates a startup mindset combined with production-level discipline: Comfortable exploring and experimenting with various technologies and solutions during the research phase, while ensuring that final production implementations are simple, robust, and maintainable ** At Wix, we believe our best work happens together. Our work model is fully in person, with 5 days a week from our office. Flexibility remains a core value at Wix and special requests are handled thoughtfully at the team level.",
+   "years": "3+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Wix:744000168700834": {
+   "company": "Wix",
+   "source_id": "744000168700834",
+   "title": "xEngineer - eComm Platform",
+   "location": "Tel Aviv",
+   "url": "https://careers.wix.com/position/REF3097W-744000168700834",
+   "department": "Infrastructure",
+   "posted": "",
+   "requirements": "4+ years of experience in development, with a proven track record of working at scale and owning real production systems Expertise in modern JavaScript frameworks (React, Angular, or Vue) and a mastery of TypeScript and modern build tools Experience using AI tools as part of your engineering workflow, with the ability to evaluate, validate, and iterate on AI-generated UI and logic Curiosity for how systems work end-to-end: from product behavior and UX to data flows and deployment pipelines A mindset that values product impact, technical excellence, and continuous learning in a fast-evolving AI-driven environment Ability to work independently, share knowledge, and adopt best practices in a highly collaborative team",
+   "years": "4+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Wix:744000168516984": {
+   "company": "Wix",
+   "source_id": "744000168516984",
+   "title": "Senior DevOps Engineer",
+   "location": "Tel Aviv",
+   "url": "https://careers.wix.com/position/oracle-29b87552-50da-5cdd-a4eb-8150e5de769c-T1787469672-744000168516984",
+   "department": "Infrastructure",
+   "posted": "",
+   "requirements": "5+ years of hands-on DevOps, SRE, or Platform Engineering experience in high-scale production environments. Deep, practical experience with Kubernetes (EKS or GKE) and cloud infrastructure (AWS and/or GCP). Strong production proficiency with Terraform (state management, modular design) and GitOps tooling (ArgoCD / Helm). Solid coding skills in Python or TypeScript / JavaScript for building automation and internal tooling—not just glue scripts. Strong Linux, networking, and live troubleshooting fundamentals (you’re comfortable digging into load balancers, pods, DNS, and logs when things break). High ownership, intellectual humility, and a collaborative mindset—you care about the team’s success as much as your own technical craft. Bonus Points Experience with Kubernetes SecOps tooling: OPA, Istio / Service Mesh, and Vault (AWS Secrets Manager, External Secrets, HashiCorp Vault). Hands-on experience building or securing AI/LLM infrastructure, coding agents, or MCP servers/guardrails. Interest in growing into broader technical leadership and cross-team architectural ownership over time.",
+   "years": "5+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Wix:744000168465990": {
+   "company": "Wix",
+   "source_id": "744000168465990",
+   "title": "DevOps Engineer - xPlatforms",
+   "location": "Tel Aviv",
+   "url": "https://careers.wix.com/position/oracle-25f2c6bd-bd3d-5a34-8742-fcec85101a32-T1789628523-744000168465990",
+   "department": "Infrastructure",
+   "posted": "",
+   "requirements": "5+ years of experience working on live production systems Proficiency in Linux and are well-versed in networking fundamentals Excellent understanding of AWS fundamentals, including IAM, networking and most managed services Excellent understanding of Kubernetes fundamentals and internals, including hands-on cluster administration Strong knowledge of provisioning and configuration management systems (e.g., Terraform, Ansible, Pulumi, Chef, etc.) Strong background with scripting languages like Python and Bash Experience with monitoring tools (Prometheus, Grafana) Strong communication and collaboration skills At Wix, we believe our best work happens together. Our work model is fully in person, with 5 days a week from our office. Flexibility remains a core value at Wix and special requests are handled thoughtfully at the team level.",
+   "years": "5+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Monday.com:7f83500a-9ee1-4247-bc11-d4a8908e409e": {
+   "company": "Monday.com",
+   "source_id": "7f83500a-9ee1-4247-bc11-d4a8908e409e",
+   "title": "Talent Acquisition Partner",
+   "location": "Tel Aviv",
+   "url": "https://jobs.ashbyhq.com/monday.com/7f83500a-9ee1-4247-bc11-d4a8908e409e",
+   "department": "Talent Acquisition",
+   "posted": "2026-12-22",
+   "requirements": "3+ years of experience in end-to-end recruitment within a tech company - Must Strong English, both verbal and written Experienced in sourcing Experience working with AI tools in recruitment processes Strong work ethic and excellent communication skills B.A in Social Science/Behavioral Science or equivalent - Advantage High level of energy, motivation, initiative, and professionalism #LI-DNI",
+   "years": "3+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Monday.com:453905b9-39a3-4e68-8645-56d8ae3d266c": {
+   "company": "Monday.com",
+   "source_id": "453905b9-39a3-4e68-8645-56d8ae3d266c",
+   "title": "AI Senior Software Engineer– Omnichannel, CRM Group ",
+   "location": "Tel Aviv",
+   "url": "https://jobs.ashbyhq.com/monday.com/453905b9-39a3-4e68-8645-56d8ae3d266c",
+   "department": "R&D",
+   "posted": "2026-12-22",
+   "requirements": "6+ years of professional software engineering experience, building and running production web applications end-to-end. Deep knowledge of Node.js and TypeScript on the server side, and React on the client side. Proven experience designing and operating distributed, event-driven systems at scale (message queues, pub/sub, async workflows), including handling idempotency, ordering, and failure recovery. Experience with relational databases (PostgreSQL or similar): data modeling, query performance, and working with large datasets. Experience working with cloud infrastructure (AWS/GCP), CI/CD, deployments, and production monitoring and observability. Experience building features that integrate LLMs or other AI technologies (e.g., OpenAI, Gemini, Claude), and hands-on use of AI coding tools in your daily workflow. Strong ownership and a \"get things done\" mindset: you break complex requirements into actionable tasks and drive them to production. Impact-driven, user and business oriented, with a data-driven approach to problem solving. Strong communication skills, team mindset, and empathy. Degree in Computer Science (not a must; we're always looking for super talented people). Advangates Experience integrating with communication platforms and their APIs: Gmail / Google Workspace, Microsoft Graph / Outlook, WhatsApp Business, Twilio, or calendar and meeting providers. Experience with workflow orchestration engines (e.g., Temporal) or large-scale data sync and backfill pipelines. Experience building AI-native products, agents, RAG architectures, or LLM evaluation pipelines. Experience with real-time UIs, WebSockets, or micro-frontend architectures. Background in CRM, sales, or customer-communication products. #LI-DNI",
+   "years": "6+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Monday.com:4236d57a-4d9e-4ea2-b878-39a1c06d3185": {
+   "company": "Monday.com",
+   "source_id": "4236d57a-4d9e-4ea2-b878-39a1c06d3185",
+   "title": "GTM FP&A Director",
+   "location": "Tel Aviv",
+   "url": "https://jobs.ashbyhq.com/monday.com/4236d57a-4d9e-4ea2-b878-39a1c06d3185",
+   "department": "FP&A",
+   "posted": "2026-12-23",
+   "requirements": "10+ years in FP&A or strategic finance. 5+ years in GTM, sales or revenue finance at a high-growth B2B SaaS company with a large sales organization Partnered a large, global enterprise sales organization across multiple regions. Knows how forecasting behavior differs by region and culture, and how to calibrate it. A modeller by nature: builds driver-based, cohort and statistical forecasts for a high-volume customer base, not only deal-level roll-ups. Hands-on by choice: you build the core revenue models yourself and teach the team to build them. Have personally owned an ARR roll-forward, a sales capacity model and an S&M budget. Fluent in SaaS metrics across PLG and sales-led motions. Understand comp plans well enough to push back on one. Proven track record of AI implementation. Clear, concise executive communication in English. Excellent relationship-building skills with a proven ability to collaborate effectively across all organizational levels.",
+   "years": "10+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Amazon:10634386": {
+   "company": "Amazon",
+   "source_id": "10634386",
+   "title": "Junior SI/PI and Packaging Engineer",
+   "location": "Haifa, Haifa, ISR",
+   "url": "https://www.amazon.jobs/en/jobs/10634386/junior-si-pi-and-packaging-engineer",
+   "department": "Hardware Development",
+   "posted": "2026-12-23",
+   "requirements": "- BSc in Electrical Engineering or in related field - 1-3 years of experience in board design, or lab measurement of digital high-speed interfaces or layout or physical design. - Familiarity with Signal and Power integrity simulation tools. | Preferred: - Experience with high-speed digital interfaces such as DRAM/PCIe/SerDes. - Previous experience with lab equipment (e.g oscilloscope, spectrum analyzer) - Experience with simulation/extraction tools (e.g. HFSS, Sigrity, HSpice) Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country",
+   "years": "1-3",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "New Grad / Junior",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Amazon:10634204": {
+   "company": "Amazon",
+   "source_id": "10634204",
+   "title": "Pre-Silicon Verification Engineer, Nitro Annapurna ",
+   "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+   "url": "https://www.amazon.jobs/en/jobs/10634204/pre-silicon-verification-engineer-nitro-annapurna",
+   "department": "Hardware Development",
+   "posted": "2026-12-21",
+   "requirements": "- B.Sc. in Electrical Engineering/Computer Engineering - 4+ years of experience in ASIC/SoC verification. - Experience with hardware verification methodologies, including constrained-random and coverage-driven verification. - Experience with SystemVerilog, UVM, or Specman. - Strong understanding of digital logic and computer architecture. - Strong analytical, debugging, and problem-solving skills. - Ability to work independently, take ownership, and collaborate effectively across engineering teams. | Preferred: - Experience with networking, Ethernet, and packet processing architectures. - Experience with performance verification and analysis. - Experience with hardware/software integration and system-level verification. - Knowledge of Generative AI, Large Language Models (LLMs), and their practical applications in engineering. - Passion for innovation, continuous learning, and adopting new technologies and methodologies. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the applicat",
+   "years": "4+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Amazon:10634213": {
+   "company": "Amazon",
+   "source_id": "10634213",
+   "title": "Capacity Installation Technician, Data Center, Infrastructure Delivery",
+   "location": "Modi'in Makkabbim-Re'ut, Merkaz, ISR",
+   "url": "https://www.amazon.jobs/en/jobs/10634213/capacity-installation-technician-data-center-infrastructure-delivery",
+   "department": "Operations, IT, & Support Engineering",
+   "posted": "2026-12-21",
+   "requirements": "- 2+ years of computer hardware troubleshooting and repair experience - 1+ years of computer networking experience - High school or equivalent diploma | Preferred: - Experience dealing effectively with customers during problem resolution and operating efficiently under pressure Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+   "years": "2+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Mobileye:3c50dbb9-0832-4fb6-8f35-0b8a618c11db": {
+   "company": "Mobileye",
+   "source_id": "3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+   "title": "Junior Release Integrator",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+   "department": "Integration & Operation Engineering Integration Engineering",
+   "posted": "2026-12-08",
+   "requirements": "(no requirements heading) • Knowledge of Python and C++ - Must. • Hands-on experience with Jira and/or GitLab and/or Jenkins - an advantage. • Experience in SW development - an advantage.",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "New Grad / Junior",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Mobileye:6892d38a-5370-4aa4-ac42-572e9afaeb25": {
+   "company": "Mobileye",
+   "source_id": "6892d38a-5370-4aa4-ac42-572e9afaeb25",
+   "title": "NOC Service Analyst (Student Position)",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25",
+   "department": "IT & Information Security IT",
+   "posted": "2026-12-22",
+   "requirements": "(no requirements heading) • Engineering degree student with at least four semesters remaining. • Knowledge in Python and C++ - Advantage.",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Student / Intern",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Medtronic:R84081-1": {
+   "company": "Medtronic",
+   "source_id": "R84081-1",
+   "title": "Warehouse Operator",
+   "location": "Yoqneam Illit, North, Israel",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Yoqneam-Illit-North-Israel/Warehouse-Operator_R84081-1",
+   "department": "",
+   "posted": "2026-12-22",
+   "requirements": "• Previous experience in warehouse operations, inventory management, or material handling. • Valid driver's license. • Proficiency in basic computer applications. • Ability to work onsite in Yoqneam, Israel. • Experience using Enterprise Resource Planning (ERP) systems, particularly SAP. • Valid forklift operator certification. • Experience supporting warehouse operations in a manufacturing environment. • Experience with inventory control and stock reconciliation. Physical Job Requirements The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position. ‌ ‌ Recruitment Fraud Alert We are aware of phishing scams targeting job seekers. Please keep the following in mind: Apply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses. Medtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitimate. If you receive a suspicious message claiming to be from Medtronic, do not respond, click links, or open attachments. If you have any questions, concerns regarding the authenticity of a communication alleged to have been made by or on behalf of Medtronic, please contact us immediately at AskHR@medtronic.com.",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Medtronic:R82832-1": {
+   "company": "Medtronic",
+   "source_id": "R82832-1",
+   "title": "Senior User Experience Engineer",
+   "location": "Caesarea, Haifa, Israel",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-User-Experience-Engineer_R82832-1",
+   "department": "",
+   "posted": "2026-12-22",
+   "requirements": "• Bachelor's degree in Science, Technology, Engineering, or Mathematics (STEM) with 4+ years of relevant experience OR master's degree in STEM with 2+ years of relevant experience. • Experience designing complex software, medical devices, healthcare technologies, or integrated systems. • Experience applying user-centered design, human factors engineering, or UX methodologies in product development. • Experience collaborating with cross-functional teams on product design and development. • Experience in medical devices, surgical capital equipment, or healthcare software. • Experience with surgical navigation, robotics, advanced imaging, or artificial intelligence (AI)-enabled healthcare technologies. • Experience designing software interaction models, user interfaces, and complex workflows. • Knowledge of IEC 62366, U.S. Food and Drug Administration (FDA) human factors guidance, and medical device design controls. • Experience working in scaled Agile environments and influencing product strategies across multiple teams. Physical Job Requirements The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position. ‌ ‌ Recruitment Fraud Alert We are aware of phishing scams targeting job seekers. Please keep the following in mind: Apply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses. Medtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitima",
+   "years": "4+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Medtronic:R78085": {
+   "company": "Medtronic",
+   "source_id": "R78085",
+   "title": "Senior AFFERA™ Therapy Account Consultant Cardiac Ablation Solutions",
+   "location": "Herzliya, Tel Aviv, Israel",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-AFFERA--Therapy-Account-Consultant-Cardiac-Ablation-Solutions_R78085",
+   "department": "",
+   "posted": "2026-09-21",
+   "requirements": "• International Board of Heart Rhythm Examiners (IBHRE) certification or equivalent credential. • Experience within the medical device, pharmaceutical, biotechnology, or life sciences industry. • Experience supporting mapping and ablation technologies in a customer-facing clinical environment. • Fluency in English; additional European languages are beneficial. • Proficiency with Customer Relationship Management (CRM) systems and standard business software applications. Physical Job Requirements The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position. ‌ Recruitment Fraud Alert We are aware of phishing scams targeting job seekers. Please keep the following in mind: Apply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses. Medtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitimate. If you receive a suspicious message claiming to be from Medtronic, do not respond, click links, or open attachments. If you have any questions, concerns regarding the authenticity of a communication alleged to have been made by or on behalf of Medtronic, please contact us immediately at AskHR@medtronic.com. ‌",
+   "years": "3+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Medtronic:R66249-1": {
+   "company": "Medtronic",
+   "source_id": "R66249-1",
+   "title": "Israel Country Director EA & IHS Leader",
+   "location": "Herzliya, Tel Aviv, Israel",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Director-Enterprise-Accounts---Integrated-Health-Solutions--Israel_R66249-1",
+   "department": "",
+   "posted": "2026-06-08",
+   "requirements": "(no requirements heading) • Serve as executive sponsor for senior customer relationships, including C-suite stakeholders, focused on transformation, value creation, and multi-year collaboration rather than transactional engagement • Own forecasting, pipeline management, and multi-year growth plans with disciplined execution aligned with country, regional, and enterprise priorities • Senior commercial, strategy, or business leadership experience in healthcare, medtech, or related industries • Experience leading in a matrixed, cross-functional environment • Experience with integrated solutions, system-level selling, or value-based healthcare models • Experience working with large healthcare systems or integrated delivery networks Required Knowledge and Experience: • Requires advanced sales, business development, and leadership knowledge to lead cross-department initiatives in a complex healthcare environment",
+   "years": "8-12",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290319-1": {
+   "company": "Intel",
+   "source_id": "JR0290319-1",
+   "title": "Yield Data Analysis Engineer",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+   "department": "",
+   "posted": "2026-12-22",
+   "requirements": "- Bachelor's or Master's degree in Electrical Engineering or a related field. - 0-2 years of hands-on experience in domain with demonstrated skills gained through internships, academic projects, coursework, or hands-on. - Basic understanding of semiconductor manufacturing processes or analysis methods or electrical failure analysis techniques. - Proficiency in statistical tools and software for data analysis (e.g., JMP, MATLAB, Python, or similar). - Strong problem-solving skills with the ability to analyze complex issues and develop data-driven solutions. - Excellent communication and collaboration skills to work effectively in cross-functional teams. - Passion for learning and the ability to adapt quickly to new challenges and technologies. Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change. *",
+   "years": "0-2",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "New Grad / Junior",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Intel:JR0290200": {
+   "company": "Intel",
+   "source_id": "JR0290200",
+   "title": "Materials Program Manager",
+   "location": "Israel, Kiryat-Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Materials-Program-Manager_JR0290200",
+   "department": "",
+   "posted": "2026-12-22",
+   "requirements": "- Bachelor's degree in a relevant field or equivalent experience as required by business needs. - 5+ years of relevant experience. - Proficiency in Material Requirements Planning systems and tools. - Strong expertise in risk management strategies related to materials planning and supply chain operations. - Proven ability to develop and implement supply chain strategies to optimize inventory and streamline operations. - Fluent English. - Exceptional ability to collaborate with engineering, manufacturing, and supply chain professionals. - Analytical skills with experience in interpreting complex data and devising process solutions. - Strong communication and stakeholder management capabilities. - Experience managing suppliers, including contracting, performance monitoring, and strategy development globally. - Enthusiasm for driving innovation and continuous improvement in supply chain processes. We are excited to welcome passionate individuals who thrive in dynamic environments and are eager to make an impact. Join us in shaping the future of technology as part of a team dedicated to excellence and innovation. Shift: Shift 1 (Israel) Primary Location: Israel, Kiryat-Gat Additional Locations: Posting Statement: All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A Work Model for this Role This role will be eligible for our hybrid work model which allows employees to split their tim",
+   "years": "5+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2642784-2": {
+   "company": "KLA",
+   "source_id": "2642784-2",
+   "title": "Global Installation Supervisor",
+   "location": "Migdal Ha'emek, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Global-Installation-Supervisor_2642784-2",
+   "department": "",
+   "posted": "2026-12-22",
+   "requirements": "• Bachelor's degree in Engineering or a related technical field. • Strong technical background in semiconductor equipment, preferably inspection or process control systems. • Experience in field operations, equipment installation, or technical project execution. • Demonstrated ability to coordinate complex technical activities across multiple teams and regions. • Strong problem-solving and analytical capabilities. • Experience handling customer escalations and driving cross-functional issue resolution. • Strong communication, organizational, and interpersonal skills. • Ability to work effectively in a dynamic, global environment. Willingness to travel internationally • Experience with KLA equipment and installation processes. • Understanding of semiconductor fab operations and customer acceptance requirements. • Experience supporting high-volume customer ramps and new product introductions. • Knowledge of installation performance metrics, including cycle time, quality, and FPA. • Experience driving operational improvements across global teams. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or i",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2640641": {
+   "company": "KLA",
+   "source_id": "2640641",
+   "title": "Electrical, Electronics & Control Systems Practical Engineer",
+   "location": "Yavne, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Electrical--Electronics---Control-Systems-Practical-Engineer_2640641",
+   "department": "",
+   "posted": "2026-12-21",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2644206-1": {
+   "company": "KLA",
+   "source_id": "2644206-1",
+   "title": "Buyer",
+   "location": "Migdal Ha'emek, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Buyer_2644206-1",
+   "department": "",
+   "posted": "2026-12-21",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2644470-1": {
+   "company": "KLA",
+   "source_id": "2644470-1",
+   "title": "NPI Supply Chain Department Student",
+   "location": "Migdal Ha'emek, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/NPI-Supply-Chain-Department-Student_2644470-1",
+   "department": "",
+   "posted": "2026-12-20",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Student / Intern",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2644594-2": {
+   "company": "KLA",
+   "source_id": "2644594-2",
+   "title": "UX/UI Specialist",
+   "location": "Yavne, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/UX-UI-Specialist_2644594-2",
+   "department": "",
+   "posted": "2026-12-20",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2643245": {
+   "company": "KLA",
+   "source_id": "2643245",
+   "title": "Algorithm Engineer",
+   "location": "Yavne, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Algorithm-Engineer_2643245",
+   "department": "",
+   "posted": "2026-12-20",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2644513-2": {
+   "company": "KLA",
+   "source_id": "2644513-2",
+   "title": "Mechanical Engineer",
+   "location": "Migdal Ha'emek, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Mechanical-Engineer_2644513-2",
+   "department": "",
+   "posted": "2026-12-17",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2644781-1": {
+   "company": "KLA",
+   "source_id": "2644781-1",
+   "title": "Senior AI Systems & Platform Engineer - Relocation to Germany",
+   "location": "Yavne, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Senior-AI-Systems---Platform-Engineer---Relocation-to-Germany_2644781-1",
+   "department": "",
+   "posted": "2026-12-16",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Experienced",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2643333-2": {
+   "company": "KLA",
+   "source_id": "2643333-2",
+   "title": "Opto Mechanical Engineer",
+   "location": "Migdal Ha'emek, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Opto-Mechanical-Engineer_2643333-2",
+   "department": "",
+   "posted": "2026-12-15",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2638460": {
+   "company": "KLA",
+   "source_id": "2638460",
+   "title": "NPI Integration Engineer",
+   "location": "Yavne, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Integration-Engineer_2638460",
+   "department": "",
+   "posted": "2026-12-14",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "KLA:2644458-1": {
+   "company": "KLA",
+   "source_id": "2644458-1",
+   "title": "Final Integration Engineer",
+   "location": "Migdal Ha'emek, Israel",
+   "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Final-Integration-Engineer_2644458-1",
+   "department": "",
+   "posted": "2026-12-14",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": false,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "status": "open",
+   "closed_on": ""
+  },
+  "ICL:1380804657": {
+   "company": "ICL",
+   "source_id": "1380804657",
+   "title": "עובד/ת אחזקה לאתר המגנזיום",
+   "location": "Sdom, IL",
+   "url": "https://careers.icl-group.com/job/Sdom-%D7%A2%D7%95%D7%91%D7%93%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%9C%D7%90%D7%AA%D7%A8-%D7%94%D7%9E%D7%92%D7%A0%D7%96%D7%99%D7%95%D7%9D/1380804657/",
+   "department": "",
+   "posted": "2026-12-22",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "status": "open",
    "closed_on": ""
   }
