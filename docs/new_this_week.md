@@ -1,7 +1,11 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-23 · 66 roles_
+_2026-12-24 · 66 roles_
 
 *🎓 Student / Intern* (6)
+
+• *Marvell* – AI engineer intern
+   📍 Petah-Tikva · 📅 2026-12-24
+   🔗 https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266
 
 • *KLA* – Research Scientist Student
    📍 Migdal Ha'emek, Israel · 📅 2026-12-23
@@ -23,19 +27,11 @@ _2026-12-23 · 66 roles_
    📍 Israel, Kiryat-Gat · 🎓 5 yrs · 📅 2026-12-21
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071
 
-• *Amazon* – Data Center Engineering Operations Technician - 2027 Internship, DCEO
-   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-16
-   🔗 https://www.amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo
-
-*🌱 Entry level* (8)
+*🌱 Entry level* (6)
 
 • *Amazon* – Junior SI/PI and Packaging Engineer
    📍 Haifa, Haifa, ISR · 🎓 1-3 yrs · 📅 2026-12-23
    🔗 https://www.amazon.jobs/en/jobs/10634386/junior-si-pi-and-packaging-engineer
-
-• *Intel* – Yield Data Analysis Engineer
-   📍 Israel, Kiryat-Gat · 🎓 0-2 yrs · 📅 2026-12-23
-   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1
 
 • *KLA* – Vendor Scheduling (Junior Buyer)
    📍 Yavne, Israel · 📅 2026-12-23
@@ -57,11 +53,27 @@ _2026-12-23 · 66 roles_
    📍 Haifa, Haifa, ISR · 🎓 1+ yrs · 📅 2026-12-17
    🔗 https://www.amazon.jobs/en/jobs/10614027/cloud-software-engineer-annapurna-labs
 
-• *Amazon* – Product Engineer
-   📍 Haifa, Haifa, ISR · 📅 2026-12-16
-   🔗 https://www.amazon.jobs/en/jobs/10625338/product-engineer
+*❓ Check requirements* (54)
 
-*❓ Check requirements* (52)
+• *Amazon* – Customer Quality Engineering Specialist, HW Quality and Relibility
+   📍 Haifa, Haifa, ISR · 📅 2026-12-24
+   🔗 https://www.amazon.jobs/en/jobs/10636644/customer-quality-engineering-specialist-hw-quality-and-relibility
+
+• *Amazon* – Applied Scientist II, AGI Science
+   📍 Haifa, Haifa, ISR · 🎓 2+ yrs · 📅 2026-12-24
+   🔗 https://www.amazon.jobs/en/jobs/10637071/applied-scientist-ii-agi-science
+
+• *Amazon* – Electrical/Mechanical Engineering Technician - Data Center, TLV DCEO
+   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-24
+   🔗 https://www.amazon.jobs/en/jobs/10637253/electrical-mechanical-engineering-technician-data-center-tlv-dceo
+
+• *Medtronic* – Calibration Technician and Quality Control Inspector
+   📍 Jerusalem, Jerusalem, Israel · 📅 2026-12-24
+   🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Jerusalem-Jerusalem-Israel/Calibration-Technician-and-Quality-Control-Inspector_R84053-2
+
+• *Wix* – Full Stack Growth Marketer
+   📍 Tel Aviv · 📅 2026-12-24
+   🔗 https://careers.wix.com/position/oracle-742b13eb-7d73-5bf5-8b36-1a2b1496f5ac-T1798036528-744000168776133
 
 • *Amazon* – Capacity Installation Technician, Data Center, Infrastructure Delivery
    📍 Modi'in Makkabbim-Re'ut, Merkaz, ISR · 🎓 2+ yrs · 📅 2026-12-23
@@ -247,7 +259,7 @@ _2026-12-23 · 66 roles_
    📍 Israel, Kiryat-Gat · 📅 2026-12-21
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0290070
 
-• *Mobileye* – Signal Integrity Engineer
+• *Mobileye* – Signal and Power Integrity Engineer
    📍 Haifa, Israel · 🎓 2 yrs · 📅 2026-12-21
    🔗 https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e
 
@@ -255,18 +267,6 @@ _2026-12-23 · 66 roles_
    📍 IL · 📅 2026-12-17
    🔗 https://careers.icl-group.com/job/%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%AA%D7%94%D7%9C%D7%99%D7%9A-%D7%9E%D7%AA%D7%97%D7%99%D7%9C%D7%94-%D7%9C%D7%90%D7%AA%D7%A8%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/1380345157/
 
-• *Mobileye* – Data & ML Engineer
-   📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-17
-   🔗 https://jobs.eu.lever.co/mobileye/1e12a744-eebb-45a4-b4e0-22555c82e0c2
-
 • *Mobileye* – Software Engineer - AI & Algorithm Validation
    📍 Jerusalem, Israel · 🎓 2 yrs · 📅 2026-12-17
    🔗 https://jobs.eu.lever.co/mobileye/020c7ce6-e22e-4999-ad1d-5c4816334ddd
-
-• *Amazon* – Data Scientist, Prime Video Sports
-   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 📅 2026-12-16
-   🔗 https://www.amazon.jobs/en/jobs/10629619/data-scientist-prime-video-sports
-
-• *Wix* – AI Creative Designer -Product Design Studio
-   📍 Tel Aviv · 🎓 2 yrs · 📅 2026-12-16
-   🔗 https://careers.wix.com/position/oracle-fa09953d-4ac1-5e63-9fa7-88f55ab619b7-T1796644046-744000167110618
