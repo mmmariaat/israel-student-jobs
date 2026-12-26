@@ -1,5 +1,5 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-24 · 66 roles_
+_2026-12-26 · 64 roles_
 
 *🎓 Student / Intern* (6)
 
@@ -27,7 +27,7 @@ _2026-12-24 · 66 roles_
    📍 Israel, Kiryat-Gat · 🎓 5 yrs · 📅 2026-12-21
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071
 
-*🌱 Entry level* (6)
+*🌱 Entry level* (5)
 
 • *Amazon* – Junior SI/PI and Packaging Engineer
    📍 Haifa, Haifa, ISR · 🎓 1-3 yrs · 📅 2026-12-23
@@ -49,11 +49,11 @@ _2026-12-24 · 66 roles_
    📍 Haifa, IL · 📅 2026-12-21
    🔗 https://careers.icl-group.com/job/Haifa-%D7%91%D7%A7%D7%A8_%D7%99%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%9E%D7%9C%D7%90%D7%99-%D7%9C%D7%9E%D7%AA%D7%A7%D7%9F-%D7%99%D7%A6%D7%95%D7%A8-%D7%91%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1380659957/
 
-• *Amazon* – Cloud Software Engineer, Annapurna Labs
-   📍 Haifa, Haifa, ISR · 🎓 1+ yrs · 📅 2026-12-17
-   🔗 https://www.amazon.jobs/en/jobs/10614027/cloud-software-engineer-annapurna-labs
+*❓ Check requirements* (53)
 
-*❓ Check requirements* (54)
+• *Monday.com* – Business System Engineer - Financial Business Applications
+   📍 Tel Aviv · 📅 2026-12-26
+   🔗 https://jobs.ashbyhq.com/monday.com/8e9fafa1-894d-41f4-b59f-b08d6f74da63
 
 • *Amazon* – Customer Quality Engineering Specialist, HW Quality and Relibility
    📍 Haifa, Haifa, ISR · 📅 2026-12-24
@@ -262,11 +262,3 @@ _2026-12-24 · 66 roles_
 • *Mobileye* – Signal and Power Integrity Engineer
    📍 Haifa, Israel · 🎓 2 yrs · 📅 2026-12-21
    🔗 https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e
-
-• *ICL* – מהנדס/ת תהליך מתחיל/ה לאתרי החברה
-   📍 IL · 📅 2026-12-17
-   🔗 https://careers.icl-group.com/job/%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%AA%D7%94%D7%9C%D7%99%D7%9A-%D7%9E%D7%AA%D7%97%D7%99%D7%9C%D7%94-%D7%9C%D7%90%D7%AA%D7%A8%D7%99-%D7%94%D7%97%D7%91%D7%A8%D7%94/1380345157/
-
-• *Mobileye* – Software Engineer - AI & Algorithm Validation
-   📍 Jerusalem, Israel · 🎓 2 yrs · 📅 2026-12-17
-   🔗 https://jobs.eu.lever.co/mobileye/020c7ce6-e22e-4999-ad1d-5c4816334ddd
