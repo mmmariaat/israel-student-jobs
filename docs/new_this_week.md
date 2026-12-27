@@ -1,7 +1,11 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-26 · 64 roles_
+_2026-12-27 · 65 roles_
 
 *🎓 Student / Intern* (6)
+
+• *Medtronic* – Algorithm Test Engineer – Student Position
+   📍 Caesarea, Haifa, Israel · 🎓 5 yrs · 📅 2026-12-27
+   🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Algorithm-Test-Engineer---Student-Position_R84212-1
 
 • *Marvell* – AI engineer intern
    📍 Petah-Tikva · 📅 2026-12-24
@@ -10,10 +14,6 @@ _2026-12-26 · 64 roles_
 • *KLA* – Research Scientist Student
    📍 Migdal Ha'emek, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Research-Scientist-Student_2638234-1
-
-• *KLA* – NPI Supply Chain Department Student
-   📍 Migdal Ha'emek, Israel · 📅 2026-12-23
-   🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/NPI-Supply-Chain-Department-Student_2644470-1
 
 • *Mobileye* – NOC Service Analyst (Student Position)
    📍 Jerusalem, Israel · 📅 2026-12-23
@@ -27,7 +27,11 @@ _2026-12-26 · 64 roles_
    📍 Israel, Kiryat-Gat · 🎓 5 yrs · 📅 2026-12-21
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071
 
-*🌱 Entry level* (5)
+*🌱 Entry level* (6)
+
+• *ICL* – ממונה.ת בטיחות לאתר דשנים
+   📍 Haifa, IL · 📅 2026-12-27
+   🔗 https://careers.icl-group.com/job/Haifa-%D7%9E%D7%9E%D7%95%D7%A0%D7%94_%D7%AA-%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%9C%D7%90%D7%AA%D7%A8-%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1381045757/
 
 • *Amazon* – Junior SI/PI and Packaging Engineer
    📍 Haifa, Haifa, ISR · 🎓 1-3 yrs · 📅 2026-12-23
@@ -50,6 +54,22 @@ _2026-12-26 · 64 roles_
    🔗 https://careers.icl-group.com/job/Haifa-%D7%91%D7%A7%D7%A8_%D7%99%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%9E%D7%9C%D7%90%D7%99-%D7%9C%D7%9E%D7%AA%D7%A7%D7%9F-%D7%99%D7%A6%D7%95%D7%A8-%D7%91%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1380659957/
 
 *❓ Check requirements* (53)
+
+• *KLA* – Optical Practical Engineer
+   📍 Yavne, Israel · 📅 2026-12-27
+   🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Optical-Practical-Engineer_2643852-1
+
+• *Wix* – B2B Performance Marketer
+   📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-27
+   🔗 https://careers.wix.com/position/oracle-376c470e-478f-5a26-bf9f-0e03811780f3-T1796806213-744000169042509
+
+• *Wix* – B2B Finance Business Partner
+   📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-27
+   🔗 https://careers.wix.com/position/oracle-15a3e81f-47e3-5b76-9d2b-097a0646aeca-T1796110270-744000169042319
+
+• *Wix* – Collector
+   📍 Tel Aviv · 🎓 2+ yrs · 📅 2026-12-27
+   🔗 https://careers.wix.com/position/oracle-68fda655-976c-5bb7-be36-57c65b5dc501-T1797176018-744000169042639
 
 • *Monday.com* – Business System Engineer - Financial Business Applications
    📍 Tel Aviv · 📅 2026-12-26
@@ -83,10 +103,6 @@ _2026-12-26 · 64 roles_
    📍 Sdom, IL · 📅 2026-12-23
    🔗 https://careers.icl-group.com/job/Sdom-%D7%A2%D7%95%D7%91%D7%93%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%9C%D7%90%D7%AA%D7%A8-%D7%94%D7%9E%D7%92%D7%A0%D7%96%D7%99%D7%95%D7%9D/1380804657/
 
-• *KLA* – Manufacturing Instructor (FaST)
-   📍 Migdal Ha'emek, Israel · 📅 2026-12-23
-   🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Manufacturing-Instructor--FaST-_2643297-2
-
 • *KLA* – NPI Installation Engineer
    📍 Migdal Ha'emek, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/NPI-Installation-Engineer_2643360-1
@@ -115,10 +131,6 @@ _2026-12-26 · 64 roles_
    📍 Yavne, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Financial-Analyst---PCB-Division_2643034-1
 
-• *KLA* – Optical Practical Engineer
-   📍 Yavne, Israel · 📅 2026-12-23
-   🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Optical-Practical-Engineer_2641244-2
-
 • *KLA* – OMD Final Integration Engineer
    📍 Migdal Ha'emek, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/OMD-Final-Integration-Engineer_2640783-1
@@ -138,10 +150,6 @@ _2026-12-26 · 64 roles_
 • *KLA* – Mechanical Design Engineer
    📍 Yavne, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Mechanical-Design-Engineer_2640334-1
-
-• *KLA* – Optical lab technician
-   📍 Yavne, Israel · 📅 2026-12-23
-   🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Optical-lab-technician_2638819-1
 
 • *KLA* – Integrator - AOS/AOI Systems
    📍 Yavne, Israel · 📅 2026-12-23
@@ -250,10 +258,6 @@ _2026-12-26 · 64 roles_
 • *Medtronic* – Warehouse Operator
    📍 Yoqneam Illit, North, Israel · 📅 2026-12-23
    🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Yoqneam-Illit-North-Israel/Warehouse-Operator_R84081-1
-
-• *Intel* – Gas Engineer - Kiryat Gat
-   📍 Israel, Kiryat-Gat · 📅 2026-12-21
-   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Gas-Engineer---Kiryat-Gat_JR0290244
 
 • *Intel* – Manufacturing Technician for Intel Kiryat Gat
    📍 Israel, Kiryat-Gat · 📅 2026-12-21
