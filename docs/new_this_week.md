@@ -1,11 +1,11 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-27 · 65 roles_
+_2026-12-28 · 67 roles_
 
 *🎓 Student / Intern* (6)
 
-• *Medtronic* – Algorithm Test Engineer – Student Position
-   📍 Caesarea, Haifa, Israel · 🎓 5 yrs · 📅 2026-12-27
-   🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Caesarea-Haifa-Israel/Algorithm-Test-Engineer---Student-Position_R84212-1
+• *Wix* – Wix Store – Employee Experience Student
+   📍 Tel Aviv · 🎓 5 yrs · 📅 2026-12-28
+   🔗 https://careers.wix.com/position/oracle-6e649354-59c0-524d-8f4b-8648eb00d02d-T1798447872-744000169090479
 
 • *Marvell* – AI engineer intern
    📍 Petah-Tikva · 📅 2026-12-24
@@ -27,7 +27,11 @@ _2026-12-27 · 65 roles_
    📍 Israel, Kiryat-Gat · 🎓 5 yrs · 📅 2026-12-21
    🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071
 
-*🌱 Entry level* (6)
+*🌱 Entry level* (7)
+
+• *Amazon* – Graduate Solutions Architect
+   📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 1 yrs · 📅 2026-12-28
+   🔗 https://www.amazon.jobs/en/jobs/10636377/graduate-solutions-architect
 
 • *ICL* – ממונה.ת בטיחות לאתר דשנים
    📍 Haifa, IL · 📅 2026-12-27
@@ -37,23 +41,27 @@ _2026-12-27 · 65 roles_
    📍 Haifa, Haifa, ISR · 🎓 1-3 yrs · 📅 2026-12-23
    🔗 https://www.amazon.jobs/en/jobs/10634386/junior-si-pi-and-packaging-engineer
 
+• *Intel* – Yield Data Analysis Engineer
+   📍 Israel, Kiryat-Gat · 🎓 0-2 yrs · 📅 2026-12-23
+   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1
+
 • *KLA* – Vendor Scheduling (Junior Buyer)
    📍 Yavne, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Junior-Buyer_2642024-1
-
-• *Mobileye* – Junior Release Integrator
-   📍 Jerusalem, Israel · 📅 2026-12-23
-   🔗 https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db
 
 • *Amazon* – Embedded Software Engineer, SRD Annapurna Labs
    📍 Haifa, Haifa, ISR · 🎓 1+ yrs · 📅 2026-12-21
    🔗 https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs
 
-• *ICL* – בקר.ית לוגיסטיקה ומלאי למתקן יצור בדשנים
+• *ICL* – רכז.ת לוגיסטיקה ובקרת מלאי למתקן יצור בדשנים
    📍 Haifa, IL · 📅 2026-12-21
-   🔗 https://careers.icl-group.com/job/Haifa-%D7%91%D7%A7%D7%A8_%D7%99%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%9E%D7%9C%D7%90%D7%99-%D7%9C%D7%9E%D7%AA%D7%A7%D7%9F-%D7%99%D7%A6%D7%95%D7%A8-%D7%91%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1380659957/
+   🔗 https://careers.icl-group.com/job/Haifa-%D7%A8%D7%9B%D7%96_%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%91%D7%A7%D7%A8%D7%AA-%D7%9E%D7%9C%D7%90%D7%99-%D7%9C%D7%9E%D7%AA%D7%A7%D7%9F-%D7%99%D7%A6%D7%95%D7%A8-%D7%91%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1380659957/
 
-*❓ Check requirements* (53)
+*❓ Check requirements* (54)
+
+• *Wix* – xEngineer (Backend-oriented) for Enterprise
+   📍 Tel Aviv · 📅 2026-12-28
+   🔗 https://careers.wix.com/position/REF3097W-744000169098839
 
 • *KLA* – Optical Practical Engineer
    📍 Yavne, Israel · 📅 2026-12-27
