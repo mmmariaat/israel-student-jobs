@@ -1,7 +1,7 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-28 · 67 roles_
+_2026-12-29 · 63 roles_
 
-*🎓 Student / Intern* (6)
+*🎓 Student / Intern* (4)
 
 • *Wix* – Wix Store – Employee Experience Student
    📍 Tel Aviv · 🎓 5 yrs · 📅 2026-12-28
@@ -19,15 +19,11 @@ _2026-12-28 · 67 roles_
    📍 Jerusalem, Israel · 📅 2026-12-23
    🔗 https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25
 
-• *Intel* – Practical Engineering Student for Mechanical Team – Kiryat Gat
-   📍 Israel, Kiryat-Gat · 🎓 2 yrs · 📅 2026-12-21
-   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Mechanical-Team---Kiryat-Gat_JR0290256
+*🌱 Entry level* (6)
 
-• *Intel* – People and Training Programs Support Student - Kiryat Gat
-   📍 Israel, Kiryat-Gat · 🎓 5 yrs · 📅 2026-12-21
-   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071
-
-*🌱 Entry level* (7)
+• *Stratasys* – Quality Control Engineer- Junior
+   📍 Kiryat Gat, IL · 🎓 1 yrs · 📅 2026-12-29
+   🔗 https://careers.stratasys.com/job/Kiryat-Gat-Quality-Control-Engineer-Junior/1461538800/
 
 • *Amazon* – Graduate Solutions Architect
    📍 Tel Aviv-Yafo, Tel Aviv, ISR · 🎓 1 yrs · 📅 2026-12-28
@@ -49,15 +45,11 @@ _2026-12-28 · 67 roles_
    📍 Yavne, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Junior-Buyer_2642024-1
 
-• *Amazon* – Embedded Software Engineer, SRD Annapurna Labs
-   📍 Haifa, Haifa, ISR · 🎓 1+ yrs · 📅 2026-12-21
-   🔗 https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs
+*❓ Check requirements* (53)
 
-• *ICL* – רכז.ת לוגיסטיקה ובקרת מלאי למתקן יצור בדשנים
-   📍 Haifa, IL · 📅 2026-12-21
-   🔗 https://careers.icl-group.com/job/Haifa-%D7%A8%D7%9B%D7%96_%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94-%D7%95%D7%91%D7%A7%D7%A8%D7%AA-%D7%9E%D7%9C%D7%90%D7%99-%D7%9C%D7%9E%D7%AA%D7%A7%D7%9F-%D7%99%D7%A6%D7%95%D7%A8-%D7%91%D7%93%D7%A9%D7%A0%D7%99%D7%9D/1380659957/
-
-*❓ Check requirements* (54)
+• *Mobileye* – Deep Learning Algorithm Developer - SUN
+   📍 Ramat Gan, Israel · 🎓 2+ yrs · 📅 2026-12-29
+   🔗 https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8
 
 • *Wix* – xEngineer (Backend-oriented) for Enterprise
    📍 Tel Aviv · 📅 2026-12-28
@@ -266,11 +258,3 @@ _2026-12-28 · 67 roles_
 • *Medtronic* – Warehouse Operator
    📍 Yoqneam Illit, North, Israel · 📅 2026-12-23
    🔗 https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Yoqneam-Illit-North-Israel/Warehouse-Operator_R84081-1
-
-• *Intel* – Manufacturing Technician for Intel Kiryat Gat
-   📍 Israel, Kiryat-Gat · 📅 2026-12-21
-   🔗 https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0290070
-
-• *Mobileye* – Signal and Power Integrity Engineer
-   📍 Haifa, Israel · 🎓 2 yrs · 📅 2026-12-21
-   🔗 https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e
