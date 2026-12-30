@@ -1,7 +1,7 @@
 *🆕 New student & entry-level roles in Israel*
-_2026-12-29 · 63 roles_
+_2026-12-30 · 62 roles_
 
-*🎓 Student / Intern* (4)
+*🎓 Student / Intern* (3)
 
 • *Wix* – Wix Store – Employee Experience Student
    📍 Tel Aviv · 🎓 5 yrs · 📅 2026-12-28
@@ -14,10 +14,6 @@ _2026-12-29 · 63 roles_
 • *KLA* – Research Scientist Student
    📍 Migdal Ha'emek, Israel · 📅 2026-12-23
    🔗 https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Migdal-Haemek-Israel/Research-Scientist-Student_2638234-1
-
-• *Mobileye* – NOC Service Analyst (Student Position)
-   📍 Jerusalem, Israel · 📅 2026-12-23
-   🔗 https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25
 
 *🌱 Entry level* (6)
 
