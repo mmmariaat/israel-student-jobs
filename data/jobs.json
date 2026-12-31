@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30 15:10",
+ "updated": "2026-12-31 15:30",
  "coverage": [
   {
    "company": "Wix",
    "status": "OK",
-   "israel_jobs": 39,
-   "scanned": 39,
-   "site_reports": 39,
+   "israel_jobs": 35,
+   "scanned": 35,
+   "site_reports": 35,
    "message": "",
    "notes": [
-    "33 outside Israel skipped: Cedar Rapids, Dnipro, Dublin, Krakow, Kyiv, London, Lviv, Miami, New York, Tokyo, US, Vilnius",
-    "Wix's own list says 87 positions but only renders 72 of them (site quirk). Tel Aviv is verified on its own page; other Israeli cities, if any, cannot be - check manually"
+    "32 outside Israel skipped: Cedar Rapids, Dnipro, Dublin, Krakow, Kyiv, London, Lviv, Miami, New York, Tokyo, US, Vilnius",
+    "Wix's own list says 82 positions but only renders 67 of them (site quirk). Tel Aviv is verified on its own page; other Israeli cities, if any, cannot be - check manually"
    ],
-   "open_total": 39
+   "open_total": 35
   },
   {
    "company": "Monday.com",
@@ -22,7 +22,7 @@
    "site_reports": null,
    "message": "",
    "notes": [
-    "158 jobs on the whole board, 50 in Israel",
+    "160 jobs on the whole board, 50 in Israel",
     "4 jobs skipped: posted more than 90 days ago"
    ],
    "open_total": 46
@@ -42,15 +42,15 @@
   {
    "company": "Mobileye",
    "status": "OK",
-   "israel_jobs": 23,
-   "scanned": 23,
+   "israel_jobs": 22,
+   "scanned": 22,
    "site_reports": null,
    "message": "",
    "notes": [
-    "39 jobs on the whole board, 38 in Israel",
+    "38 jobs on the whole board, 37 in Israel",
     "15 jobs skipped: posted more than 90 days ago"
    ],
-   "open_total": 23
+   "open_total": 22
   },
   {
    "company": "Marvell",
@@ -125,12 +125,12 @@
   {
    "company": "ICL",
    "status": "OK",
-   "israel_jobs": 21,
-   "scanned": 21,
-   "site_reports": 21,
+   "israel_jobs": 23,
+   "scanned": 23,
+   "site_reports": 23,
    "message": "",
    "notes": [],
-   "open_total": 21
+   "open_total": 23
   }
  ],
  "jobs": {
@@ -148,7 +148,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -166,7 +166,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -220,7 +220,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -238,7 +238,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -292,7 +292,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -364,7 +364,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -418,7 +418,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -454,7 +454,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -544,7 +544,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -778,7 +778,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -814,7 +814,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -833,8 +833,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Wix:744000144261939": {
    "company": "Wix",
@@ -850,7 +850,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -868,7 +868,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -904,7 +904,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -922,7 +922,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -940,7 +940,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -976,7 +976,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -994,7 +994,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1012,7 +1012,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1031,8 +1031,8 @@
    "category": "Experienced",
    "first_seen": "2026-10-19",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Monday.com:db8fac75-7d90-4a2a-82af-db7cca37b0fc": {
    "company": "Monday.com",
@@ -1048,7 +1048,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1066,7 +1066,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1102,7 +1102,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1120,7 +1120,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1203,16 +1203,16 @@
    "location": "Tel Aviv",
    "url": "https://jobs.ashbyhq.com/monday.com/1f7fb90d-036a-4cd0-bb85-4b4db66f912e",
    "department": "Revenue Operations",
-   "posted": "2026-11-15",
+   "posted": "2026-12-31",
    "requirements": "4+ years building software, automation, or AI solutions in a fast-paced B2B SaaS environment. You don't need \"engineer\" in your title history — but this is not a junior role, and it is a genuinely technical one. Mastery of AI building tools, especially agentic. Proven, hands-on experience shipping agents and AI systems that real people use daily — LLM and agent frameworks, Claude Code or equivalent, MCP, retrieval and RAG patterns, no-code and low-code platforms. Familiarity with monday's own AI products is an advantage. Code-capable and comfortable in production. You write scripts, work with APIs and data, read logs, and debug things that break. You can maintain what you build without waiting for an engineering queue. Product manager instincts. You can look at a problem from 30,000 feet, translate business logic and end-user experience into a specification, scope an MVP, and hold a roadmap. You've owned something end to end, not just executed tickets. SaaS organizational fluency. You know how a software company works and who to go to. Experience in or alongside a sales organization is a strong advantage — client-facing, RevOps, sales systems, or solution engineering. Experience with enablement, training, or knowledge systems is an advantage — LMS, knowledge bases, search, certification or simulation tooling. Not a requirement. Stakeholder skill. You ask the right questions, understand who you're building for, and get the blocks in place so that what you ship actually gets adopted rather than admired. Ownership over handoff. You document, you make things maintainable, and you don't build black boxes only you can operate. Strong written and spoken communication — you can explain what you built, and what it can't do, to technical and non-technical audiences alike. What mo",
    "years": "4+",
    "student_hint": false,
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
-   "status": "closed",
-   "closed_on": "2026-12-21"
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "closed_on": ""
   },
   "Monday.com:92872fcc-c237-4488-92dc-a2cdd5d33dff": {
    "company": "Monday.com",
@@ -1264,7 +1264,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1318,7 +1318,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1354,7 +1354,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1390,7 +1390,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1426,7 +1426,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1444,7 +1444,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1462,7 +1462,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1480,7 +1480,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1498,7 +1498,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1516,7 +1516,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1552,7 +1552,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1570,7 +1570,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1588,7 +1588,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1606,7 +1606,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1625,8 +1625,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Amazon:10621804": {
    "company": "Amazon",
@@ -1642,7 +1642,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1660,7 +1660,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1696,7 +1696,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1732,7 +1732,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1750,7 +1750,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1786,7 +1786,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1804,7 +1804,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1822,7 +1822,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1858,7 +1858,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1894,7 +1894,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1948,7 +1948,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -1984,7 +1984,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2002,7 +2002,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2020,7 +2020,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2038,7 +2038,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2074,7 +2074,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2092,7 +2092,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2110,7 +2110,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2128,7 +2128,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2146,7 +2146,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2164,7 +2164,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2182,7 +2182,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2200,7 +2200,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2236,7 +2236,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2272,7 +2272,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2290,7 +2290,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2308,7 +2308,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2326,7 +2326,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2344,7 +2344,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2362,7 +2362,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2380,7 +2380,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2398,7 +2398,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2452,7 +2452,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2470,7 +2470,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2506,7 +2506,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2524,7 +2524,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2542,7 +2542,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2578,7 +2578,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2596,7 +2596,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2650,7 +2650,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2668,7 +2668,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2686,7 +2686,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2704,7 +2704,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2740,7 +2740,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2758,7 +2758,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2794,7 +2794,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2812,7 +2812,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2830,7 +2830,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2848,7 +2848,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2884,7 +2884,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2920,7 +2920,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2938,7 +2938,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -2992,7 +2992,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3010,7 +3010,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3082,7 +3082,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3208,7 +3208,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3244,7 +3244,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3352,7 +3352,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3427,24 +3427,6 @@
    "last_seen": "2026-12-23",
    "status": "closed",
    "closed_on": "2026-12-24"
-  },
-  "Mobileye:290558a5-2d4b-459d-9739-28cd904b7d6c": {
-   "company": "Mobileye",
-   "source_id": "290558a5-2d4b-459d-9739-28cd904b7d6c",
-   "title": "Hardware Team Lead",
-   "location": "Ramat Gan, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/290558a5-2d4b-459d-9739-28cd904b7d6c",
-   "department": "R&D Hardware",
-   "posted": "2026-10-01",
-   "requirements": "(no requirements heading) • Bachelor’s or Master’s degree in Electrical Engineering or a related field. • 8+ years of hands-on experience in hardware board design. • 3+ years of experience in a managerial role.",
-   "years": "8+",
-   "student_hint": false,
-   "detail_done": true,
-   "category": "Experienced",
-   "first_seen": "2026-10-01",
-   "last_seen": "2026-12-21",
-   "status": "closed",
-   "closed_on": "2026-12-23"
   },
   "Mobileye:913ec43a-f4de-4470-ac27-907240164fea": {
    "company": "Mobileye",
@@ -3586,7 +3568,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3604,7 +3586,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3658,7 +3640,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3694,7 +3676,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3766,7 +3748,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3838,7 +3820,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -3892,7 +3874,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -4036,7 +4018,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -4108,7 +4090,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -4936,7 +4918,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -4954,7 +4936,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -5009,8 +4991,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Mobileye:d32309a5-c166-4289-ba2b-1a23c07f1b9c": {
    "company": "Mobileye",
@@ -5044,7 +5026,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -5080,7 +5062,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -5134,7 +5116,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -5188,7 +5170,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -5224,7 +5206,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -5350,7 +5332,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -5422,7 +5404,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6844,7 +6826,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6862,7 +6844,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6898,7 +6880,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6916,7 +6898,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6934,7 +6916,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6952,7 +6934,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6970,7 +6952,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -6988,7 +6970,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7006,7 +6988,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7024,7 +7006,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7042,7 +7024,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7078,7 +7060,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7114,7 +7096,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7132,7 +7114,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7150,7 +7132,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7186,7 +7168,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7204,7 +7186,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7258,7 +7240,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7276,7 +7258,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7294,16 +7276,16 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
   "ICL:1375587057": {
    "company": "ICL",
    "source_id": "1375587057",
-   "title": "מנהל/ת אחזקה והנדסה באתר המגנזיום",
+   "title": "מנהל אחזקה חומר גלם וכלור מגנזיום",
    "location": "Sdom, IL",
-   "url": "https://careers.icl-group.com/job/Sdom-%D7%9E%D7%A0%D7%94%D7%9C%D7%AA-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%95%D7%94%D7%A0%D7%93%D7%A1%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%94%D7%9E%D7%92%D7%A0%D7%96%D7%99%D7%95%D7%9D/1375587057/",
+   "url": "https://careers.icl-group.com/job/Sdom-%D7%9E%D7%A0%D7%94%D7%9C-%D7%90%D7%97%D7%96%D7%A7%D7%94-%D7%97%D7%95%D7%9E%D7%A8-%D7%92%D7%9C%D7%9D-%D7%95%D7%9B%D7%9C%D7%95%D7%A8-%D7%9E%D7%92%D7%A0%D7%96%D7%99%D7%95%D7%9D/1375587057/",
    "department": "",
    "posted": "2026-11-20",
    "requirements": "",
@@ -7312,7 +7294,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7330,7 +7312,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7348,7 +7330,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7402,7 +7384,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7420,7 +7402,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7438,7 +7420,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7474,7 +7456,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7510,7 +7492,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7546,7 +7528,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7564,7 +7546,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7582,7 +7564,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7636,7 +7618,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7654,7 +7636,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7690,7 +7672,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7708,7 +7690,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7744,7 +7726,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7762,7 +7744,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7888,7 +7870,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7942,7 +7924,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7960,7 +7942,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7978,7 +7960,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -7996,7 +7978,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8014,7 +7996,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8050,7 +8032,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8068,7 +8050,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8086,7 +8068,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8104,7 +8086,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8176,7 +8158,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8212,7 +8194,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8284,7 +8266,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8302,7 +8284,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8320,7 +8302,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8338,7 +8320,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8357,8 +8339,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Monday.com:eb69464c-c8da-4a01-a775-56426cbfed94": {
    "company": "Monday.com",
@@ -8374,7 +8356,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8410,7 +8392,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8428,7 +8410,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8608,7 +8590,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8644,7 +8626,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8662,7 +8644,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8680,7 +8662,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8698,7 +8680,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8734,7 +8716,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8753,8 +8735,8 @@
    "category": "New Grad / Junior",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Amazon:10634204": {
    "company": "Amazon",
@@ -8770,7 +8752,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -8788,7 +8770,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9112,7 +9094,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9130,7 +9112,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9148,7 +9130,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9166,7 +9148,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9184,7 +9166,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9202,7 +9184,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9220,7 +9202,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9238,7 +9220,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9256,7 +9238,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9274,7 +9256,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9293,8 +9275,8 @@
    "category": "Experienced",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Mobileye:ead24f46-ca30-46ff-bd04-2f19489cd7fd": {
    "company": "Mobileye",
@@ -9310,7 +9292,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9436,7 +9418,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9490,7 +9472,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9508,7 +9490,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9526,7 +9508,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9544,7 +9526,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9562,7 +9544,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9580,7 +9562,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9599,8 +9581,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Wix:744000169041128": {
    "company": "Wix",
@@ -9616,7 +9598,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9634,7 +9616,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9652,7 +9634,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9670,7 +9652,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9688,7 +9670,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9706,7 +9688,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9724,7 +9706,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9742,7 +9724,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9832,7 +9814,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9851,8 +9833,8 @@
    "category": "Unclear - check",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-30",
-   "status": "open",
-   "closed_on": ""
+   "status": "closed",
+   "closed_on": "2026-12-31"
   },
   "Wix:744000169090479": {
    "company": "Wix",
@@ -9868,7 +9850,7 @@
    "detail_done": true,
    "category": "Student / Intern",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9886,7 +9868,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9904,7 +9886,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9922,7 +9904,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9940,7 +9922,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9958,7 +9940,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9976,7 +9958,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -9994,7 +9976,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10012,7 +9994,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10030,7 +10012,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10048,7 +10030,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10066,7 +10048,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10084,7 +10066,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10102,7 +10084,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10120,7 +10102,7 @@
    "detail_done": true,
    "category": "Unclear - check",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10174,7 +10156,7 @@
    "detail_done": true,
    "category": "New Grad / Junior",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10192,7 +10174,7 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   },
@@ -10210,7 +10192,97 @@
    "detail_done": true,
    "category": "Experienced",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Amazon:10640152": {
+   "company": "Amazon",
+   "source_id": "10640152",
+   "title": "Software Development Engineer, AWS ElastiCache, ElastiCache",
+   "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+   "url": "https://www.amazon.jobs/en/jobs/10640152/software-development-engineer-aws-elasticache-elasticache",
+   "department": "Software Development",
+   "posted": "2026-12-31",
+   "requirements": "- Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems - Experience in debugging, profiling, and implementing software engineering best practices in large-scale systems - Experience in professional, non-internship software development - Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design - Experience building complex software systems that have been successfully delivered to customers | Preferred: - 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/",
+   "years": "5+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Amazon:10638358": {
+   "company": "Amazon",
+   "source_id": "10638358",
+   "title": "PCIe System Engineer, MLIL Platfom Team",
+   "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+   "url": "https://www.amazon.jobs/en/jobs/10638358/pcie-system-engineer-mlil-platfom-team",
+   "department": "Software Development",
+   "posted": "2026-12-30",
+   "requirements": "- 3+ years of hands-on experience with PCIe at the protocol and link level. - 5+ years of Hardware/Software/Firmware design and validation of components, subsystems and systems experience. - Bachelor's degree in electrical engineering, computer engineering, or equivalent. | Preferred: - Experience with PCIe switches (e.g. Broadcom PEX) and retimers, including firmware configuration and debug. - Hands-on debug with protocol analyzers and exercisers (Teledyne LeCroy, Keysight), and with lane margining and eye or BER tools. - Knowledge of PCIe enumeration and BIOS/UEFI resource allocation. - RAS: AER, DPC, surprise down and hot reset handling, on the host and on the switch - Embedded firmware development in C. - Scripting for test automation and log analysis (Python, Bash). Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a d",
+   "years": "3+",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Experienced",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "closed_on": ""
+  },
+  "Mobileye:8cca401d-5a7a-4b07-b151-158473b21da4": {
+   "company": "Mobileye",
+   "source_id": "8cca401d-5a7a-4b07-b151-158473b21da4",
+   "title": "Integration Developer and Implementation Specialist - Maternity Leave Replacement (12 months)",
+   "location": "Petah Tikva, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/8cca401d-5a7a-4b07-b151-158473b21da4",
+   "department": "Information Systems & BI Information Systems",
+   "posted": "2026-12-30",
+   "requirements": "We especially value hands-on experience with iConduct and participation in a completed migration from iConduct to Workato, including validation testing and production deployment. Experience incorporating AI tools into automated workflows or building integrations using the Model Context Protocol (MCP). Experience with Docker and CI/CD tools such as Jenkins, GitLab, or GitHub Actions. At least 2 years of experience building integrations using REST APIs and SOAP. At least 2 years of development experience with Java, JavaScript, Node.js, and React.",
+   "years": "2",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "closed_on": ""
+  },
+  "ICL:1381176957": {
+   "company": "ICL",
+   "source_id": "1381176957",
+   "title": "מנהל/ת ייצור לאתר רותם",
+   "location": "Dimona, IL",
+   "url": "https://careers.icl-group.com/job/Dimona-%D7%9E%D7%A0%D7%94%D7%9C%D7%AA-%D7%99%D7%99%D7%A6%D7%95%D7%A8-%D7%9C%D7%90%D7%AA%D7%A8-%D7%A8%D7%95%D7%AA%D7%9D/1381176957/",
+   "department": "",
+   "posted": "2026-12-30",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "status": "open",
+   "closed_on": ""
+  },
+  "ICL:1381174257": {
+   "company": "ICL",
+   "source_id": "1381174257",
+   "title": "מנהל/ת משאבי אנוש לאתר רותם",
+   "location": "Dimona, IL",
+   "url": "https://careers.icl-group.com/job/Dimona-%D7%9E%D7%A0%D7%94%D7%9C%D7%AA-%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-%D7%9C%D7%90%D7%AA%D7%A8-%D7%A8%D7%95%D7%AA%D7%9D/1381174257/",
+   "department": "",
+   "posted": "2026-12-30",
+   "requirements": "",
+   "years": "",
+   "student_hint": false,
+   "detail_done": true,
+   "category": "Unclear - check",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "status": "open",
    "closed_on": ""
   }
